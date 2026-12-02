@@ -5526,8 +5526,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist einfach gefiedert, mit tief eingeschnittenen Fiedern. Der fertile Abschnitt ist gleich lang wie oder etwas länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment is once pinnate, with deeply incised pinnae. The fertile segment is as long as or slightly longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -5553,7 +5553,7 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "once_pinnate_with_pinnatifid_segments"
+        "once_pinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -5563,6 +5563,29 @@
       ],
       "sorus_shape": [
         "not_applicable"
+      ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "present"
+      ],
+      "ophi_sterile_insertion": [
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as",
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -5655,8 +5678,8 @@
     "status": "draft",
     "german_name": "Lanzett-Rautenfarn",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer fertile Abschnitt ist gleich lang wie oder etwas länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe fertile segment is as long as or slightly longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -5682,7 +5705,8 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "once_pinnate_with_pinnatifid_segments"
+        "once_pinnate",
+        "bipinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -5698,6 +5722,26 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "present"
+      ],
+      "ophi_sterile_insertion": [
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as",
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -5837,6 +5881,24 @@
       "ophi_sterile_segment_outline": [
         "fan_shaped"
       ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "below"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as",
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "four",
+        "five_or_more"
+      ],
       "habitat_main_refined": [
         "terrestrial"
       ],
@@ -5872,6 +5934,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -5928,8 +5993,8 @@
     "status": "draft",
     "german_name": "Ästiger Rautenfarn",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist einfach oder zweifach gefiedert. Die Fiederchen können tief eingeschnitten sein.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment is once or twice pinnate. The pinnules may be deeply incised.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -5955,8 +6020,8 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "once_pinnate_with_pinnatifid_segments",
-        "at_least_bipinnate"
+        "once_pinnate",
+        "bipinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -5972,6 +6037,26 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "present"
+      ],
+      "ophi_sterile_insertion": [
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as",
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five_or_more"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -6064,8 +6149,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer fertile Abschnitt ist deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe fertile segment is much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6102,6 +6187,26 @@
       "sorus_shape": [
         "not_applicable"
       ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "below"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "four",
+        "five_or_more"
+      ],
       "habitat_main_refined": [
         "terrestrial"
       ],
@@ -6137,6 +6242,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -6193,8 +6301,8 @@
     "status": "draft",
     "german_name": "Einfacher Rautenfarn",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer Sporangienstand ist schmal rispig oder ährenförmig. Der fertile Abschnitt ist deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sporangial cluster is a narrow panicle or is spike-like. The fertile segment is much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6220,7 +6328,10 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "once_pinnate"
+        "entire",
+        "lobed",
+        "once_pinnate",
+        "bipinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -6232,10 +6343,30 @@
         "not_applicable"
       ],
       "ophi_sterile_lamina_shape": [
+        "entire",
         "divided"
       ],
       "ophi_fertile_segment_form": [
-        "branched_cluster"
+        "branched_cluster",
+        "spike_like"
+      ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "base"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -6272,6 +6403,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -6328,8 +6462,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer Sporangienstand ist schmal rispig oder ährenförmig. Der fertile Abschnitt ist deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sporangial cluster is a narrow panicle or is spike-like. The fertile segment is much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6355,7 +6489,10 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "once_pinnate"
+        "entire",
+        "lobed",
+        "once_pinnate",
+        "bipinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -6365,6 +6502,32 @@
       ],
       "sorus_shape": [
         "not_applicable"
+      ],
+      "ophi_sterile_lamina_shape": [
+        "entire",
+        "divided"
+      ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster",
+        "spike_like"
+      ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "base"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -6401,6 +6564,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -6484,6 +6650,8 @@
         "not_applicable"
       ],
       "frond_division_degree": [
+        "entire",
+        "lobed",
         "once_pinnate"
       ],
       "frond_dimorphism": [
@@ -6494,6 +6662,29 @@
       ],
       "sorus_shape": [
         "not_applicable"
+      ],
+      "ophi_sterile_lamina_shape": [
+        "entire",
+        "divided"
+      ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "below"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as"
+      ],
+      "ophi_fertile_stalk": [
+        "short_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "three",
+        "four"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -6530,6 +6721,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -6624,6 +6818,30 @@
       "sorus_shape": [
         "not_applicable"
       ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "absent"
+      ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "below"
+      ],
+      "ophi_relative_fertile_length": [
+        "as_long_as",
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five_or_more"
+      ],
       "habitat_main_refined": [
         "terrestrial"
       ],
@@ -6659,6 +6877,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "forked"
       ],
       "sori_presence": [
         "false"
@@ -6715,8 +6936,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt kann drei- bis vierfach gefiedert sein. Der fertile Abschnitt ist deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment can be three to four times pinnate. The fertile segment is much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6752,6 +6973,25 @@
       ],
       "sorus_shape": [
         "not_applicable"
+      ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "present"
+      ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "five_or_more"
       ],
       "habitat_main_refined": [
         "terrestrial"
@@ -16002,8 +16242,8 @@
     "status": "draft",
     "german_name": "Gewöhnliche Natternzunge",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist ungeteilt und nicht grasartig. Im Arbeitsblatt wird seine Form als schild- oder fächerförmig beschrieben.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile portion of the leaf is undivided and is not grass-like. The working table describes its outline as shield- or fan-shaped.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist ungeteilt und nicht grasartig. Im Arbeitsblatt wird seine Form als schild- oder fächerförmig beschrieben.\n\nDer fertile Abschnitt ist länger als oder deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile portion of the leaf is undivided and is not grass-like. The working table describes its outline as shield- or fan-shaped.\n\nThe fertile segment is longer than or much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -16046,6 +16286,19 @@
       "ophi_fertile_segment_form": [
         "two_ranked_spike"
       ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "not_applicable"
+      ],
       "habitat_main_refined": [
         "terrestrial"
       ],
@@ -16081,6 +16334,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "anastomosing"
       ],
       "sori_presence": [
         "false"
@@ -16137,8 +16393,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist ungeteilt und nicht grasartig. Im Arbeitsblatt wird seine Form als schild- oder fächerförmig beschrieben.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile portion of the leaf is undivided and is not grass-like. The working table describes its outline as shield- or fan-shaped.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist ungeteilt und nicht grasartig. Im Arbeitsblatt wird seine Form als schild- oder fächerförmig beschrieben.\n\nDer fertile Abschnitt ist länger als oder deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile portion of the leaf is undivided and is not grass-like. The working table describes its outline as shield- or fan-shaped.\n\nThe fertile segment is longer than or much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -16173,6 +16429,22 @@
         "not_applicable"
       ],
       "sorus_shape": [
+        "not_applicable"
+      ],
+      "ophi_fertile_segment_form": [
+        "two_ranked_spike"
+      ],
+      "ophi_sterile_insertion": [
+        "middle",
+        "above"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
         "not_applicable"
       ],
       "habitat_main_refined": [
@@ -16210,6 +16482,9 @@
       ],
       "terminal_segment_form": [
         "not_applicable"
+      ],
+      "vein_branching": [
+        "anastomosing"
       ],
       "sori_presence": [
         "false"
@@ -19493,8 +19768,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer fertile Abschnitt ist deutlich länger als der sterile.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe fertile segment is much longer than the sterile segment.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -19531,6 +19806,28 @@
       ],
       "sorus_shape": [
         "not_applicable"
+      ],
+      "ophi_fertile_segment_form": [
+        "branched_cluster"
+      ],
+      "ophi_sterile_midrib": [
+        "present"
+      ],
+      "ophi_sterile_insertion": [
+        "base"
+      ],
+      "ophi_relative_fertile_length": [
+        "longer"
+      ],
+      "ophi_fertile_stalk": [
+        "long_stalked"
+      ],
+      "ophi_sterile_pinna_pairs": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five_or_more"
       ],
       "habitat_main_refined": [
         "terrestrial"

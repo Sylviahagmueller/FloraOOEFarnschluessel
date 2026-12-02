@@ -28,6 +28,8 @@
       "fertile_frond_special_form",
       "frond_dimorphism",
       "ophi_fertile_segment_form",
+      "ophi_relative_fertile_length",
+      "ophi_fertile_stalk",
       "strobili",
       "gemmae",
       "spore_size"
@@ -627,7 +629,12 @@
         "habitat_main_refined",
         "frond_arrangement",
         "frond_division_degree",
-        "leaf_type"
+        "leaf_type",
+        "ophi_sterile_midrib",
+        "ophi_sterile_insertion",
+        "ophi_relative_fertile_length",
+        "ophi_fertile_stalk",
+        "ophi_sterile_pinna_pairs"
       ],
       "expert": [
         "rhizome_type"

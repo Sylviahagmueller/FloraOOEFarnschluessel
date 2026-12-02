@@ -1034,6 +1034,15 @@
         "explanation_en": "Sporangia in two rows along a spike.",
         "image_path": "",
         "review_status": "draft"
+      },
+      {
+        "code": "spike_like",
+        "label_de": "Ährenförmiger Sporangienstand",
+        "label_en": "Spike-like sporangial cluster",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
       }
     ]
   },
@@ -1080,6 +1089,219 @@
         "label_en": "not applicable",
         "explanation_de": "Das Merkmal ist für den Grundbauplan dieses Taxons anatomisch nicht sinnvoll.",
         "explanation_en": "This character does not apply to the anatomical organization of this taxon.",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ophi_sterile_midrib",
+    "label_de": "Mittelrippe der sterilen Spreite",
+    "label_en": "Midrib of sterile blade",
+    "description_de": "Beurteile, ob die sterile Blattspreite eine Mittelrippe besitzt.",
+    "description_en": "Check whether the sterile blade has a midrib.",
+    "role": "dependent",
+    "group": "Ophioglossaceae",
+    "order": 240,
+    "states": [
+      {
+        "code": "present",
+        "label_de": "Mittelrippe vorhanden",
+        "label_en": "Midrib present",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "absent",
+        "label_de": "Mittelrippe fehlt",
+        "label_en": "Midrib absent",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ophi_sterile_insertion",
+    "label_de": "Ansatzhöhe des sterilen Abschnitts",
+    "label_en": "Insertion of sterile segment",
+    "description_de": "Beurteile, auf welcher Höhe der sterile Blattabschnitt abzweigt.",
+    "description_en": "Check at what height the sterile leaf segment branches off.",
+    "role": "dependent",
+    "group": "Ophioglossaceae",
+    "order": 250,
+    "states": [
+      {
+        "code": "base",
+        "label_de": "An der Basis",
+        "label_en": "At the base",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "below",
+        "label_de": "Unterhalb der Mitte",
+        "label_en": "Below the middle",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "middle",
+        "label_de": "In der Mitte",
+        "label_en": "At the middle",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "above",
+        "label_de": "Oberhalb der Mitte",
+        "label_en": "Above the middle",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ophi_relative_fertile_length",
+    "label_de": "Länge des fertilen Abschnitts im Verhältnis zum sterilen",
+    "label_en": "Fertile segment length relative to sterile segment",
+    "description_de": "Vergleiche die Gesamtlängen des fertilen und sterilen Blattabschnitts jeweils ab ihrem Ansatz.",
+    "description_en": "Compare the total lengths of the fertile and sterile leaf segments from their points of insertion.",
+    "role": "dependent",
+    "group": "Ophioglossaceae",
+    "order": 260,
+    "states": [
+      {
+        "code": "as_long_as",
+        "label_de": "Gleich lang",
+        "label_en": "Equal in length",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "longer",
+        "label_de": "Länger",
+        "label_en": "Longer",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ophi_fertile_stalk",
+    "label_de": "Stiel des fertilen Abschnitts",
+    "label_en": "Stalk of fertile segment",
+    "description_de": "Beurteile, ob der fertile Blattabschnitt sitzt oder einen kurzen oder langen Stiel hat.",
+    "description_en": "Check whether the fertile leaf segment is sessile, short-stalked or long-stalked.",
+    "role": "dependent",
+    "group": "Ophioglossaceae",
+    "order": 270,
+    "states": [
+      {
+        "code": "sessile",
+        "label_de": "Sitzend",
+        "label_en": "Sessile",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "short_stalked",
+        "label_de": "Kurz gestielt",
+        "label_en": "Short-stalked",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "long_stalked",
+        "label_de": "Lang gestielt",
+        "label_en": "Long-stalked",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ophi_sterile_pinna_pairs",
+    "label_de": "Fiederpaare der sterilen Spreite",
+    "label_en": "Pinna pairs of sterile blade",
+    "description_de": "Zähle die Hauptfiederpaare der sterilen Blattspreite. Bei ungeteilter Spreite ist das Merkmal nicht anwendbar.",
+    "description_en": "Count the primary pinna pairs of the sterile blade. The trait does not apply to an undivided blade.",
+    "role": "dependent",
+    "group": "Ophioglossaceae",
+    "order": 280,
+    "states": [
+      {
+        "code": "one",
+        "label_de": "Ein Fiederpaar",
+        "label_en": "One pinna pair",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "two",
+        "label_de": "Zwei Fiederpaare",
+        "label_en": "Two pinna pairs",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "three",
+        "label_de": "Drei Fiederpaare",
+        "label_en": "Three pinna pairs",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "four",
+        "label_de": "Vier Fiederpaare",
+        "label_en": "Four pinna pairs",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "five_or_more",
+        "label_de": "Fünf oder mehr Fiederpaare",
+        "label_en": "Five or more pinna pairs",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "not_applicable",
+        "label_de": "Nicht anwendbar",
+        "label_en": "Not applicable",
+        "explanation_de": "",
+        "explanation_en": "",
         "image_path": "",
         "review_status": "pending"
       }
