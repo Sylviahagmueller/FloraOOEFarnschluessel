@@ -1,5 +1,5 @@
 {
-  "source_file": "farn_schluessel_v20.1_ophio.xlsx",
+  "source_file": "farn_schluessel_v20.1_ophio_tenebrosum_onondagense.xlsx",
   "taxa_count": 162,
   "trait_count": 78,
   "primary_count": 16,
@@ -10,8 +10,8 @@
   "base_excel_version": "V20.1",
   "editorial_revision": "V20.1",
   "described_taxa_count": 162,
-  "diagnostic_taxa_count": 34,
-  "diagnostic_state_count": 89,
+  "diagnostic_taxa_count": 42,
+  "diagnostic_state_count": 99,
   "not_applicable_state_count": 2940,
   "not_applicable_trait_count": 34,
   "genus_description_count": 3,

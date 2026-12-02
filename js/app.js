@@ -1,11 +1,17 @@
 const keyId = location.pathname.match(/\/(farne|viola)\/?$/i)?.[1]?.toLowerCase() || 'farne';
 const appBase = new URL('./', document.baseURI);
-const keyConfig = await fetch(new URL('config/' + keyId + '.json', appBase)).then(r => {
+const configUrl = new URL('config/' + keyId + '.json', appBase);
+configUrl.search = new URL(import.meta.url).search;
+const keyConfig = await fetch(configUrl).then(r => {
  if (!r.ok) throw new Error('Konfiguration nicht gefunden: ' + keyId);
  return r.json();
 });
 const dataDir = new URL((keyConfig.data_directory || 'data') + '/', appBase);
-const [sourceTraits,taxa,metadata,genera]=await Promise.all(['traits.json','taxa.json','metadata.json','genera.json'].map(f => new URL(f, dataDir)).map(x=>fetch(x).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}: ${x}`);return r.json()})));
+const [sourceTraits,taxa,metadata,genera]=await Promise.all(['traits.json','taxa.json','metadata.json','genera.json'].map(f=>{
+ const url=new URL(f,dataDir);
+ url.search=configUrl.search;
+ return fetch(url).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}: ${url}`);return r.json()});
+}));
 const traits=sourceTraits.map(trait=>{
  const stateText=keyConfig.state_text?.[trait.code];
  return stateText
@@ -249,8 +255,9 @@ function photoHtml(name){const p=PHOTO_TEST[name];if(!p)return '';
 function photoThumbHtml(name){const p=PHOTO_TEST[name];if(!p)return ''; const src='assets/photos/'+encodeURIComponent(p.file); return `<img class="taxon-thumb" loading="lazy" src="${escape(src)}" alt="${escape(name)}">`; }
 function detail(taxon){
  $('detail-name').textContent=taxon.name;
+ const detailOverride=keyConfig.taxon_detail_overrides?.find(entry=>entry.taxon_ids.includes(taxon.id));
  const common=taxon.german_name?`<p>${state.lang==='de'?escape(taxon.german_name):`${escape(t('commonName'))}: ${escape(taxon.german_name)}`}</p>`:'';
- const description=txt(taxon,'description');
+ const description=txt(detailOverride,'description')||txt(taxon,'description');
  const habitat=txt(taxon,'habitat');
  const genusName=taxon.name.split(' ')[0];
  const genus=generaByName[genusName];
@@ -259,20 +266,26 @@ function detail(taxon){
  const diagnostic=taxon.diagnostic_values||{};
  const diagnosticItems=Object.entries(diagnostic).flatMap(([code,vals])=>{
   const tr=byCode[code];if(!tr||!traitInGroup(tr))return [];
-  return vals.map(v=>`<li><span>${escape(txt(tr,'label'))}:</span> <strong>${escape(txt(tr.states.find(s=>s.code===v)||{label_de:v,label_en:v},'label'))}</strong></li>`);
+  const overrideLabel=taxon.values[code]?.length===1?txt(detailOverride?.trait_text?.[code],'label'):'';
+  return vals.map(v=>`<li><span>${escape(txt(tr,'label'))}:</span> <strong>${escape(overrideLabel||txt(tr.states.find(s=>s.code===v)||{label_de:v,label_en:v},'label'))}</strong></li>`);
  }).join('');
  const diagnosticHtml=diagnosticItems?`<section class="taxon-detail-section taxon-diagnostic"><h3>${state.lang==='en'?'Distinctive characters':'Besonders wichtige Merkmale'}</h3><ul>${diagnosticItems}</ul></section>`:'';
+ const formatValues=new Intl.ListFormat(state.lang,{type:'disjunction'});
  const detailValues=Object.entries(taxon.values).map(([code,vals])=>{
   // Hide unknown and inapplicable states in details without changing filter data.
   vals=(vals||[]).filter(v=>v!=='unknown'&&v!=='not_applicable');
-  if(!vals.length)return '';
+  if(!vals.length||detailOverride?.hidden_traits?.includes(code))return '';
   const tr=byCode[code];if(!tr||!traitInGroup(tr))return '';
   const marked=new Set(diagnostic[code]||[]);
-  const valueHtml=vals.map(v=>{
+  const valueLabels=vals.map(v=>{
    const label=escape(txt(tr.states.find(s=>s.code===v)||{label_de:v,label_en:v},'label'));
    return marked.has(v)?`<strong class="diagnostic-value">${label}</strong>`:label;
-  }).join(' · ');
-  return `<div><small>${escape(txt(tr,'label'))}</small>${valueHtml}</div>`;
+  });
+  // Lycophyte leaf type also lists features that can occur together.
+  const isAlternativeList=keyId==='farne'&&!(state.identificationGroup==='lycophyte'&&code==='leaf_type');
+  const valueHtml=isAlternativeList?formatValues.format(valueLabels):valueLabels.join(' · ');
+  const overrideLabel=txt(detailOverride?.trait_text?.[code],'label');
+  return `<div><small>${escape(txt(tr,'label'))}</small>${overrideLabel?escape(overrideLabel):valueHtml}</div>`;
  }).join('');
  $('detail-body').innerHTML=`${photoHtml(taxon.name)}${common}<p>${escape(t('family'))}: ${escape(taxon.family||'–')}</p>`+
  section(state.lang==='en'?'Description':'Beschreibung',description)+

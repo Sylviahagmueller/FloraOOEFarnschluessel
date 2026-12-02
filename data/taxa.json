@@ -5567,6 +5567,9 @@
       "ophi_fertile_segment_form": [
         "branched_cluster"
       ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
+      ],
       "ophi_sterile_midrib": [
         "present"
       ],
@@ -5722,6 +5725,9 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
       ],
       "ophi_sterile_midrib": [
         "present"
@@ -5879,7 +5885,7 @@
         "branched_cluster"
       ],
       "ophi_sterile_segment_outline": [
-        "fan_shaped"
+        "semicircular"
       ],
       "ophi_sterile_midrib": [
         "absent"
@@ -5984,7 +5990,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_sterile_segment_outline": [
+        "semicircular"
+      ]
+    }
   },
   {
     "id": "TX0118",
@@ -5993,8 +6003,8 @@
     "status": "draft",
     "german_name": "Ästiger Rautenfarn",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist einfach oder zweifach gefiedert. Die Fiederchen können tief eingeschnitten sein.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment is once or twice pinnate. The pinnules may be deeply incised.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt ist einfach oder zweifach gefiedert. Die Fiederchen können tief eingeschnitten sein. Die Blätter sind 5–20 cm breit.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment is once or twice pinnate. The pinnules may be deeply incised. The leaves are 5–20 cm wide.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6037,6 +6047,9 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
       ],
       "ophi_sterile_midrib": [
         "present"
@@ -6140,7 +6153,12 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "frond_division_degree": [
+        "once_pinnate",
+        "bipinnate"
+      ]
+    }
   },
   {
     "id": "TX0172",
@@ -6189,6 +6207,9 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
       ],
       "ophi_sterile_midrib": [
         "absent"
@@ -6292,7 +6313,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_relative_fertile_length": [
+        "longer"
+      ]
+    }
   },
   {
     "id": "TX0119",
@@ -6350,6 +6375,9 @@
         "branched_cluster",
         "spike_like"
       ],
+      "ophi_sterile_segment_outline": [
+        "semicircular"
+      ],
       "ophi_sterile_midrib": [
         "absent"
       ],
@@ -6453,7 +6481,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_sterile_segment_outline": [
+        "semicircular"
+      ]
+    }
   },
   {
     "id": "TX0215",
@@ -6511,6 +6543,9 @@
         "branched_cluster",
         "spike_like"
       ],
+      "ophi_sterile_segment_outline": [
+        "semicircular"
+      ],
       "ophi_sterile_midrib": [
         "absent"
       ],
@@ -6614,7 +6649,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_sterile_segment_outline": [
+        "semicircular"
+      ]
+    }
   },
   {
     "id": "TX0173",
@@ -6652,7 +6691,8 @@
       "frond_division_degree": [
         "entire",
         "lobed",
-        "once_pinnate"
+        "once_pinnate",
+        "bipinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -6668,7 +6708,11 @@
         "divided"
       ],
       "ophi_fertile_segment_form": [
+        "two_ranked_spike",
         "branched_cluster"
+      ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
       ],
       "ophi_sterile_midrib": [
         "absent"
@@ -6771,7 +6815,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_fertile_stalk": [
+        "short_stalked"
+      ]
+    }
   },
   {
     "id": "TX0174",
@@ -6820,6 +6868,9 @@
       ],
       "ophi_fertile_segment_form": [
         "branched_cluster"
+      ],
+      "ophi_sterile_segment_outline": [
+        "pinnatisect_or_pinnate"
       ],
       "ophi_sterile_midrib": [
         "absent"
@@ -6936,8 +6987,8 @@
     "status": "draft",
     "german_name": "",
     "family": "Ophioglossaceae",
-    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt kann drei- bis vierfach gefiedert sein. Der fertile Abschnitt ist deutlich länger als der sterile.",
-    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment can be three to four times pinnate. The fertile segment is much longer than the sterile segment.",
+    "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.\n\nDer sterile Blattabschnitt kann drei- bis vierfach gefiedert sein. Der fertile Abschnitt ist deutlich länger als der sterile. Die Blätter sind 20–80 cm breit.",
+    "description_en": "The sporangia are borne on strongly modified fertile leaf segments.\n\nThe sterile leaf segment can be three to four times pinnate. The fertile segment is much longer than the sterile segment. The leaves are 20–80 cm wide.",
     "habitat_de": "",
     "habitat_en": "",
     "values": {
@@ -6963,7 +7014,8 @@
         "not_applicable"
       ],
       "frond_division_degree": [
-        "at_least_bipinnate"
+        "tripinnate",
+        "quadripinnate"
       ],
       "frond_dimorphism": [
         "hemidimorphic"
@@ -7075,7 +7127,12 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "frond_division_degree": [
+        "tripinnate",
+        "quadripinnate"
+      ]
+    }
   },
   {
     "id": "TX0043",
@@ -19911,7 +19968,11 @@
         "not_applicable"
       ]
     },
-    "diagnostic_values": {}
+    "diagnostic_values": {
+      "ophi_sterile_insertion": [
+        "base"
+      ]
+    }
   },
   {
     "id": "TX0205",

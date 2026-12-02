@@ -79,6 +79,33 @@
     ]
   },
   "default_trait_count": 9,
+  "taxon_detail_overrides": [
+    {
+      "taxon_ids": ["TX0119", "TX0215"],
+      "description_de": "Die Sporangien sitzen an stark umgebildeten fertilen Blattabschnitten.",
+      "description_en": "The sporangia are borne on strongly modified fertile leaf segments.",
+      "hidden_traits": ["leaf_type", "ophi_sterile_lamina_shape"],
+      "trait_text": {
+        "ophi_fertile_segment_form": {
+          "label_de": "Zweizeilige Ähre oder verzweigte Sporangienrispe",
+          "label_en": "Two-ranked spike or branched sporangial cluster"
+        },
+        "ophi_relative_fertile_length": {
+          "label_de": "Deutlich länger",
+          "label_en": "Much longer"
+        }
+      }
+    },
+    {
+      "taxon_ids": ["TX0172"],
+      "trait_text": {
+        "ophi_relative_fertile_length": {
+          "label_de": "Deutlich länger",
+          "label_en": "Much longer"
+        }
+      }
+    }
+  ],
   "trait_descriptions": {
     "land_water_group": {
       "description_de": "Beobachte, ob die Pflanze an Land, im oder auf dem Wasser oder an zeitweise überfluteten Stellen wächst. Feuchter Boden allein macht sie noch nicht zur Wasserpflanze.",
@@ -309,8 +336,8 @@
       "description_en": "Examine the green, sterile part of the leaf. Check whether it forms an undivided blade or is divided into separate segments."
     },
     "ophi_sterile_segment_outline": {
-      "description_de": "Betrachte den Umriss eines einzelnen Segments des grünen, sterilen Blattabschnitts.",
-      "description_en": "Examine the outline of an individual segment of the green, sterile part of the leaf."
+      "description_de": "Betrachte an der sterilen Spreite die Fiederabschnitte, die direkt an der Hauptachse sitzen. Sind sie halbkreisförmig, fiederschnittig oder gefiedert?",
+      "description_en": "Examine the primary pinnae attached directly to the main axis of the sterile blade. Check whether they are semicircular, pinnatisect or pinnate."
     },
     "ophi_fertile_segment_form": {
       "description_de": "Betrachte den Abschnitt mit Sporangien. Achte darauf, ob diese in einer verzweigten Rispe oder zweizeilig an einer Ähre stehen.",
