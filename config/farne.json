@@ -435,6 +435,8 @@
     }
   },
   "drawings": {
+    "gemmae:present": "assets/drawings/brutkoerper_vorhanden.png",
+    "gemmae:absent": "assets/drawings/brutkoerper_nicht_vorhanden.png",
     "branching_pattern:isotomously": "assets/drawings/verzweigung_isotom.png",
     "branching_pattern:anisotomously": "assets/drawings/verzweigung_anisotom.png",
     "strobili:not_stalked": "assets/drawings/strobilus_sitzend.png",
