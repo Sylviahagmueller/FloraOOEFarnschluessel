@@ -435,6 +435,8 @@
     }
   },
   "drawings": {
+    "strobili:not_stalked": "assets/drawings/strobilus_sitzend.png",
+    "strobili:stalked": "assets/drawings/strobilus_gestielt.png",
     "leaf_spine_tip:absent": "assets/drawings/blattspitze_ohne_besondere_ausbildung.png",
     "leaf_spine_tip:colorless_hair": "assets/drawings/blattspitze_grannenhaar.png",
     "leaf_spine_tip:firm_spinule": "assets/drawings/blattspitze_kurzer_stachel.png",
