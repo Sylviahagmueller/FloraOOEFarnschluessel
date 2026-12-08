@@ -435,6 +435,9 @@
     }
   },
   "drawings": {
+    "eq_fertile_shoot_separation:separate_different": "assets/drawings/schachtelhalm_sprosse_deutlich_verschieden.png",
+    "eq_fertile_shoot_separation:similar_green": "assets/drawings/schachtelhalm_sprosse_aehnlich_gruen.png",
+    "sporangia_placement:strobilus": "assets/drawings/endstaendige_sporenaehre_schachtelhalm_baerlapp.png",
     "gemmae:present": "assets/drawings/brutkoerper_vorhanden.png",
     "gemmae:absent": "assets/drawings/brutkoerper_nicht_vorhanden.png",
     "branching_pattern:isotomously": "assets/drawings/verzweigung_isotom.png",
