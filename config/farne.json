@@ -435,6 +435,8 @@
     }
   },
   "drawings": {
+    "eq_branching:branched_whorls": "assets/drawings/schachtelhalm_seitenastbildung_quirlaeste.png",
+    "eq_branching:variable": "assets/drawings/schachtelhalm_seitenastbildung_variabel.png",
     "eq_fertile_shoot_separation:separate_different": "assets/drawings/schachtelhalm_sprosse_deutlich_verschieden.png",
     "eq_fertile_shoot_separation:similar_green": "assets/drawings/schachtelhalm_sprosse_aehnlich_gruen.png",
     "sporangia_placement:strobilus": "assets/drawings/endstaendige_sporenaehre_schachtelhalm_baerlapp.png",
