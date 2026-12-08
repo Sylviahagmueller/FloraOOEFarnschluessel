@@ -435,6 +435,10 @@
     }
   },
   "drawings": {
+    "leaf_spine_tip:absent": "assets/drawings/blattspitze_ohne_besondere_ausbildung.png",
+    "leaf_spine_tip:colorless_hair": "assets/drawings/blattspitze_grannenhaar.png",
+    "leaf_spine_tip:firm_spinule": "assets/drawings/blattspitze_kurzer_stachel.png",
+    "leaf_spine_tip:pointed": "assets/drawings/blattspitze_spitz_auslaufend.png",
     "frond_division_degree:entire": "assets/drawings/v19_entire.svg",
     "frond_division_degree:lobed": "assets/drawings/v19_lobed.svg",
     "frond_division_degree:pinnatifid": "assets/drawings/v19_pinnatifid.svg",
