@@ -435,6 +435,12 @@
     }
   },
   "drawings": {
+    "frond_arrangement:clustered": "assets/drawings/wedelstellung_gebueschelt.png",
+    "frond_arrangement:rosette": "assets/drawings/wedelstellung_rosettig.png",
+    "frond_arrangement:solitary_from_rhizome": "assets/drawings/wedelstellung_einzeln_aus_rhizom.png",
+    "frond_arrangement:floating_whorled": "assets/drawings/wedelstellung_schwimmend_quirlig.png",
+    "frond_arrangement:two_ranked": "assets/drawings/wedelstellung_zweizeilig.png",
+    "frond_arrangement:single_frond": "assets/drawings/wedelstellung_einzelner_wedel.png",
     "eq_branching:branched_whorls": "assets/drawings/schachtelhalm_seitenastbildung_quirlaeste.png",
     "eq_branching:variable": "assets/drawings/schachtelhalm_seitenastbildung_variabel.png",
     "eq_fertile_shoot_separation:separate_different": "assets/drawings/schachtelhalm_sprosse_deutlich_verschieden.png",
