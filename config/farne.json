@@ -435,6 +435,8 @@
     }
   },
   "drawings": {
+    "branching_pattern:isotomously": "assets/drawings/verzweigung_isotom.png",
+    "branching_pattern:anisotomously": "assets/drawings/verzweigung_anisotom.png",
     "strobili:not_stalked": "assets/drawings/strobilus_sitzend.png",
     "strobili:stalked": "assets/drawings/strobilus_gestielt.png",
     "leaf_spine_tip:absent": "assets/drawings/blattspitze_ohne_besondere_ausbildung.png",
