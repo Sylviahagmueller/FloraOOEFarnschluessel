@@ -7,12 +7,20 @@ const keyConfig = await fetch(configUrl).then(r => {
  return r.json();
 });
 const dataDir = new URL((keyConfig.data_directory || 'data') + '/', appBase);
-const [sourceTraits,taxa,metadata,genera]=await Promise.all(['traits.json','taxa.json','metadata.json','genera.json'].map(f=>{
- const url=new URL(f,dataDir);
+function loadData(file) {
+ const url=new URL(file,dataDir);
  url.search=configUrl.search;
  return fetch(url).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}: ${url}`);return r.json()});
-}));
-const traits=sourceTraits.map(trait=>{
+}
+const [sourceTraits,sourceTaxa,metadata,genera,extraFilters]=await Promise.all([
+ ...['traits.json','taxa.json','metadata.json','genera.json'].map(loadData),
+ keyConfig.filter_data ? loadData(keyConfig.filter_data) : null,
+]);
+const taxa=extraFilters ? sourceTaxa.map(taxon=>({
+ ...taxon,
+ values:{...taxon.values,...extraFilters.values_by_taxon[taxon.id]},
+})) : sourceTaxa;
+const traits=[...sourceTraits,...(extraFilters?.traits ?? [])].map(trait=>{
  const stateText=keyConfig.state_text?.[trait.code];
  return stateText
   ? {...trait,states:trait.states.map(option=>({...option,...stateText[option.code]}))}
@@ -108,6 +116,7 @@ function groupTaxa(group = state.identificationGroup){
 }
 function candidates(){return groupTaxa().map(taxon=>({taxon,match:classification(taxon)})).filter(x=>x.match!==null).sort((a,b)=>a.match.unknown-b.match.unknown||a.taxon.name.localeCompare(b.taxon.name));}
 function recommendation(items){
+ if(keyConfig.suggestion_requires_filter&&!selected().length)return null;
  const used=new Set(Object.keys(state.filters));let best=null;
  for(const trait of traits){
   if(used.has(trait.code)||selectableStates(trait).length<2||!inLevel(trait)||!hasApplicableTaxa(trait,items))continue;
@@ -299,13 +308,14 @@ document.querySelectorAll('#trait-level button').forEach(btn=>btn.onclick=()=>{s
 $('search').oninput=e=>{state.query=e.target.value;render();};
 const legacyDefaults=traits.filter(tr=>tr.role==='primary'&&selectableStates(tr).length).map(tr=>tr.code);
 function defaultTraitCodes(){
- const codes=identificationGroups ? identificationGroups[state.identificationGroup]?.simple || [] : legacyDefaults;
+ const codes=identificationGroups ? identificationGroups[state.identificationGroup]?.simple || [] : keyConfig.default_traits ?? legacyDefaults;
  return codes.slice(0,keyConfig.default_trait_count||9);
 }
 function resetIdentification(){
  state.filters=Object.fromEntries(defaultTraitCodes().map(code=>[code,new Set()]));
  state.collapsed.clear();
  state.catalogOpen.clear();
+ for(const code of keyConfig.default_open_traits ?? []) state.catalogOpen.add(code);
  state.query='';
  state.traitLevel='simple';
  $('search').value='';

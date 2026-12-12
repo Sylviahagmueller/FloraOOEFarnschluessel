@@ -7,14 +7,31 @@
   "eyebrow_de": "FLORAOOE · VEILCHEN ÖSTERREICHS",
   "eyebrow_en": "FLORAOOE · VIOLETS OF AUSTRIA",
   "data_directory": "data/viola",
+  "filter_data": "filters.json",
+  "default_traits": [
+    "viola_group",
+    "sepal_apex",
+    "basal_rosette",
+    "leafy_stem",
+    "habitat_type",
+    "flower_color",
+    "stolons",
+    "leaf_shape",
+    "growth_habit"
+  ],
+  "default_open_traits": ["viola_group"],
+  "suggestion_requires_filter": true,
   "simple_traits": [
+    "viola_group",
+    "sepal_apex",
+    "basal_rosette",
+    "leafy_stem",
+    "habitat_type",
     "life_cycle",
     "growth_habit",
-    "leafy_stem",
     "basal_leaves",
     "stolons",
     "flower_color",
-    "flower_type",
     "flower_size_class",
     "leaf_shape",
     "leaf_base",
@@ -22,9 +39,13 @@
     "flower_scent"
   ],
   "extended_traits": [
+    "viola_group",
+    "sepal_apex",
+    "basal_rosette",
+    "leafy_stem",
+    "habitat_type",
     "life_cycle",
     "growth_habit",
-    "leafy_stem",
     "basal_leaves",
     "stolons",
     "flower_color",
@@ -45,7 +66,6 @@
     "spur_color",
     "spur_length_class",
     "spur_shape",
-    "sepal_apex",
     "sepal_appendage_length",
     "sepal_appendage_tip",
     "pedicel_bracteoles_position"
@@ -53,6 +73,8 @@
   "default_trait_count": 9,
   "group_codes": {
     "structure": [
+      "viola_group",
+      "basal_rosette",
       "life_cycle",
       "growth_habit",
       "leafy_stem",
@@ -71,6 +93,18 @@
       "style_hairiness",
       "style_stigma_shape"
     ]
+  },
+  "state_text": {
+    "sepal_apex": {
+      "acute": {
+        "explanation_de": "Die Kelchblätter laufen vorne in eine erkennbare Spitze aus. Die Anhängsel sitzen am anderen Ende des Kelchblatts.",
+        "explanation_en": "The sepals taper to a distinct point. Check the tip opposite the basal appendage."
+      },
+      "obtuse": {
+        "explanation_de": "Die Kelchblätter enden vorne stumpf oder abgerundet.",
+        "explanation_en": "The sepal tips are blunt or rounded."
+      }
+    }
   },
   "drawings": {}
 }

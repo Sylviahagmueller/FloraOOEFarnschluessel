@@ -1,0 +1,144 @@
+{
+  "traits": [
+    {
+      "code": "viola_group",
+      "label_de": "Veilchengruppe",
+      "label_en": "Violet group",
+      "description_de": "Wähle die Gruppe, wenn du sie erkennst.",
+      "description_en": "Choose the group if you can recognise it.",
+      "role": "primary",
+      "states": [
+        {
+          "code": "biflora",
+          "label_de": "Zweiblüten-Veilchen (Viola biflora)",
+          "label_en": "Two-flowered violet (Viola biflora)",
+          "explanation_de": "Gelbe Blüte und nierenförmige Laubblätter. Der Narbenkopf ist zweilappig.",
+          "explanation_en": "Yellow flowers and kidney-shaped leaves. The stigma head is two-lobed."
+        },
+        {
+          "code": "pansies",
+          "label_de": "Stiefmütterchen",
+          "label_en": "Pansies",
+          "explanation_de": "Die beiden seitlichen Kronblätter sind nach oben gerichtet. Nach Erkennung des Zweiblüten-Veilchens bleiben hier die Stiefmütterchen der Sektion Melanium.",
+          "explanation_en": "The two lateral petals point upwards. This group corresponds to section Melanium after separating the two-flowered violet."
+        },
+        {
+          "code": "true_violets",
+          "label_de": "Eigentliche Veilchen",
+          "label_en": "True violets",
+          "explanation_de": "Die beiden seitlichen Kronblätter sind meist nach unten gerichtet. Beim Wiesen-Veilchen (Viola hirta) können sie abweichend nach oben zeigen.",
+          "explanation_en": "The two lateral petals usually point downwards. In hairy violet (Viola hirta), they can point upwards."
+        }
+      ]
+    },
+    {
+      "code": "basal_rosette",
+      "label_de": "Grundblattrosette",
+      "label_en": "Basal rosette",
+      "description_de": "Achte auf mehrere gedrängt stehende Grundblätter am Sprossgrund. Ein einzelnes Grundblatt zählt nicht als Rosette.",
+      "description_en": "Look for several basal leaves grouped closely at the base of the shoot. A single basal leaf does not form a rosette.",
+      "role": "primary",
+      "states": [
+        { "code": "present", "label_de": "vorhanden", "label_en": "present" },
+        { "code": "absent", "label_de": "fehlend", "label_en": "absent" }
+      ]
+    },
+    {
+      "code": "habitat_type",
+      "label_de": "Standort",
+      "label_en": "Habitat",
+      "description_de": "Wähle passende Lebensräume. Ein Fund im Gebirge kann zugleich auf einer Wiese, im Wald oder auf Fels liegen.",
+      "description_en": "Select suitable habitats. A mountain site can also be grassland, woodland or rock.",
+      "role": "ecology",
+      "states": [
+        { "code": "mountain", "label_de": "Gebirge", "label_en": "Mountains" },
+        { "code": "peatland", "label_de": "Moor", "label_en": "Peatland" },
+        { "code": "wetland", "label_de": "Feuchtgebiet", "label_en": "Wetland" },
+        { "code": "woodland", "label_de": "Wald und Gebüsch", "label_en": "Woodland and scrub" },
+        { "code": "grassland", "label_de": "Wiese, Weide und Rasen", "label_en": "Meadows, pasture and grassland" },
+        { "code": "rock_sand", "label_de": "Fels, Schutt und Sand", "label_en": "Rock, scree and sand" },
+        { "code": "disturbed", "label_de": "Acker und Siedlungsflächen", "label_en": "Arable and disturbed ground" }
+      ]
+    }
+  ],
+  "values_by_taxon": {
+    "VI0001": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0002": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0003": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0004": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0005": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0006": { "viola_group": ["pansies"], "basal_rosette": ["present"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0007": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["grassland", "rock_sand"] },
+    "VI0008": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["disturbed", "grassland"] },
+    "VI0009": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["disturbed", "grassland"] },
+    "VI0010": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["disturbed", "grassland"] },
+    "VI0011": { "viola_group": ["biflora"], "basal_rosette": ["unknown"], "habitat_type": ["mountain", "rock_sand", "woodland"] },
+    "VI0012": { "viola_group": ["pansies"], "basal_rosette": ["present"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0013": { "viola_group": ["pansies"], "basal_rosette": ["present"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0014": { "viola_group": ["pansies"], "basal_rosette": ["present"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0015": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["grassland", "woodland"] },
+    "VI0016": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["grassland", "woodland"] },
+    "VI0017": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["grassland", "wetland"] },
+    "VI0018": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0019": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["woodland", "wetland"] },
+    "VI0020": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["grassland", "woodland"] },
+    "VI0021": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["grassland"] },
+    "VI0022": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["mountain", "grassland"] },
+    "VI0023": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0024": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland", "disturbed"] },
+    "VI0025": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["peatland", "wetland", "grassland", "woodland"] },
+    "VI0026": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["mountain", "woodland", "grassland", "rock_sand"] },
+    "VI0027": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["peatland", "wetland", "grassland"] },
+    "VI0028": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["mountain", "woodland", "rock_sand"] },
+    "VI0029": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland"] },
+    "VI0030": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland", "grassland"] },
+    "VI0031": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["grassland", "woodland", "rock_sand", "disturbed"] },
+    "VI0032": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["grassland", "disturbed"] },
+    "VI0033": { "viola_group": ["true_violets"], "basal_rosette": ["absent"], "habitat_type": ["peatland", "wetland", "grassland", "woodland"] },
+    "VI0034": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland", "grassland", "disturbed"] },
+    "VI0035": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["unknown"] },
+    "VI0036": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["woodland", "grassland", "disturbed"] },
+    "VI0037": { "viola_group": ["true_violets"], "basal_rosette": ["present"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0038": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["grassland", "disturbed", "mountain", "rock_sand"] },
+    "VI0039": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["rock_sand"] },
+    "VI0040": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["mountain", "grassland"] },
+    "VI0041": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["mountain", "grassland", "rock_sand"] },
+    "VI0042": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["grassland", "disturbed"] },
+    "VI0043": { "viola_group": ["true_violets"], "basal_rosette": ["unknown"], "habitat_type": ["woodland"] },
+    "VI0044": { "viola_group": ["pansies"], "basal_rosette": ["unknown"], "habitat_type": ["disturbed"] }
+  },
+  "sources": [
+    {
+      "url": "https://www.zobodat.at/pdf/BZS_SBEF03_0001-1392.pdf#page=431",
+      "description_de": "Fischer et al. (2008), S. 430–436. Grundlage für die drei Gruppen, die Stellung der Grundblätter und die meisten Standortzuordnungen. Bei den Varietäten von V. alba wurde der Standort der Art übernommen."
+    },
+    {
+      "url": "https://www.infoflora.ch/de/flora/viola.html",
+      "description_de": "Flora Helvetica, Schlüssel zur Gattung Viola. Ergänzung zur Grundblattrosette bei stängeltragenden Arten und zu einzelnen alpinen Sippen."
+    },
+    {
+      "url": "https://www.burgenlandflora.at/flora/detail/viola-mirabilis/",
+      "description_de": "Grundrosette bei V. mirabilis am Beginn der Blütezeit."
+    },
+    {
+      "url": "https://botany.cz/cs/viola-calcarata/",
+      "description_de": "Grundblattrosette bei V. calcarata und seiner Nominat-Unterart. Beim kurzen Stängel von subsp. zoysii dienen die grundständigen Blätter des österreichischen Schlüssels als Beleg."
+    },
+    {
+      "url": "https://www.preslia.cz/archive/Preslia_61_1989_315-319.pdf#page=3",
+      "description_de": "Dünenstandorte für subsp. curtisii sowie Bergwiesen für subsp. polychroma. Die österreichische Namensanwendung von curtisii bleibt offen."
+    },
+    {
+      "url": "https://www.sciencedirect.com/org/science/article/pii/S131420112400033X",
+      "description_de": "Standorte von V. suavis und Abgrenzung weißblühender Sippen. Für den älteren Namen var. albida bleibt die Standortzuordnung offen."
+    },
+    {
+      "url": "https://www.flora.uni-bayreuth.de/Publikationen/2010-12-20_Viola_Vollrath.pdf",
+      "description_de": "Waldstandorte der Hybride V. × bavarica im Artenkomplex von V. reichenbachiana und V. riviniana."
+    },
+    {
+      "url": "https://floraweb.de/php/artenhome.php?name-use-id=6391",
+      "description_de": "Wald, Gebüsch und Magerrasen als Lebensräume für V. riviniana."
+    }
+  ]
+}
