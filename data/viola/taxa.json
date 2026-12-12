@@ -14,6 +14,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -30,11 +33,17 @@
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "unknown"
+      ],
       "leaf_shape": [
         "ovate"
       ],
       "leaf_base": [
         "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
       ],
       "flower_scent": [
         "strong"
@@ -42,17 +51,57 @@
       "stolon_type": [
         "aboveground"
       ],
+      "leaf_hairiness": [
+        "glabrous",
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
       "stipule_shape": [
-        "linear"
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
       ],
       "stipule_fringe_length": [
         "long"
       ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "greenish",
+        "yellowish",
+        "violet"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
       "spur_shape": [
-        "straight"
+        "straight",
+        "slightly_curved"
       ],
       "sepal_apex": [
         "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
       ],
       "nectary_width_class": [
         "narrow"
@@ -60,11 +109,21 @@
       "nectary_curvature": [
         "weakly_curved"
       ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
       "capsule_hairiness": [
         "hairy"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "brown",
+        "beige"
       ]
     },
     "diagnostic_values": {
@@ -92,6 +151,12 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -101,20 +166,109 @@
       "stolons": [
         "present"
       ],
+      "flower_color": [
+        "white",
+        "violet"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
         "strong"
       ],
+      "stolon_type": [
+        "aboveground"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
       "leaf_margin": [
         "crenate"
+      ],
+      "stipule_shape": [
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "long"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "yellowish",
+        "greenish"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "hairy"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "brown",
+        "beige"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "spur_color": [
+        "greenish"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -128,8 +282,121 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "present"
+      ],
+      "flower_color": [
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong"
+      ],
+      "stolon_type": [
+        "aboveground"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "long"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "hairy"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "flower_color": [
+        "white"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -144,6 +411,12 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -157,23 +430,101 @@
         "white",
         "violet"
       ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
         "strong"
+      ],
+      "stolon_type": [
+        "aboveground"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
       ],
       "leaf_margin": [
         "crenate"
       ],
+      "stipule_shape": [
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "long"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
       "spur_color": [
         "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "hairy"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {
+      "flower_color": [
+        "white"
+      ],
       "spur_color": [
         "violet"
       ]
@@ -192,11 +543,120 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "present"
+      ],
+      "flower_color": [
+        "violet"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong"
+      ],
+      "stolon_type": [
+        "aboveground"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "long"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "hairy"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
       "flower_color": [
         "violet"
       ]
     },
-    "diagnostic_values": {},
     "review_status": "draft"
   },
   {
@@ -210,7 +670,119 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "violet",
+        "blue"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "large",
+        "medium"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "truncate",
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "glabrous"
+      ],
+      "upper_leaf_hair_position": [
+        "absent"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "small"
+      ],
+      "spur_color": [
+        "violet",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
     "diagnostic_values": {},
     "review_status": "draft"
   },
@@ -225,8 +797,123 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "violet"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "truncate",
+        "cuneate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower",
+        "middle"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "hairy",
+        "glabrous"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "beige"
+      ]
+    },
+    "diagnostic_values": {
+      "pedicel_bracteoles_position": [
+        "lower"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -244,35 +931,115 @@
       "life_cycle": [
         "annual"
       ],
+      "growth_habit": [
+        "erect",
+        "ascending"
+      ],
       "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
         "present"
       ],
       "stolons": [
         "absent"
       ],
       "flower_color": [
-        "multicolored"
+        "multicolored",
+        "white",
+        "yellow",
+        "violet"
       ],
       "flower_type": [
         "pansy_type"
       ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
       "leaf_division": [
         "undivided"
+      ],
+      "flower_scent": [
+        "absent",
+        "strong"
+      ],
+      "stolon_type": [
+        "not_applicable"
       ],
       "leaf_hairiness": [
         "sparse"
       ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
         "pinnately_divided"
       ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
       "sepal_apex": [
         "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {},
@@ -293,31 +1060,121 @@
       "life_cycle": [
         "annual"
       ],
+      "growth_habit": [
+        "erect"
+      ],
       "leafy_stem": [
         "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "absent"
       ],
       "flower_color": [
         "yellow",
         "white",
-        "violet"
+        "violet",
+        "multicolored"
       ],
       "flower_type": [
         "pansy_type"
       ],
+      "flower_size_class": [
+        "medium"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
         "absent"
       ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
         "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "flower_scent": [
+        "absent"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -332,18 +1189,127 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "annual",
+        "biennial"
+      ],
+      "growth_habit": [
+        "erect"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "absent"
+      ],
       "flower_color": [
         "yellow",
-        "violet"
+        "violet",
+        "multicolored",
+        "white",
+        "blue"
       ],
       "flower_type": [
         "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "flower_size_class": [
+        "large"
       ],
       "flower_scent": [
         "strong"
       ]
     },
-    "diagnostic_values": {},
     "review_status": "draft"
   },
   {
@@ -358,14 +1324,119 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "ascending",
+        "erect"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "yellow"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "reniform"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
       "leaf_hairiness": [
         "sparse"
       ],
+      "upper_leaf_hair_position": [
+        "both"
+      ],
+      "leaf_margin": [
+        "crenate",
+        "serrate"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
       "stipule_fringe_shape": [
         "absent"
+      ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "small"
+      ],
+      "spur_color": [
+        "yellowish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "bilobed"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "style_stigma_shape": [
+        "bilobed"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -380,11 +1451,121 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "ascending"
+      ],
       "leafy_stem": [
         "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "violet",
+        "yellow",
+        "white",
+        "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "large"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "long"
+      ],
+      "spur_shape": [
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "unknown"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "spur_length_class": [
+        "long"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -398,8 +1579,122 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "violet",
+        "white",
+        "yellow",
+        "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "long"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "unknown"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "spur_length_class": [
+        "long"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -413,8 +1708,124 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "yellow"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "orbicular"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "long"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "unknown"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "flower_color": [
+        "yellow"
+      ],
+      "leaf_shape": [
+        "orbicular"
+      ],
+      "spur_length_class": [
+        "long"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -432,11 +1843,15 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "unknown"
+      ],
       "leafy_stem": [
         "present"
       ],
       "basal_leaves": [
-        "absent"
+        "absent",
+        "present"
       ],
       "stolons": [
         "absent"
@@ -447,14 +1862,97 @@
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
       "leaf_base": [
-        "cordate"
+        "cordate",
+        "truncate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "lanceolate"
       ],
       "stipule_fringe_shape": [
-        "broad"
+        "broad",
+        "narrow"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "small",
+        "medium"
+      ],
+      "spur_color": [
+        "greenish",
+        "whitish",
+        "yellowish"
+      ],
+      "spur_length_class": [
+        "medium",
+        "long",
+        "short"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
       ],
       "capsule_hairiness": [
         "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {
@@ -476,11 +1974,112 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "ascending"
+      ],
       "leafy_stem": [
         "present"
       ],
+      "basal_leaves": [
+        "absent"
+      ],
+      "stolons": [
+        "absent"
+      ],
       "flower_color": [
-        "violet"
+        "violet",
+        "blue"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "small"
+      ],
+      "spur_color": [
+        "yellowish"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "short",
+        "medium"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {},
@@ -497,8 +2096,122 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "absent",
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "blue",
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate",
+        "truncate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "whitish"
+      ],
+      "spur_length_class": [
+        "medium",
+        "long"
+      ],
+      "spur_shape": [
+        "straight"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "spur_shape": [
+        "straight"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -512,8 +2225,122 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "violet",
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "dense"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "hairy"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "brown",
+        "beige"
+      ]
+    },
+    "diagnostic_values": {
+      "pedicel_bracteoles_position": [
+        "upper"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -527,7 +2354,115 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "erect"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "absent"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "blue"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "truncate",
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "sparse",
+        "dense"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "greenish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "multiple_lines"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "brown"
+      ]
+    },
     "diagnostic_values": {},
     "review_status": "draft"
   },
@@ -546,6 +2481,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -556,10 +2494,14 @@
         "absent"
       ],
       "flower_color": [
-        "violet"
+        "violet",
+        "white"
       ],
       "flower_type": [
         "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
       ],
       "leaf_shape": [
         "ovate"
@@ -567,28 +2509,90 @@
       "leaf_base": [
         "cordate"
       ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
         "absent"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "dense"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
       ],
       "stipule_shape": [
         "lanceolate"
       ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
       "stipule_fringe_length": [
         "short"
       ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "slightly_curved"
+      ],
       "sepal_apex": [
         "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower",
+        "middle"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "hairy"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {
       "stipule_fringe_length": [
         "short"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower"
       ]
     },
     "review_status": "draft"
@@ -605,15 +2609,126 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "annual"
+      ],
+      "growth_habit": [
+        "erect",
+        "prostrate"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "unknown"
+      ],
       "flower_color": [
         "yellow",
-        "white"
+        "white",
+        "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "small"
+      ],
+      "leaf_shape": [
+        "orbicular",
+        "lanceolate",
+        "ovate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "absent"
+      ],
+      "stolon_type": [
+        "unknown"
       ],
       "leaf_hairiness": [
         "dense"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate",
+        "serrate"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "small"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "flower_size_class": [
+        "small"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -627,8 +2742,125 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "ascending"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "present"
+      ],
+      "flower_color": [
+        "yellow",
+        "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "orbicular",
+        "ovate",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "underground"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "yellowish",
+        "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "unknown"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "brown"
+      ]
+    },
+    "diagnostic_values": {
+      "stolons": [
+        "present"
+      ],
+      "stolon_type": [
+        "underground"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -646,6 +2878,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "unknown"
+      ],
       "leafy_stem": [
         "present"
       ],
@@ -661,11 +2896,32 @@
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "unknown"
+      ],
       "leaf_shape": [
         "ovate"
       ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
         "strong"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
       ],
       "stipule_shape": [
         "lanceolate"
@@ -673,20 +2929,60 @@
       "stipule_fringe_shape": [
         "absent"
       ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
       "spur_color": [
-        "greenish"
+        "greenish",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
       ],
       "sepal_apex": [
         "acute"
       ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
       "petiole_hair_distribution": [
-        "one_line"
+        "one_line",
+        "multiple_lines"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {},
@@ -707,6 +3003,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -717,14 +3016,25 @@
         "present"
       ],
       "flower_color": [
-        "violet"
+        "violet",
+        "white"
       ],
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "unknown"
+      ],
       "leaf_shape": [
         "orbicular",
-        "ovate"
+        "ovate",
+        "reniform"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
       ],
       "flower_scent": [
         "strong"
@@ -732,11 +3042,35 @@
       "stolon_type": [
         "aboveground"
       ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
       "stipule_shape": [
-        "ovate"
+        "ovate",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
       ],
       "stipule_fringe_length": [
         "short"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
       ],
       "spur_shape": [
         "straight"
@@ -744,17 +3078,39 @@
       "sepal_apex": [
         "obtuse"
       ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
       "nectary_width_class": [
         "broad"
       ],
       "nectary_curvature": [
         "strongly_curved"
       ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
       "capsule_hairiness": [
         "hairy"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {
@@ -782,32 +3138,121 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "present"
       ],
       "flower_color": [
         "violet"
       ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
       "leaf_shape": [
-        "reniform"
+        "reniform",
+        "orbicular",
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
       ],
       "flower_scent": [
         "absent"
       ],
+      "stolon_type": [
+        "aboveground"
+      ],
       "leaf_hairiness": [
         "glabrous"
       ],
+      "upper_leaf_hair_position": [
+        "absent"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
+      "stipule_fringe_length": [
+        "short"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
       "sepal_apex": [
         "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower",
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "oblique_disc"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "style_stigma_shape": [
+        "oblique_disc"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -825,23 +3270,109 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
       "basal_leaves": [
         "present"
       ],
+      "stolons": [
+        "unknown"
+      ],
       "flower_color": [
         "violet"
       ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "orbicular",
+        "reniform"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
       "leaf_division": [
-        "pinnatisect"
+        "unknown"
       ],
       "flower_scent": [
-        "strong"
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
       ],
       "capsule_hairiness": [
         "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {},
@@ -858,8 +3389,121 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "absent"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "violet"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "cuneate",
+        "truncate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "glabrous"
+      ],
+      "upper_leaf_hair_position": [
+        "absent"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "medium",
+        "large"
+      ],
+      "spur_color": [
+        "greenish",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "glabrous"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "brown"
+      ]
+    },
+    "diagnostic_values": {
+      "style_hairiness": [
+        "glabrous"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -874,17 +3518,119 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "violet",
+        "blue"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
       ],
       "flower_scent": [
         "strong"
       ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "glabrous",
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
       "capsule_hairiness": [
         "glabrous"
       ]
     },
-    "diagnostic_values": {},
     "review_status": "draft"
   },
   {
@@ -902,6 +3648,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "unknown"
+      ],
       "leafy_stem": [
         "present"
       ],
@@ -917,38 +3666,92 @@
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "medium"
+      ],
       "leaf_shape": [
         "ovate"
       ],
       "leaf_base": [
         "cordate"
       ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "absent"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
       "upper_leaf_hair_position": [
         "lamina"
       ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
-        "lanceolate"
+        "lanceolate",
+        "linear"
       ],
       "stipule_fringe_shape": [
         "filiform"
       ],
+      "stipule_fringe_length": [
+        "long"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
       "spur_color": [
         "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
       ],
       "sepal_apex": [
         "acute"
       ],
       "sepal_appendage_length": [
-        "short"
+        "short",
+        "medium"
       ],
       "sepal_appendage_tip": [
         "entire"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {
@@ -985,6 +3788,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "unknown"
+      ],
       "leafy_stem": [
         "present"
       ],
@@ -995,10 +3801,15 @@
         "absent"
       ],
       "flower_color": [
-        "violet"
+        "violet",
+        "blue"
       ],
       "flower_type": [
         "violet_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
       ],
       "leaf_shape": [
         "ovate"
@@ -1006,23 +3817,88 @@
       "leaf_base": [
         "cordate"
       ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "absent"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "glabrous",
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "absent",
+        "both"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
         "lanceolate"
       ],
       "stipule_fringe_shape": [
         "filiform"
       ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
       "spur_color": [
-        "whitish"
+        "whitish",
+        "blue",
+        "violet"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "slightly_curved",
+        "straight"
       ],
       "sepal_apex": [
         "acute"
+      ],
+      "sepal_appendage_length": [
+        "short",
+        "medium",
+        "long"
+      ],
+      "sepal_appendage_tip": [
+        "notched"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {
@@ -1047,8 +3923,118 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "blue",
+        "violet",
+        "white",
+        "yellow"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "weak"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "sparse",
+        "dense"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "ovate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
       "capsule_hairiness": [
-        "hairy"
+        "hairy",
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {},
@@ -1065,7 +4051,120 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "blue",
+        "violet",
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "reniform"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate",
+        "serrate"
+      ],
+      "stipule_shape": [
+        "linear",
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "absent"
+      ],
+      "stipule_fringe_length": [
+        "not_applicable"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "strongly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "short",
+        "medium"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "glabrous"
+      ],
+      "style_stigma_shape": [
+        "oblique_disc"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "beige",
+        "bronze"
+      ]
+    },
     "diagnostic_values": {},
     "review_status": "draft"
   },
@@ -1080,8 +4179,122 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "absent"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "truncate",
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "absent"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "glabrous",
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "greenish",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "short"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "medium"
+      ],
+      "sepal_appendage_tip": [
+        "entire",
+        "notched"
+      ],
+      "pedicel_bracteoles_position": [
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "brown"
+      ]
+    },
+    "diagnostic_values": {
+      "style_hairiness": [
+        "hairy"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -1099,6 +4312,9 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "rosette"
+      ],
       "leafy_stem": [
         "absent"
       ],
@@ -1106,37 +4322,113 @@
         "present"
       ],
       "stolons": [
-        "present"
+        "present",
+        "absent"
       ],
       "flower_color": [
-        "violet"
+        "violet",
+        "blue",
+        "white"
       ],
       "flower_type": [
         "violet_type"
       ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
       "leaf_base": [
         "cordate"
       ],
+      "leaf_division": [
+        "undivided"
+      ],
       "flower_scent": [
-        "strong"
+        "strong",
+        "weak"
       ],
       "stolon_type": [
         "underground"
       ],
+      "leaf_hairiness": [
+        "glabrous",
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
         "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "blue",
+        "violet"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "straight",
+        "slightly_curved"
       ],
       "sepal_apex": [
         "obtuse"
       ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
       "capsule_hairiness": [
-        "hairy"
+        "hairy",
+        "glabrous"
       ],
       "capsule_position": [
         "prostrate"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
-    "diagnostic_values": {},
+    "diagnostic_values": {
+      "pedicel_bracteoles_position": [
+        "lower"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -1150,8 +4442,121 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong",
+        "weak"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "blue",
+        "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "hairy",
+        "glabrous"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "flower_color": [
+        "white"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -1165,7 +4570,117 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "blue",
+        "violet"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong",
+        "weak"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "blue",
+        "violet"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "hairy",
+        "glabrous"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
     "diagnostic_values": {},
     "review_status": "draft"
   },
@@ -1180,8 +4695,121 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "rosette"
+      ],
+      "leafy_stem": [
+        "absent"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "absent"
+      ],
+      "flower_color": [
+        "violet",
+        "white"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "unknown"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "truncate",
+        "cordate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "strong"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "lanceolate"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "small"
+      ],
+      "spur_color": [
+        "violet",
+        "whitish"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "slightly_curved"
+      ],
+      "sepal_apex": [
+        "obtuse"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "lower"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "hooked"
+      ],
+      "capsule_hairiness": [
+        "hairy"
+      ],
+      "capsule_position": [
+        "prostrate"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
+    "diagnostic_values": {
+      "pedicel_bracteoles_position": [
+        "lower"
+      ]
+    },
     "review_status": "draft"
   },
   {
@@ -1196,29 +4824,121 @@
     "habitat_de": "",
     "habitat_en": "",
     "values": {
+      "life_cycle": [
+        "annual",
+        "biennial",
+        "perennial"
+      ],
+      "growth_habit": [
+        "erect",
+        "ascending"
+      ],
       "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
         "present"
       ],
       "stolons": [
         "absent"
       ],
+      "flower_color": [
+        "violet",
+        "yellow",
+        "multicolored",
+        "white"
+      ],
       "flower_type": [
         "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "ovate",
+        "orbicular",
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "cuneate",
+        "cordate"
       ],
       "leaf_division": [
         "undivided"
       ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "not_applicable"
+      ],
+      "leaf_hairiness": [
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
       "stipule_shape": [
         "pinnately_divided"
       ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
       "sepal_apex": [
         "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "entire"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
       ],
       "capsule_hairiness": [
         "glabrous"
       ],
       "capsule_position": [
         "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {},
@@ -1238,6 +4958,111 @@
     "values": {
       "life_cycle": [
         "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "present"
+      ],
+      "flower_color": [
+        "yellow",
+        "blue",
+        "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "cuneate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {},
@@ -1258,8 +5083,114 @@
       "life_cycle": [
         "perennial"
       ],
+      "growth_habit": [
+        "ascending",
+        "erect"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "unknown"
+      ],
       "flower_color": [
-        "violet"
+        "violet",
+        "yellow",
+        "multicolored",
+        "blue"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "lanceolate"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate",
+        "serrate"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "long"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {},
@@ -1278,10 +5209,113 @@
     "habitat_en": "",
     "values": {
       "life_cycle": [
-        "perennial"
+        "perennial",
+        "biennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "unknown"
       ],
       "flower_color": [
-        "yellow"
+        "yellow",
+        "blue",
+        "violet"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "unknown"
       ]
     },
     "diagnostic_values": {},
@@ -1301,7 +5335,20 @@
     "values": {
       "life_cycle": [
         "annual",
-        "biennial"
+        "biennial",
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "unknown"
       ],
       "flower_color": [
         "violet",
@@ -1309,6 +5356,95 @@
         "white",
         "yellow",
         "multicolored"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "absent"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "straight"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "long"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "hairy"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "erect"
+      ],
+      "seed_characteristics": [
+        "brown"
       ]
     },
     "diagnostic_values": {},
@@ -1325,7 +5461,116 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "unknown"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "unknown"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "violet",
+        "blue"
+      ],
+      "flower_type": [
+        "violet_type"
+      ],
+      "flower_size_class": [
+        "medium",
+        "large"
+      ],
+      "leaf_shape": [
+        "unknown"
+      ],
+      "leaf_base": [
+        "unknown"
+      ],
+      "leaf_division": [
+        "unknown"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "unknown"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "unknown"
+      ],
+      "stipule_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "violet",
+        "blue"
+      ],
+      "spur_length_class": [
+        "unknown"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "unknown"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "unknown"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "unknown"
+      ],
+      "capsule_hairiness": [
+        "unknown"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "unknown"
+      ]
+    },
     "diagnostic_values": {},
     "review_status": "draft"
   },
@@ -1340,8 +5585,122 @@
     "description_en": "",
     "habitat_de": "",
     "habitat_en": "",
-    "values": {},
-    "diagnostic_values": {},
+    "values": {
+      "life_cycle": [
+        "perennial"
+      ],
+      "growth_habit": [
+        "erect",
+        "ascending"
+      ],
+      "leafy_stem": [
+        "present"
+      ],
+      "basal_leaves": [
+        "present"
+      ],
+      "stolons": [
+        "unknown"
+      ],
+      "flower_color": [
+        "violet",
+        "yellow"
+      ],
+      "flower_type": [
+        "pansy_type"
+      ],
+      "flower_size_class": [
+        "large"
+      ],
+      "leaf_shape": [
+        "ovate"
+      ],
+      "leaf_base": [
+        "cuneate"
+      ],
+      "leaf_division": [
+        "undivided"
+      ],
+      "flower_scent": [
+        "unknown"
+      ],
+      "stolon_type": [
+        "unknown"
+      ],
+      "leaf_hairiness": [
+        "sparse"
+      ],
+      "upper_leaf_hair_position": [
+        "unknown"
+      ],
+      "leaf_margin": [
+        "crenate"
+      ],
+      "stipule_shape": [
+        "pinnately_divided"
+      ],
+      "stipule_fringe_shape": [
+        "unknown"
+      ],
+      "stipule_fringe_length": [
+        "unknown"
+      ],
+      "stipule_size_class": [
+        "unknown"
+      ],
+      "spur_color": [
+        "unknown"
+      ],
+      "spur_length_class": [
+        "short",
+        "medium"
+      ],
+      "spur_shape": [
+        "unknown"
+      ],
+      "sepal_apex": [
+        "acute"
+      ],
+      "sepal_appendage_length": [
+        "long"
+      ],
+      "sepal_appendage_tip": [
+        "unknown"
+      ],
+      "pedicel_bracteoles_position": [
+        "middle",
+        "upper"
+      ],
+      "petiole_hair_distribution": [
+        "unknown"
+      ],
+      "nectary_width_class": [
+        "unknown"
+      ],
+      "nectary_curvature": [
+        "unknown"
+      ],
+      "style_hairiness": [
+        "unknown"
+      ],
+      "style_stigma_shape": [
+        "globose"
+      ],
+      "capsule_hairiness": [
+        "glabrous"
+      ],
+      "capsule_position": [
+        "unknown"
+      ],
+      "seed_characteristics": [
+        "brown"
+      ]
+    },
+    "diagnostic_values": {
+      "flower_size_class": [
+        "large"
+      ]
+    },
     "review_status": "draft"
   }
 ]

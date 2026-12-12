@@ -359,6 +359,13 @@
         "label_en": "pinnatisect",
         "explanation_de": "",
         "explanation_en": ""
+      },
+      {
+        "code": "palmatisect",
+        "label_de": "handschnittig",
+        "label_en": "palmatisect",
+        "explanation_de": "Spreite vom Grund aus handförmig bis nahe zum Ansatz geteilt.",
+        "explanation_en": ""
       }
     ]
   },
@@ -1054,10 +1061,31 @@
     "order": 32,
     "states": [
       {
-        "code": "pending_definition",
-        "label_de": "fachliche Ausprägungen noch zu definieren",
-        "label_en": "states pending botanical definition",
-        "explanation_de": "",
+        "code": "globose",
+        "label_de": "kugeliger Narbenkopf",
+        "label_en": "globose stigma head",
+        "explanation_de": "Kugelig bis kopfig verdickter Narbenkopf.",
+        "explanation_en": ""
+      },
+      {
+        "code": "hooked",
+        "label_de": "hakige Narbe",
+        "label_en": "hooked stigma",
+        "explanation_de": "Hakig ausgebildeter Narbenbereich.",
+        "explanation_en": ""
+      },
+      {
+        "code": "bilobed",
+        "label_de": "zweilappiger Narbenkopf",
+        "label_en": "bilobed stigma head",
+        "explanation_de": "Narbenkopf in zwei Lappen geteilt.",
+        "explanation_en": ""
+      },
+      {
+        "code": "oblique_disc",
+        "label_de": "schräg scheibenförmige Narbe",
+        "label_en": "obliquely disk-shaped stigma",
+        "explanation_de": "Narbenbereich als schräg stehende Scheibe ausgebildet.",
         "explanation_en": ""
       }
     ]
@@ -1132,10 +1160,31 @@
     "order": 35,
     "states": [
       {
-        "code": "pending_definition",
-        "label_de": "fachliche Ausprägungen noch zu definieren",
-        "label_en": "states pending botanical definition",
-        "explanation_de": "",
+        "code": "ochre",
+        "label_de": "ockerfarben",
+        "label_en": "ochre",
+        "explanation_de": "Samenfarbe ocker.",
+        "explanation_en": ""
+      },
+      {
+        "code": "brown",
+        "label_de": "braun",
+        "label_en": "brown",
+        "explanation_de": "Brauntöne einschließlich hell- und goldbraun.",
+        "explanation_en": ""
+      },
+      {
+        "code": "beige",
+        "label_de": "beige",
+        "label_en": "beige",
+        "explanation_de": "Heller beigefarbener Samen.",
+        "explanation_en": ""
+      },
+      {
+        "code": "bronze",
+        "label_de": "bronzefarben",
+        "label_en": "bronze",
+        "explanation_de": "Bronzefarbener Samen.",
         "explanation_en": ""
       }
     ]
