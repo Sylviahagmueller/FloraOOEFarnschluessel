@@ -1,0 +1,66 @@
+{
+  "key_id": "carex",
+  "data_directory": "data/carex",
+  "title_de": "Seggen bestimmen",
+  "title_en": "Identify sedges",
+  "page_title_de": "FloraOOE – Seggen",
+  "page_title_en": "FloraOOE – Sedges",
+  "eyebrow_de": "FLORAOOE · CAREX",
+  "eyebrow_en": "FLORAOOE · CAREX",
+  "notice_de": "TESTVERSION – Die botanischen Merkmale und das Vorkommen in Oberösterreich werden noch geprüft.",
+  "notice_en": "TEST VERSION – The botanical characters and occurrence in Upper Austria are still under review.",
+  "groupSori_de": "Ähren und Fruchtschläuche",
+  "groupSori_en": "Spikes and utricles",
+  "groupSurface_de": "Stängel und Blätter",
+  "groupSurface_en": "Stems and leaves",
+  "default_traits": [
+    "spike_type",
+    "stigma_count",
+    "male_flower_position"
+  ],
+  "default_open_traits": ["spike_type"],
+  "suggestion_requires_filter": true,
+  "simple_traits": [
+    "spike_type",
+    "stigma_count",
+    "male_flower_position",
+    "glume_color",
+    "utricle_beak",
+    "habitat_main_refined"
+  ],
+  "extended_traits": [
+    "spike_type",
+    "stigma_count",
+    "male_flower_position",
+    "glume_color",
+    "utricle_beak",
+    "habitat_main_refined",
+    "growth_habit",
+    "stem_cross_section",
+    "stem_roughness",
+    "leaf_color",
+    "basal_sheath_color",
+    "male_spike_count",
+    "female_spike_count",
+    "female_spike_shape",
+    "female_spike_stalk",
+    "spikes_spacing",
+    "utricle_hairiness",
+    "moisture_preference",
+    "altitudinal_belt",
+    "flowering_months"
+  ],
+  "group_codes": {
+    "structure": ["growth_habit"],
+    "surface": [
+      "stem_cross_section", "stem_roughness", "leaf_color", "leaf_hairiness",
+      "ligule_shape", "basal_sheath_color", "basal_sheath_fibrous"
+    ],
+    "sori": [
+      "spike_type", "stigma_count", "male_flower_position", "male_spike_count",
+      "female_spike_count", "female_spike_shape", "female_spike_stalk", "spikes_spacing",
+      "bract_sheath", "bract_length", "glume_color", "glume_apex", "utricle_shape",
+      "utricle_beak", "utricle_hairiness", "utricle_veins", "utricle_orientation", "utricle_winged"
+    ]
+  }
+}

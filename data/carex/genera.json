@@ -1,0 +1,41 @@
+[
+  {
+    "genus_id": "SUB001",
+    "genus_name": "Carex subg. Vignea",
+    "german_name": "",
+    "description_de": "Gleichährige Seggen: mehrere ähnliche Ähren mit männlichen und weiblichen Blüten, meist zwei Narben.",
+    "description_en": "Homostachyous sedges: several similar spikes with male and female flowers, mostly two stigmas.",
+    "diagnostic_notes_de": "",
+    "diagnostic_notes_en": "",
+    "source_urls": "",
+    "review_status": "draft"
+  },
+  {
+    "genus_id": "SUB002",
+    "genus_name": "Carex subg. Carex",
+    "german_name": "",
+    "description_de": "Verschiedenährige Seggen: männliche Ähren oben, weibliche darunter, meist drei Narben.",
+    "description_en": "Heterostachyous sedges: male spikes above, female spikes below, mostly three stigmas.",
+    "diagnostic_notes_de": "",
+    "diagnostic_notes_en": "",
+    "source_urls": "",
+    "review_status": "draft"
+  },
+  {
+    "genus_id": "SUB003",
+    "genus_name": "Carex subg. Psyllophora",
+    "german_name": "",
+    "description_de": "Seggen mit einer einzigen endständigen Ähre.",
+    "description_en": "Sedges with a single terminal spike.",
+    "diagnostic_notes_de": "",
+    "diagnostic_notes_en": "",
+    "source_urls": "",
+    "review_status": "draft"
+  },
+  {
+    "genus_id": "CXG01",
+    "genus_name": "Carex",
+    "description_de": "Seggen: Blüten eingeschlechtig. Die weibliche Blüte steckt in einem Fruchtschlauch (Utriculus), aus dem nur die 2 oder 3 Narben herausragen. Für die Bestimmung sind reife Fruchtschläuche fast immer nötig.",
+    "description_en": "Sedges: flowers unisexual. The female flower is enclosed in a utricle from which only the 2 or 3 stigmas protrude. Ripe utricles are almost always needed for identification."
+  }
+]

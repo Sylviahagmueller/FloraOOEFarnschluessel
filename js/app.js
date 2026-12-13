@@ -1,4 +1,4 @@
-const keyId = location.pathname.match(/\/(farne|viola)\/?$/i)?.[1]?.toLowerCase() || 'farne';
+const keyId = location.pathname.match(/\/(farne|viola|carex)(?:\/index\.html|\/)?$/i)?.[1]?.toLowerCase() || 'farne';
 const appBase = new URL('./', document.baseURI);
 const configUrl = new URL('config/' + keyId + '.json', appBase);
 configUrl.search = new URL(import.meta.url).search;
@@ -45,14 +45,18 @@ const I18N={
 };
 for (const language of ['de','en']) {
  const suffix = '_' + language;
- for (const field of ['headline','subtitle','eyebrow']) {
+ for (const field of ['headline','subtitle','eyebrow','notice','groupSori','groupSurface']) {
   const configField = field === 'headline' ? 'title' + suffix : field + suffix;
   if (keyConfig[configField]) I18N[language][field] = keyConfig[configField];
  }
 }
 I18N.de.keySelection = 'Bestimmungsschlüssel';
 I18N.en.keySelection = 'Identification key';
-document.getElementById('plant-group')?.addEventListener('change', e => { location.href = new URL(e.target.value === 'farne' ? 'farne/' : 'viola/', appBase).href; });
+I18N.de.carexKey = 'Carex (Testversion)';
+I18N.en.carexKey = 'Carex (test version)';
+document.getElementById('plant-group')?.addEventListener('change', e => {
+ location.href = new URL(e.target.value + '/', appBase).href;
+});
 const byCode=Object.fromEntries(traits.map(t=>[t.code,t]));
 let savedLang='de';try{savedLang=localStorage.getItem('floraooe-language')||'de'}catch{}
 const state={lang:savedLang==='en'?'en':'de',filters:{},collapsed:new Set(),query:'',traitLevel:'simple',catalogOpen:new Set(),identificationGroup:null};
@@ -270,7 +274,9 @@ function detail(taxon){
  const habitat=txt(taxon,'habitat');
  const genusName=taxon.name.split(' ')[0];
  const genus=generaByName[genusName];
- const genusHtml=genus?`<details class="genus-detail"><summary>${state.lang==='en'?'About the genus':'Über die Gattung'} <i>${escape(genusName)}</i></summary><div><p>${escape(txt(genus,'description'))}</p><p><strong>${state.lang==='en'?'Distinguishing features':'Unterscheidungsmerkmale'}:</strong> ${escape(txt(genus,'diagnostic_notes'))}</p></div></details>`:'';
+ const genusNotes=txt(genus,'diagnostic_notes');
+ const genusNotesHtml=genusNotes?`<p><strong>${state.lang==='en'?'Distinguishing features':'Unterscheidungsmerkmale'}:</strong> ${escape(genusNotes)}</p>`:'';
+ const genusHtml=genus?`<details class="genus-detail"><summary>${state.lang==='en'?'About the genus':'Über die Gattung'} <i>${escape(genusName)}</i></summary><div><p>${escape(txt(genus,'description'))}</p>${genusNotesHtml}</div></details>`:'';
  const section=(title,body)=>body?`<section class="taxon-detail-section"><h3>${escape(title)}</h3><p>${escape(body)}</p></section>`:'';
  const diagnostic=taxon.diagnostic_values||{};
  const diagnosticItems=Object.entries(diagnostic).flatMap(([code,vals])=>{

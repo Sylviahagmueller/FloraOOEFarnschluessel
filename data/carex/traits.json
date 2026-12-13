@@ -1,0 +1,1556 @@
+[
+  {
+    "code": "growth_habit",
+    "label_de": "Wuchsform",
+    "label_en": "Growth habit",
+    "description_de": "Wächst die Pflanze in dichten Horsten oder bildet sie mit Ausläufern lockere Rasen?",
+    "description_en": "Does the plant grow in dense tussocks or form loose swards with runners?",
+    "role": "primary",
+    "group": "Habit",
+    "order": 10,
+    "states": [
+      {
+        "code": "tussock",
+        "label_de": "dichte Horste",
+        "label_en": "dense tussocks",
+        "explanation_de": "Viele Triebe stehen eng beisammen und bilden einen Horst.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "loose_tufts",
+        "label_de": "lockere Büschel",
+        "label_en": "loose tufts",
+        "explanation_de": "Wenige Triebe in kleinen, lockeren Büscheln.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "creeping_rhizome",
+        "label_de": "mit Ausläufern, rasig",
+        "label_en": "creeping rhizome, sward-forming",
+        "explanation_de": "Triebe einzeln oder zu wenigen entlang kriechender Ausläufer.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "cushion",
+        "label_de": "Polster",
+        "label_en": "cushion",
+        "explanation_de": "Sehr dichte, flache Polster, typisch für Felsstandorte.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "stem_cross_section",
+    "label_de": "Stängelquerschnitt",
+    "label_en": "Stem cross-section",
+    "description_de": "Querschnitt des blühenden Stängels unterhalb des Blütenstands.",
+    "description_en": "Cross-section of the flowering stem below the inflorescence.",
+    "role": "advanced",
+    "group": "Habit",
+    "order": 20,
+    "states": [
+      {
+        "code": "sharply_trigonous",
+        "label_de": "scharf dreikantig",
+        "label_en": "sharply trigonous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "trigonous",
+        "label_de": "dreikantig (ohne nähere Angabe)",
+        "label_en": "trigonous (unspecified)",
+        "explanation_de": "Quelle nennt nur „3kantig“.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "bluntly_trigonous",
+        "label_de": "stumpf dreikantig",
+        "label_en": "bluntly trigonous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "roundish",
+        "label_de": "rundlich",
+        "label_en": "roundish",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "stem_roughness",
+    "label_de": "Stängel rau",
+    "label_en": "Stem roughness",
+    "description_de": "Mit dem Finger von oben nach unten über die Kanten streichen.",
+    "description_en": "Run a finger downwards along the stem angles.",
+    "role": "advanced",
+    "group": "Habit",
+    "order": 30,
+    "states": [
+      {
+        "code": "smooth",
+        "label_de": "glatt",
+        "label_en": "smooth",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "rough_above",
+        "label_de": "oben rau",
+        "label_en": "rough above",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "rough_throughout",
+        "label_de": "durchgehend rau",
+        "label_en": "rough throughout",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "leaf_color",
+    "label_de": "Blattfarbe",
+    "label_en": "Leaf colour",
+    "description_de": "Farbe der Blattoberseite bzw. -unterseite.",
+    "description_en": "Colour of the upper or lower leaf surface.",
+    "role": "advanced",
+    "group": "Leaves",
+    "order": 60,
+    "states": [
+      {
+        "code": "green",
+        "label_de": "grün",
+        "label_en": "green",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "glaucous",
+        "label_de": "blaugrün",
+        "label_en": "glaucous",
+        "explanation_de": "Wachsig bereift, bläulich grün.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "yellowish_green",
+        "label_de": "gelbgrün",
+        "label_en": "yellowish green",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "dark_green",
+        "label_de": "dunkelgrün",
+        "label_en": "dark green",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "leaf_hairiness",
+    "label_de": "Blätter behaart",
+    "label_en": "Leaf hairiness",
+    "description_de": "Blattspreiten und Scheiden auf Haare prüfen (Lupe).",
+    "description_en": "Check blades and sheaths for hairs (hand lens).",
+    "role": "advanced",
+    "group": "Leaves",
+    "order": 70,
+    "states": [
+      {
+        "code": "glabrous",
+        "label_de": "kahl",
+        "label_en": "glabrous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "hairy",
+        "label_de": "behaart",
+        "label_en": "hairy",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "ciliate_margin",
+        "label_de": "nur am Rand bewimpert",
+        "label_en": "margin ciliate only",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "ligule_shape",
+    "label_de": "Blatthäutchen",
+    "label_en": "Ligule",
+    "description_de": "Häutchen am Übergang von Blattscheide zu Blattspreite.",
+    "description_en": "Membrane at the junction of sheath and blade.",
+    "role": "advanced",
+    "group": "Leaves",
+    "order": 80,
+    "states": [
+      {
+        "code": "short",
+        "label_de": "kurz, breiter als lang",
+        "label_en": "short, wider than long",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "long",
+        "label_de": "länger als breit",
+        "label_en": "longer than wide",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "pointed_arch",
+        "label_de": "spitzbogig",
+        "label_en": "pointed arch",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "basal_sheath_color",
+    "label_de": "Farbe der unteren Blattscheiden",
+    "label_en": "Colour of basal sheaths",
+    "description_de": "Farbe der untersten, oft blattlosen Scheiden am Stängelgrund.",
+    "description_en": "Colour of the lowest, often bladeless sheaths at the stem base.",
+    "role": "primary",
+    "group": "Leaves",
+    "order": 90,
+    "states": [
+      {
+        "code": "straw",
+        "label_de": "strohgelb bis hellbraun",
+        "label_en": "straw to pale brown",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "brown",
+        "label_de": "braun",
+        "label_en": "brown",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "dark_brown",
+        "label_de": "dunkel- bis schwarzbraun",
+        "label_en": "dark to blackish brown",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "purplish_red",
+        "label_de": "rot bis purpurn",
+        "label_en": "red to purplish",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "basal_sheath_fibrous",
+    "label_de": "Untere Scheiden zerfasert",
+    "label_en": "Basal sheaths fibrous",
+    "description_de": "Zerfallen die alten Scheiden in ein Fasernetz?",
+    "description_en": "Do old sheaths break up into a fibrous network?",
+    "role": "advanced",
+    "group": "Leaves",
+    "order": 100,
+    "states": [
+      {
+        "code": "yes",
+        "label_de": "ja, netzfaserig",
+        "label_en": "yes, net-fibrous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "no",
+        "label_de": "nein",
+        "label_en": "no",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "spike_type",
+    "label_de": "Ährentyp",
+    "label_en": "Spike arrangement",
+    "description_de": "Eine einzige Ähre, mehrere gleich gebaute Ähren mit männlichen und weiblichen Blüten, oder getrennte männliche und weibliche Ähren?",
+    "description_en": "A single spike, several similar spikes with both male and female flowers, or separate male and female spikes?",
+    "role": "primary",
+    "group": "Inflorescence",
+    "order": 110,
+    "states": [
+      {
+        "code": "single",
+        "label_de": "eine endständige Ähre",
+        "label_en": "single terminal spike",
+        "explanation_de": "Der ganze Blütenstand besteht aus einer Ähre.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "homostachyous",
+        "label_de": "gleichährig",
+        "label_en": "homostachyous",
+        "explanation_de": "Mehrere gleich aussehende Ähren, jede mit männlichen und weiblichen Blüten.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "heterostachyous",
+        "label_de": "verschiedenährig",
+        "label_en": "heterostachyous",
+        "explanation_de": "Oben eine oder mehrere männliche Ähren, darunter weibliche Ähren.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "male_flower_position",
+    "label_de": "Lage der männlichen Blüten",
+    "label_en": "Position of male flowers",
+    "description_de": "Bei gleichährigen Arten: sitzen die männlichen Blüten oben oder unten in jeder Ähre? Bei einer Ähre: oben, unten oder auf getrennten Pflanzen?",
+    "description_en": "In homostachyous species: are the male flowers at the top or bottom of each spike? With a single spike: top, bottom or on separate plants?",
+    "role": "primary",
+    "group": "Inflorescence",
+    "order": 120,
+    "states": [
+      {
+        "code": "top",
+        "label_de": "oben in der Ähre",
+        "label_en": "at top of spike",
+        "explanation_de": "Androgyn.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "bottom",
+        "label_de": "unten in der Ähre",
+        "label_en": "at base of spike",
+        "explanation_de": "Gynäkandrisch.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "separate_plants",
+        "label_de": "auf getrennten Pflanzen",
+        "label_en": "on separate plants",
+        "explanation_de": "Zweihäusig.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "separate_spikes",
+        "label_de": "in eigenen Ähren",
+        "label_en": "in separate spikes",
+        "explanation_de": "Verschiedenährig.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "male_spike_count",
+    "label_de": "Zahl der männlichen Ähren",
+    "label_en": "Number of male spikes",
+    "description_de": "Nur bei verschiedenährigen Arten.",
+    "description_en": "Heterostachyous species only.",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 130,
+    "states": [
+      {
+        "code": "one",
+        "label_de": "eine",
+        "label_en": "one",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "two_or_more",
+        "label_de": "zwei oder mehr",
+        "label_en": "two or more",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "not_applicable",
+        "label_de": "nicht zutreffend",
+        "label_en": "not applicable",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "female_spike_count",
+    "label_de": "Zahl der weiblichen Ähren",
+    "label_en": "Number of female spikes",
+    "description_de": "Nur bei verschiedenährigen Arten.",
+    "description_en": "Heterostachyous species only.",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 140,
+    "states": [
+      {
+        "code": "one",
+        "label_de": "eine",
+        "label_en": "one",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "two_to_three",
+        "label_de": "2–3",
+        "label_en": "2–3",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "four_or_more",
+        "label_de": "4 oder mehr",
+        "label_en": "4 or more",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "not_applicable",
+        "label_de": "nicht zutreffend",
+        "label_en": "not applicable",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "female_spike_shape",
+    "label_de": "Form der weiblichen Ähren",
+    "label_en": "Shape of female spikes",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 150,
+    "states": [
+      {
+        "code": "globose",
+        "label_de": "kugelig",
+        "label_en": "globose",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "ovoid",
+        "label_de": "eiförmig",
+        "label_en": "ovoid",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "cylindrical",
+        "label_de": "walzlich",
+        "label_en": "cylindrical",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "few_flowered_lax",
+        "label_de": "wenigblütig, locker",
+        "label_en": "few-flowered, lax",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "female_spike_stalk",
+    "label_de": "Stiel der weiblichen Ähren",
+    "label_en": "Stalk of female spikes",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 160,
+    "states": [
+      {
+        "code": "sessile",
+        "label_de": "sitzend",
+        "label_en": "sessile",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "short_stalked",
+        "label_de": "kurz gestielt",
+        "label_en": "short-stalked",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "long_stalked",
+        "label_de": "lang gestielt, aufrecht",
+        "label_en": "long-stalked, erect",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "long_stalked_nodding",
+        "label_de": "lang gestielt, nickend",
+        "label_en": "long-stalked, nodding",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "spikes_spacing",
+    "label_de": "Abstand der Ähren",
+    "label_en": "Spacing of spikes",
+    "description_de": "Stehen die Ähren dicht gedrängt oder deutlich voneinander entfernt?",
+    "description_en": "Are the spikes crowded or clearly separated?",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 170,
+    "states": [
+      {
+        "code": "crowded",
+        "label_de": "gedrängt",
+        "label_en": "crowded",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "lower_distant",
+        "label_de": "nur die unteren entfernt",
+        "label_en": "lower ones distant",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "all_distant",
+        "label_de": "alle entfernt",
+        "label_en": "all distant",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "bract_sheath",
+    "label_de": "Tragblatt mit Scheide",
+    "label_en": "Bract sheathing",
+    "description_de": "Hat das Tragblatt der untersten Ähre eine den Stängel umfassende Scheide?",
+    "description_en": "Does the lowest bract have a sheath clasping the stem?",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 180,
+    "states": [
+      {
+        "code": "sheathing",
+        "label_de": "mit Scheide",
+        "label_en": "sheathing",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "not_sheathing",
+        "label_de": "ohne Scheide",
+        "label_en": "not sheathing",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "bract_length",
+    "label_de": "Länge des untersten Tragblatts",
+    "label_en": "Length of lowest bract",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 190,
+    "states": [
+      {
+        "code": "scale_like",
+        "label_de": "spelzenartig, kurz",
+        "label_en": "glume-like, short",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "shorter",
+        "label_de": "kürzer als der Blütenstand",
+        "label_en": "shorter than inflorescence",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "longer",
+        "label_de": "länger als der Blütenstand",
+        "label_en": "longer than inflorescence",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "glume_color",
+    "label_de": "Farbe der Spelzen",
+    "label_en": "Glume colour",
+    "description_de": "Farbe der Deckspelzen an den weiblichen Blüten.",
+    "description_en": "Colour of the female glumes.",
+    "role": "primary",
+    "group": "Inflorescence",
+    "order": 200,
+    "states": [
+      {
+        "code": "pale",
+        "label_de": "weißlich bis hell",
+        "label_en": "whitish to pale",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "green",
+        "label_de": "grün",
+        "label_en": "green",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "brown",
+        "label_de": "braun",
+        "label_en": "brown",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "dark_brown",
+        "label_de": "dunkel- bis rotbraun",
+        "label_en": "dark to reddish brown",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "blackish",
+        "label_de": "schwarz",
+        "label_en": "blackish",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "glume_apex",
+    "label_de": "Spitze der Spelzen",
+    "label_en": "Glume apex",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Inflorescence",
+    "order": 210,
+    "states": [
+      {
+        "code": "obtuse",
+        "label_de": "stumpf",
+        "label_en": "obtuse",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "acute",
+        "label_de": "spitz",
+        "label_en": "acute",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "awned",
+        "label_de": "begrannt",
+        "label_en": "awned",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "stigma_count",
+    "label_de": "Zahl der Narben",
+    "label_en": "Number of stigmas",
+    "description_de": "Zwei Narben: Nuss linsenförmig. Drei Narben: Nuss dreikantig. Lässt sich auch an der reifen Nuss prüfen.",
+    "description_en": "Two stigmas: nut lens-shaped. Three stigmas: nut trigonous. Can also be checked on the ripe nut.",
+    "role": "primary",
+    "group": "Utricle",
+    "order": 220,
+    "states": [
+      {
+        "code": "2",
+        "label_de": "zwei",
+        "label_en": "two",
+        "explanation_de": "Nuss linsenförmig, flach.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "3",
+        "label_de": "drei",
+        "label_en": "three",
+        "explanation_de": "Nuss dreikantig.",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_shape",
+    "label_de": "Form des Schlauchs",
+    "label_en": "Utricle shape",
+    "description_de": "",
+    "description_en": "",
+    "role": "primary",
+    "group": "Utricle",
+    "order": 240,
+    "states": [
+      {
+        "code": "flat",
+        "label_de": "flach",
+        "label_en": "flat",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "plano_convex",
+        "label_de": "plankonvex",
+        "label_en": "plano-convex",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "trigonous",
+        "label_de": "dreikantig",
+        "label_en": "trigonous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "globose",
+        "label_de": "kugelig",
+        "label_en": "globose",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "inflated",
+        "label_de": "aufgeblasen",
+        "label_en": "inflated",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_beak",
+    "label_de": "Schnabel des Schlauchs",
+    "label_en": "Utricle beak",
+    "description_de": "Verschmälerte Spitze des Fruchtschlauchs.",
+    "description_en": "Narrowed tip of the utricle.",
+    "role": "primary",
+    "group": "Utricle",
+    "order": 250,
+    "states": [
+      {
+        "code": "absent",
+        "label_de": "fehlend oder sehr kurz",
+        "label_en": "absent or very short",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "short",
+        "label_de": "kurz",
+        "label_en": "short",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "distinct",
+        "label_de": "deutlich",
+        "label_en": "distinct",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "long",
+        "label_de": "lang (2 mm und mehr)",
+        "label_en": "long (2 mm or more)",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_hairiness",
+    "label_de": "Behaarung des Schlauchs",
+    "label_en": "Utricle hairiness",
+    "description_de": "",
+    "description_en": "",
+    "role": "primary",
+    "group": "Utricle",
+    "order": 260,
+    "states": [
+      {
+        "code": "glabrous",
+        "label_de": "kahl",
+        "label_en": "glabrous",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "hairy",
+        "label_de": "behaart",
+        "label_en": "hairy",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "scabrid_margin",
+        "label_de": "nur am Rand rau",
+        "label_en": "margin scabrid only",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "papillose",
+        "label_de": "papillös",
+        "label_en": "papillose",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_veins",
+    "label_de": "Nerven des Schlauchs",
+    "label_en": "Utricle veins",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Utricle",
+    "order": 270,
+    "states": [
+      {
+        "code": "veinless",
+        "label_de": "nervenlos",
+        "label_en": "veinless",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "faint",
+        "label_de": "fein genervt",
+        "label_en": "faintly veined",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "prominent",
+        "label_de": "kräftig genervt",
+        "label_en": "prominently veined",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_orientation",
+    "label_de": "Stellung der reifen Schläuche",
+    "label_en": "Orientation of ripe utricles",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Utricle",
+    "order": 280,
+    "states": [
+      {
+        "code": "erect",
+        "label_de": "aufrecht",
+        "label_en": "erect",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "spreading",
+        "label_de": "abstehend",
+        "label_en": "spreading",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "reflexed",
+        "label_de": "zurückgebogen",
+        "label_en": "reflexed",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "utricle_winged",
+    "label_de": "Schlauch geflügelt",
+    "label_en": "Utricle winged",
+    "description_de": "",
+    "description_en": "",
+    "role": "advanced",
+    "group": "Utricle",
+    "order": 290,
+    "states": [
+      {
+        "code": "yes",
+        "label_de": "ja",
+        "label_en": "yes",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "no",
+        "label_de": "nein",
+        "label_en": "no",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "habitat_main_refined",
+    "label_de": "Haupthabitat",
+    "label_en": "Main habitat",
+    "description_de": "Primäre Habitate; Mehrfachwerte mit | trennen.",
+    "description_en": "Primary habitats; separate multiple values with |.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 300,
+    "states": [
+      {
+        "code": "forest",
+        "label_de": "Wald",
+        "label_en": "forest",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "wet_forest",
+        "label_de": "Feuchtwald",
+        "label_en": "wet forest",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "forest_edge",
+        "label_de": "Waldrand und Gebüsch",
+        "label_en": "forest edge and scrub",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "dry_grassland",
+        "label_de": "Trockenrasen",
+        "label_en": "dry grassland",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "meadow",
+        "label_de": "Wiese und Weide",
+        "label_en": "meadow and pasture",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "wet_meadow",
+        "label_de": "Feucht- und Streuwiese",
+        "label_en": "wet and litter meadow",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "fen",
+        "label_de": "Niedermoor",
+        "label_en": "fen",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "moor",
+        "label_de": "Moor",
+        "label_en": "moor",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "marsh",
+        "label_de": "Sumpf und Röhricht",
+        "label_en": "marsh and reed bed",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "shore_mud",
+        "label_de": "Schlammufer",
+        "label_en": "shore mud",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "alpine_grassland",
+        "label_de": "alpiner Rasen",
+        "label_en": "alpine grassland",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "lithophytic",
+        "label_de": "Fels",
+        "label_en": "rock",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "scree",
+        "label_de": "Schutt",
+        "label_en": "scree",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "ruderal",
+        "label_de": "Wegrand und Ruderalstelle",
+        "label_en": "wayside and ruderal",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "carbonate_preference",
+    "label_de": "Karbonatbindung",
+    "label_en": "Carbonate preference",
+    "description_de": "Bevorzugung oder Meidung von Kalk/Karbonat.",
+    "description_en": "Preference for or avoidance of lime/carbonate.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 330,
+    "states": [
+      {
+        "code": "calcicole",
+        "label_de": "kalkliebend",
+        "label_en": "calcicole",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "weakly_calcicole",
+        "label_de": "schwach kalkliebend",
+        "label_en": "weakly calcicole",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "carbonate_indifferent",
+        "label_de": "karbonatindifferent",
+        "label_en": "carbonate indifferent",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "weakly_calcifuge",
+        "label_de": "schwach kalkmeidend",
+        "label_en": "weakly calcifuge",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "calcifuge",
+        "label_de": "kalkmeidend",
+        "label_en": "calcifuge",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "variable",
+        "label_de": "variabel",
+        "label_en": "variable",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "moisture_preference",
+    "label_de": "Feuchteanspruch",
+    "label_en": "Moisture requirement",
+    "description_de": "Wasserhaushalt des Standorts.",
+    "description_en": "Water regime of the site.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 340,
+    "states": [
+      {
+        "code": "dry",
+        "label_de": "trocken",
+        "label_en": "dry",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "fresh",
+        "label_de": "frisch",
+        "label_en": "fresh",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "moist",
+        "label_de": "feucht",
+        "label_en": "moist",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "wet",
+        "label_de": "nass",
+        "label_en": "wet",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "periodically_inundated",
+        "label_de": "periodisch überflutet",
+        "label_en": "periodically inundated",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "aquatic",
+        "label_de": "aquatisch",
+        "label_en": "aquatic",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "light",
+    "label_de": "Lichtanspruch",
+    "label_en": "Light requirement",
+    "description_de": "Lichtpräferenz am typischen Standort.",
+    "description_en": "Typical light preference.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 350,
+    "states": [
+      {
+        "code": "sun",
+        "label_de": "sonnig",
+        "label_en": "sun",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "halfshade",
+        "label_de": "halbschattig",
+        "label_en": "partial shade",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "shade",
+        "label_de": "schattig",
+        "label_en": "shade",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "altitudinal_belt",
+    "label_de": "Höhenstufe",
+    "label_en": "Altitudinal belt",
+    "description_de": "Haupt-Höhenstufen; Mehrfachwerte möglich.",
+    "description_en": "Main altitudinal belts; multiple values allowed.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 360,
+    "states": [
+      {
+        "code": "colline",
+        "label_de": "kollin",
+        "label_en": "colline",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "submontane",
+        "label_de": "submontan",
+        "label_en": "submontane",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "montane",
+        "label_de": "montan",
+        "label_en": "montane",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "subalpine",
+        "label_de": "subalpin",
+        "label_en": "subalpine",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "alpine",
+        "label_de": "alpin",
+        "label_en": "alpine",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "broad_range",
+        "label_de": "breite Spanne",
+        "label_en": "broad range",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  },
+  {
+    "code": "flowering_months",
+    "label_de": "Blütezeit",
+    "label_en": "Flowering time",
+    "description_de": "Monate der Blüte; reife Schläuche meist 4–8 Wochen später.",
+    "description_en": "Flowering months; ripe utricles usually 4–8 weeks later.",
+    "role": "ecology",
+    "group": "Ecology",
+    "order": 370,
+    "states": [
+      {
+        "code": "mar",
+        "label_de": "März",
+        "label_en": "March",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "apr",
+        "label_de": "April",
+        "label_en": "April",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "may",
+        "label_de": "Mai",
+        "label_en": "May",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "jun",
+        "label_de": "Juni",
+        "label_en": "June",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "jul",
+        "label_de": "Juli",
+        "label_en": "July",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "aug",
+        "label_de": "August",
+        "label_en": "August",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      },
+      {
+        "code": "sep",
+        "label_de": "September",
+        "label_en": "September",
+        "explanation_de": "",
+        "explanation_en": "",
+        "image_path": "",
+        "review_status": "pending"
+      }
+    ]
+  }
+]

@@ -1,0 +1,5768 @@
+[
+  {
+    "id": "CX0001",
+    "name": "Carex davalliana",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Davall-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Dichte Horste, 10–30 cm hoch. Stängel dreikantig, durchgehend rau. Blütenstand eine einzige endständige Ähre, zweihäusig. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 3–4,5 mm, kräftig genervt, Schnabel deutlich, abstehend oder zurückgebogen. Unterschied zu C. dioica: Stängel rau durchgehend rau; Stellung der reifen Schläuche zurückgebogen.",
+    "description_en": "Dense tussocks, 10–30 cm tall. Stem trigonous, rough throughout. Inflorescence a single terminal spike, dioecious. Glumes brown, acute. 2 stigmas. Utricle 3–4.5 mm, prominently veined, beak distinct, spreading or reflexed. Differs from C. dioica: stem roughness rough throughout; orientation of ripe utricles reflexed.",
+    "habitat_de": "Niedermoor. Feucht oder nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: April.",
+    "habitat_en": "Fen. Moist or wet, weakly calcicole, sun. Altitude: colline to subalpine. Flowering: April.",
+    "values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "spike_type": [
+        "single"
+      ],
+      "male_flower_position": [
+        "separate_plants"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "utricle_orientation": [
+        "spreading",
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "male_flower_position": [
+        "separate_plants"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ]
+    }
+  },
+  {
+    "id": "CX0002",
+    "name": "Carex dioica",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Zweihäusige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Mit Ausläufern, rasig, 10–30 cm hoch. Stängel glatt. Blütenstand eine einzige endständige Ähre, zweihäusig. 2 Narben. Fruchtschlauch 3 mm. Unterschied zu C. davalliana: Wuchsform mit Ausläufern, rasig; Stängel rau glatt.",
+    "description_en": "Creeping rhizome, sward-forming, 10–30 cm tall. Stem smooth. Inflorescence a single terminal spike, dioecious. 2 stigmas. Utricle 3 mm. Differs from C. davalliana: growth habit creeping rhizome, sward-forming; stem roughness smooth.",
+    "habitat_de": "Niedermoor. Feucht oder nass, karbonatindifferent, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: April.",
+    "habitat_en": "Fen. Moist or wet, carbonate indifferent, sun. Altitude: colline to subalpine. Flowering: April.",
+    "values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "spike_type": [
+        "single"
+      ],
+      "male_flower_position": [
+        "separate_plants"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr"
+      ]
+    },
+    "diagnostic_values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ]
+    }
+  },
+  {
+    "id": "CX0003",
+    "name": "Carex pulicaris",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Floh-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Lockere Büschel, 5–25 cm hoch. Stängel rundlich, glatt. Blütenstand eine einzige endständige Ähre, männliche Blüten oben. 2 Narben. Fruchtschlauch 4–5 mm, flach, abstehend oder zurückgebogen.",
+    "description_en": "Loose tufts, 5–25 cm tall. Stem roundish, smooth. Inflorescence a single terminal spike, male flowers above. 2 stigmas. Utricle 4–5 mm, flat, spreading or reflexed.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht, karbonatindifferent, sonnig. Höhenstufe: montan bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, wet and litter meadow. Moist, carbonate indifferent, sun. Altitude: montane to subalpine. Flowering: May to June.",
+    "values": {
+      "growth_habit": [
+        "loose_tufts"
+      ],
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "spike_type": [
+        "single"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_shape": [
+        "flat"
+      ],
+      "utricle_orientation": [
+        "spreading",
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_shape": [
+        "flat"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ]
+    }
+  },
+  {
+    "id": "CX0004",
+    "name": "Carex pauciflora",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Wenigblütige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Lockere Büschel, 5–20 cm hoch. Stängel dreikantig, oben rau. Blätter 1 mm breit. Blütenstand eine einzige endständige Ähre, männliche Blüten oben. 3 Narben. Fruchtschlauch 5–8 mm, zurückgebogen.",
+    "description_en": "Loose tufts, 5–20 cm tall. Stem trigonous, rough above. Leaves 1 mm wide. Inflorescence a single terminal spike, male flowers above. 3 stigmas. Utricle 5–8 mm, reflexed.",
+    "habitat_de": "Moor. Feucht oder nass, kalkmeidend, sonnig. Höhenstufe: subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Moor. Moist or wet, calcifuge, sun. Altitude: subalpine. Flowering: May to June.",
+    "values": {
+      "growth_habit": [
+        "loose_tufts"
+      ],
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "single"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "moor"
+      ],
+      "carbonate_preference": [
+        "calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ]
+    }
+  },
+  {
+    "id": "CX0005",
+    "name": "Carex rupestris",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Felsen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "5–15 cm hoch. Stängel dreikantig, oben rau. Blätter 2 mm breit. Blütenstand eine einzige endständige Ähre, männliche Blüten oben. Weibliche Ähren walzlich. Spelzen braun. 3 Narben. Fruchtschlauch 3–4 mm, dreikantig.",
+    "description_en": "5–15 cm tall. Stem trigonous, rough above. Leaves 2 mm wide. Inflorescence a single terminal spike, male flowers above. Female spikes cylindrical. Glumes brown. 3 stigmas. Utricle 3–4 mm, trigonous.",
+    "habitat_de": "Alpiner Rasen, Fels. Trocken, schwach kalkliebend, sonnig. Höhenstufe: alpin. Blütezeit: Juli bis August.",
+    "habitat_en": "Alpine grassland, rock. Dry, weakly calcicole, sun. Altitude: alpine. Flowering: July to August.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "single"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "trigonous"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland",
+        "lithophytic"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "alpine"
+      ],
+      "flowering_months": [
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "trigonous"
+      ]
+    }
+  },
+  {
+    "id": "CX0006",
+    "name": "Carex firma",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Polster-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Polster, 5–20 cm hoch. Stängel dreikantig. Blätter 2–3 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren eiförmig, sitzend oder kurz gestielt. Spelzen braun, spitz. 3 Narben. Fruchtschlauch 4 mm, Schnabel deutlich.",
+    "description_en": "Cushion, 5–20 cm tall. Stem trigonous. Leaves 2–3 mm wide. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes ovoid, sessile or short-stalked. Glumes brown, acute. 3 stigmas. Utricle 4 mm, beak distinct.",
+    "habitat_de": "Fels, alpiner Rasen. Trocken, kalkliebend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juni bis August.",
+    "habitat_en": "Rock, alpine grassland. Dry, calcicole, sun. Altitude: subalpine to alpine. Flowering: June to August.",
+    "values": {
+      "growth_habit": [
+        "cushion"
+      ],
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "lithophytic",
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "growth_habit": [
+        "cushion"
+      ]
+    }
+  },
+  {
+    "id": "CX0010",
+    "name": "Carex brizoides",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Zittergras-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–60 cm hoch. Blätter 2–3 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Spelzen weißlich bis hell, spitz. 2 Narben. Fruchtschlauch 4 mm, Schnabel deutlich, geflügelt.",
+    "description_en": "30–60 cm tall. Leaves 2–3 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Glumes whitish to pale, acute. 2 stigmas. Utricle 4 mm, beak distinct, winged.",
+    "habitat_de": "Wald, Feuchtwald. Frisch oder feucht, schwach kalkmeidend, halbschattig. Höhenstufe: kollin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Forest, wet forest. Fresh or moist, weakly calcifuge, partial shade. Altitude: colline. Flowering: May to June.",
+    "values": {
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "pale"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_winged": [
+        "yes"
+      ],
+      "habitat_main_refined": [
+        "forest",
+        "wet_forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_winged": [
+        "yes"
+      ]
+    }
+  },
+  {
+    "id": "CX0011",
+    "name": "Carex praecox",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Frühe Segge",
+    "family": "Cyperaceae",
+    "description_de": "15–60 cm hoch. Stängel dreikantig, oben rau. Blätter 1–1,5 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Abstand der Ähren: gedrängt. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 3–3,5 mm, Schnabel deutlich, geflügelt.",
+    "description_en": "15–60 cm tall. Stem trigonous, rough above. Leaves 1–1.5 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Spike spacing: crowded. Glumes brown, acute. 2 stigmas. Utricle 3–3.5 mm, beak distinct, winged.",
+    "habitat_de": "Trockenrasen. Trocken, karbonatindifferent, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Dry grassland. Dry, carbonate indifferent, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_winged": [
+        "yes"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_winged": [
+        "yes"
+      ]
+    }
+  },
+  {
+    "id": "CX0012",
+    "name": "Carex disticha",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Zweizeilige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Mit Ausläufern, rasig, 30–70 cm hoch. Stängel scharf dreikantig, durchgehend rau. Blätter 2–5 mm breit, blaugrün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten. Abstand der Ähren: gedrängt. Spelzen braun. 2 Narben. Fruchtschlauch 4–5 mm, Schnabel deutlich.",
+    "description_en": "Creeping rhizome, sward-forming, 30–70 cm tall. Stem sharply trigonous, rough throughout. Leaves 2–5 mm wide, glaucous. Several similar spikelets with male and female flowers. Spike spacing: crowded. Glumes brown. 2 stigmas. Utricle 4–5 mm, beak distinct.",
+    "habitat_de": "Sumpf und Röhricht. Feucht oder nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai.",
+    "habitat_en": "Marsh and reed bed. Moist or wet, weakly calcicole, sun. Altitude: colline to montane. Flowering: May.",
+    "values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ],
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ]
+    }
+  },
+  {
+    "id": "CX0013",
+    "name": "Carex vulpina",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Fuchs-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–90 cm hoch. Blätter dunkelgrün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Spelzen dunkel- bis rotbraun oder braun. 2 Narben. Fruchtschlauch papillös. Unterschied zu C. otrubae: Blattfarbe dunkelgrün; Behaarung des Schlauchs papillös.",
+    "description_en": "30–90 cm tall. Leaves dark green. Several similar spikelets with male and female flowers, male flowers at the top. Glumes dark to reddish brown or brown. 2 stigmas. Utricle papillose. Differs from C. otrubae: leaf colour dark green; utricle hairiness papillose.",
+    "habitat_de": "Sumpf und Röhricht. Feucht oder nass, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed. Moist or wet, weakly calcicole, partial shade. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "leaf_color": [
+        "dark_green"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "dark_brown",
+        "brown"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_hairiness": [
+        "papillose"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "dark_green"
+      ],
+      "utricle_hairiness": [
+        "papillose"
+      ]
+    }
+  },
+  {
+    "id": "CX0014",
+    "name": "Carex otrubae",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Hain-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–70 cm hoch. Stängel dreikantig. Blätter 5–8 mm breit, gelbgrün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Abstand der Ähren: gedrängt. Spelzen grün oder braun, begrannt. 2 Narben. Fruchtschlauch 5 mm, kahl, Schnabel deutlich. Unterschied zu C. vulpina: Blattfarbe gelbgrün; Behaarung des Schlauchs kahl.",
+    "description_en": "30–70 cm tall. Stem trigonous. Leaves 5–8 mm wide, yellowish green. Several similar spikelets with male and female flowers, male flowers at the top. Spike spacing: crowded. Glumes green or brown, awned. 2 stigmas. Utricle 5 mm, glabrous, beak distinct. Differs from C. vulpina: leaf colour yellowish green; utricle hairiness glabrous.",
+    "habitat_de": "Feucht- und Streuwiese, Wegrand und Ruderalstelle. Feucht, schwach kalkliebend, halbschattig. Höhenstufe: kollin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Wet and litter meadow, wayside and ruderal. Moist, weakly calcicole, partial shade. Altitude: colline. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "green",
+        "brown"
+      ],
+      "glume_apex": [
+        "awned"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "wet_meadow",
+        "ruderal"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ]
+    }
+  },
+  {
+    "id": "CX0015",
+    "name": "Carex spicata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Dichtährige Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Stängel oben rau. Blätter 3 mm breit. Blatthäutchen länger als breit. Untere Blattscheiden rot bis purpurn, in Fasern zerfallend. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Abstand der Ähren: gedrängt oder nur die unteren entfernt. 2 Narben. Fruchtschlauch 4,5–6,5 mm. Unterschied zu C. pairae: Blatthäutchen länger als breit; Farbe der unteren Blattscheiden rot bis purpurn.",
+    "description_en": "20–60 cm tall. Stem rough above. Leaves 3 mm wide. Ligule longer than wide. Basal sheaths red to purplish, breaking into fibres. Several similar spikelets with male and female flowers, male flowers at the top. Spike spacing: crowded or lower ones distant. 2 stigmas. Utricle 4.5–6.5 mm. Differs from C. pairae: ligule longer than wide; colour of basal sheaths red to purplish.",
+    "habitat_de": "Wegrand und Ruderalstelle, Waldrand und Gebüsch. Frisch, karbonatindifferent, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Wayside and ruderal, forest edge and scrub. Fresh, carbonate indifferent, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "ligule_shape": [
+        "long"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded",
+        "lower_distant"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "ruderal",
+        "forest_edge"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "fresh"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "ligule_shape": [
+        "long"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ]
+    }
+  },
+  {
+    "id": "CX0016",
+    "name": "Carex pairae",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Pairas Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–80 cm hoch. Stängel oben rau. Blätter 2–3 mm breit. Blatthäutchen kurz, breiter als lang. Untere Blattscheiden braun, in Fasern zerfallend. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. 2 Narben. Fruchtschlauch 3–4 mm. Unterschied zu C. spicata: Blatthäutchen kurz, breiter als lang; Farbe der unteren Blattscheiden braun.",
+    "description_en": "20–80 cm tall. Stem rough above. Leaves 2–3 mm wide. Ligule short, wider than long. Basal sheaths brown, breaking into fibres. Several similar spikelets with male and female flowers, male flowers at the top. 2 stigmas. Utricle 3–4 mm. Differs from C. spicata: ligule short, wider than long; colour of basal sheaths brown.",
+    "habitat_de": "Waldrand und Gebüsch. Trocken oder frisch, karbonatindifferent, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Forest edge and scrub. Dry or fresh, carbonate indifferent, partial shade. Altitude: colline to montane. Flowering: May to July.",
+    "values": {
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "ligule_shape": [
+        "short"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "forest_edge"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "ligule_shape": [
+        "short"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ]
+    }
+  },
+  {
+    "id": "CX0017",
+    "name": "Carex divulsa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Unterbrochenährige Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–80 cm hoch. Stängel oben rau. Blätter 2–3 mm breit. Untere Blattscheiden braun, in Fasern zerfallend. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Abstand der Ähren: nur die unteren entfernt. 2 Narben. Fruchtschlauch 4 mm, Schnabel deutlich, aufrecht. Unterschied zu C. spicata: Abstand der Ähren nur die unteren entfernt. Unterschied zu C. muricata aggr.: Stellung der reifen Schläuche aufrecht.",
+    "description_en": "20–80 cm tall. Stem rough above. Leaves 2–3 mm wide. Basal sheaths brown, breaking into fibres. Several similar spikelets with male and female flowers, male flowers at the top. Spike spacing: lower ones distant. 2 stigmas. Utricle 4 mm, beak distinct, erect. Differs from C. spicata: spacing of spikes lower ones distant. Differs from C. muricata aggr.: orientation of ripe utricles erect.",
+    "habitat_de": "Wald, Waldrand und Gebüsch. Trocken oder frisch, karbonatindifferent, halbschattig. Höhenstufe: kollin. Blütezeit: Mai bis August.",
+    "habitat_en": "Forest, forest edge and scrub. Dry or fresh, carbonate indifferent, partial shade. Altitude: colline. Flowering: May to August.",
+    "values": {
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_orientation": [
+        "erect"
+      ],
+      "habitat_main_refined": [
+        "forest",
+        "forest_edge"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "utricle_orientation": [
+        "erect"
+      ]
+    }
+  },
+  {
+    "id": "CX0018",
+    "name": "Carex diandra",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Draht-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Stängel stumpf dreikantig. Blätter 2 mm breit. Untere Blattscheiden nicht zerfasernd. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Abstand der Ähren: gedrängt. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 2,5–3 mm, fein genervt oder kräftig genervt.",
+    "description_en": "20–60 cm tall. Stem bluntly trigonous. Leaves 2 mm wide. Basal sheaths not fibrous. Several similar spikelets with male and female flowers, male flowers at the top. Spike spacing: crowded. Glumes brown, acute. 2 stigmas. Utricle 2.5–3 mm, faintly veined or prominently veined.",
+    "habitat_de": "Moor, Niedermoor. Feucht oder nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Moor, fen. Moist or wet, weakly calcifuge, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_veins": [
+        "faint",
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "moor",
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ]
+    }
+  },
+  {
+    "id": "CX0019",
+    "name": "Carex paniculata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Rispen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–100 cm hoch. Blätter 3–7 mm breit. Untere Blattscheiden nicht zerfasernd. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 2,5–3 mm, fein genervt. Unterschied zu C. appropinquata: Untere Scheiden zerfasert nein.",
+    "description_en": "30–100 cm tall. Leaves 3–7 mm wide. Basal sheaths not fibrous. Several similar spikelets with male and female flowers, male flowers at the top. Glumes brown, acute. 2 stigmas. Utricle 2.5–3 mm, faintly veined. Differs from C. appropinquata: basal sheaths fibrous no.",
+    "habitat_de": "Sumpf und Röhricht, Niedermoor. Nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed, fen. Wet, weakly calcicole, sun. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_veins": [
+        "faint"
+      ],
+      "habitat_main_refined": [
+        "marsh",
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_fibrous": [
+        "no"
+      ]
+    }
+  },
+  {
+    "id": "CX0020",
+    "name": "Carex appropinquata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schwarzschopf-Segge",
+    "family": "Cyperaceae",
+    "description_de": "60 cm hoch. Blätter 2–3 mm breit. Untere Blattscheiden dunkel- bis schwarzbraun, in Fasern zerfallend. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Abstand der Ähren: gedrängt. 2 Narben. Fruchtschlauch kräftig genervt. Unterschied zu C. paniculata: Untere Scheiden zerfasert ja, netzfaserig; Farbe der unteren Blattscheiden dunkel- bis schwarzbraun.",
+    "description_en": "60 cm tall. Leaves 2–3 mm wide. Basal sheaths dark to blackish brown, breaking into fibres. Several similar spikelets with male and female flowers, male flowers at the top. Spike spacing: crowded. 2 stigmas. Utricle prominently veined. Differs from C. paniculata: basal sheaths fibrous yes, net-fibrous; colour of basal sheaths dark to blackish brown.",
+    "habitat_de": "Niedermoor, Sumpf und Röhricht. Nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, marsh and reed bed. Wet, weakly calcicole, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "basal_sheath_color": [
+        "dark_brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_color": [
+        "dark_brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ]
+    }
+  },
+  {
+    "id": "CX0021",
+    "name": "Carex remota",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Winkel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–60 cm hoch. Stängel dreikantig, durchgehend rau. Blätter 1,5–2 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Abstand der Ähren: nur die unteren entfernt. Unterstes Tragblatt länger als der Blütenstand. Spelzen weißlich bis hell. 2 Narben. Fruchtschlauch 3–4 mm.",
+    "description_en": "10–60 cm tall. Stem trigonous, rough throughout. Leaves 1.5–2 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Spike spacing: lower ones distant. Lowest bract longer than inflorescence. Glumes whitish to pale. 2 stigmas. Utricle 3–4 mm.",
+    "habitat_de": "Feuchtwald. Feucht, karbonatindifferent, schattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Wet forest. Moist, carbonate indifferent, shade. Altitude: colline to montane. Flowering: May to July.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "pale"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "wet_forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "shade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "bract_length": [
+        "longer"
+      ]
+    }
+  },
+  {
+    "id": "CX0022",
+    "name": "Carex echinata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Igel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Stängel scharf dreikantig, oben rau. Blätter 1–2 mm breit, blaugrün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Weibliche Ähren kugelig. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 3–3,5 mm, kräftig genervt, abstehend.",
+    "description_en": "10–30 cm tall. Stem sharply trigonous, rough above. Leaves 1–2 mm wide, glaucous. Several similar spikelets with male and female flowers, male flowers at the base. Female spikes globose. Glumes brown, acute. 2 stigmas. Utricle 3–3.5 mm, prominently veined, spreading.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht oder nass, schwach kalkmeidend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Fen, wet and litter meadow. Moist or wet, weakly calcifuge, partial shade. Altitude: colline to subalpine. Flowering: May to July.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "globose"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "utricle_orientation": [
+        "spreading"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_shape": [
+        "globose"
+      ],
+      "utricle_orientation": [
+        "spreading"
+      ]
+    }
+  },
+  {
+    "id": "CX0023",
+    "name": "Carex elongata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Walzen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–80 cm hoch. Stängel scharf dreikantig, durchgehend rau. Blätter 2–6 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Spelzen braun oder grün. 2 Narben. Fruchtschlauch 3–4 mm, Schnabel deutlich, abstehend, ungeflügelt.",
+    "description_en": "30–80 cm tall. Stem sharply trigonous, rough throughout. Leaves 2–6 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Glumes brown or green. 2 stigmas. Utricle 3–4 mm, beak distinct, spreading, not winged.",
+    "habitat_de": "Feuchtwald, Moor. Feucht oder nass, karbonatindifferent, halbschattig. Höhenstufe: kollin. Blütezeit: April bis Juni.",
+    "habitat_en": "Wet forest, moor. Moist or wet, carbonate indifferent, partial shade. Altitude: colline. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "brown",
+        "green"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_orientation": [
+        "spreading"
+      ],
+      "utricle_winged": [
+        "no"
+      ],
+      "habitat_main_refined": [
+        "wet_forest",
+        "moor"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_orientation": [
+        "spreading"
+      ]
+    }
+  },
+  {
+    "id": "CX0024",
+    "name": "Carex canescens",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Grau-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–40 cm hoch. Stängel dreikantig, oben rau. Blätter 2–3 mm breit, blaugrün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Abstand der Ähren: nur die unteren entfernt. Spelzen grün oder weißlich bis hell. 2 Narben. Fruchtschlauch 2–3 mm. Unterschied zu C. brunnescens: Farbe der Spelzen grün.",
+    "description_en": "20–40 cm tall. Stem trigonous, rough above. Leaves 2–3 mm wide, glaucous. Several similar spikelets with male and female flowers, male flowers at the base. Spike spacing: lower ones distant. Glumes green or whitish to pale. 2 stigmas. Utricle 2–3 mm. Differs from C. brunnescens: glume colour green.",
+    "habitat_de": "Niedermoor, Moor, Feucht- und Streuwiese. Feucht oder nass, schwach kalkmeidend, sonnig. Höhenstufe: montan bis subalpin. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Fen, moor, wet and litter meadow. Moist or wet, weakly calcifuge, sun. Altitude: montane to subalpine. Flowering: May to July.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "glume_color": [
+        "green",
+        "pale"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "moor",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "glume_color": [
+        "green"
+      ]
+    }
+  },
+  {
+    "id": "CX0025",
+    "name": "Carex brunnescens",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Bräunliche Segge",
+    "family": "Cyperaceae",
+    "description_de": "Blätter 1,5–2 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Spelzen braun. 2 Narben. Fruchtschlauch 2 mm. Unterschied zu C. canescens: Farbe der Spelzen braun.",
+    "description_en": "Leaves 1.5–2 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Glumes brown. 2 stigmas. Utricle 2 mm. Differs from C. canescens: glume colour brown.",
+    "habitat_de": "Alpiner Rasen. Feucht oder nass, schwach kalkmeidend, halbschattig. Höhenstufe: subalpin. Blütezeit: Juli.",
+    "habitat_en": "Alpine grassland. Moist or wet, weakly calcifuge, partial shade. Altitude: subalpine. Flowering: July.",
+    "values": {
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "subalpine"
+      ],
+      "flowering_months": [
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "brown"
+      ]
+    }
+  },
+  {
+    "id": "CX0026",
+    "name": "Carex leporina",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Hasenpfoten-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–40 cm hoch. Stängel dreikantig, oben rau. Blätter 2,5–3 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils unten. Weibliche Ähren eiförmig. Abstand der Ähren: gedrängt. Spelzen braun. 2 Narben. Fruchtschlauch 4–4,5 mm, fein genervt oder kräftig genervt, Schnabel deutlich, geflügelt.",
+    "description_en": "20–40 cm tall. Stem trigonous, rough above. Leaves 2.5–3 mm wide. Several similar spikelets with male and female flowers, male flowers at the base. Female spikes ovoid. Spike spacing: crowded. Glumes brown. 2 stigmas. Utricle 4–4.5 mm, faintly veined or prominently veined, beak distinct, winged.",
+    "habitat_de": "Wiese und Weide, Wegrand und Ruderalstelle. Frisch oder feucht, schwach kalkmeidend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Meadow and pasture, wayside and ruderal. Fresh or moist, weakly calcifuge, partial shade. Altitude: colline to subalpine. Flowering: May to July.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_veins": [
+        "faint",
+        "prominent"
+      ],
+      "utricle_winged": [
+        "yes"
+      ],
+      "habitat_main_refined": [
+        "meadow",
+        "ruderal"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_winged": [
+        "yes"
+      ]
+    }
+  },
+  {
+    "id": "CX0027",
+    "name": "Carex chordorrhiza",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Fadenwurzelige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Mit Ausläufern, rasig, 5–20 cm hoch. Stängel rundlich. Blätter 1–2 mm breit. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Weibliche Ähren eiförmig. Abstand der Ähren: gedrängt. Spelzen braun, spitz. 2 Narben. Fruchtschlauch 3,5–4 mm, Schnabel fehlend oder sehr kurz.",
+    "description_en": "Creeping rhizome, sward-forming, 5–20 cm tall. Stem roundish. Leaves 1–2 mm wide. Several similar spikelets with male and female flowers, male flowers at the top. Female spikes ovoid. Spike spacing: crowded. Glumes brown, acute. 2 stigmas. Utricle 3.5–4 mm, beak absent or very short.",
+    "habitat_de": "Moor. Nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Moor. Wet, weakly calcifuge, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ],
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "habitat_main_refined": [
+        "moor"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "growth_habit": [
+        "creeping_rhizome"
+      ]
+    }
+  },
+  {
+    "id": "CX0040",
+    "name": "Carex digitata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Finger-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Stängel dreikantig. Blätter 2–4 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2–3 weibliche Ähren. Weibliche Ähren wenigblütig, locker, sitzend oder lang gestielt, aufrecht. Abstand der Ähren: nur die unteren entfernt. Spelzen braun oder dunkel- bis rotbraun. 3 Narben. Fruchtschlauch 3–4,5 mm, behaart, Schnabel kurz.",
+    "description_en": "10–30 cm tall. Stem trigonous. Leaves 2–4 mm wide. Male and female spikes separate, 1 male, 2–3 female spikes. Female spikes few-flowered, lax, sessile or long-stalked, erect. Spike spacing: lower ones distant. Glumes brown or dark to reddish brown. 3 stigmas. Utricle 3–4.5 mm, hairy, beak short.",
+    "habitat_de": "Wald. Trocken oder frisch, karbonatindifferent, schattig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Mai.",
+    "habitat_en": "Forest. Dry or fresh, carbonate indifferent, shade. Altitude: colline to subalpine. Flowering: April to May.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "long_stalked"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "glume_color": [
+        "brown",
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "shade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0041",
+    "name": "Carex ornithopoda",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Vogelfuß-Segge",
+    "family": "Cyperaceae",
+    "description_de": "5–15 cm hoch. Blätter 2–4 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2–3 weibliche Ähren. Weibliche Ähren wenigblütig, locker, sitzend oder kurz gestielt. Abstand der Ähren: gedrängt. 3 Narben. Fruchtschlauch 2,5–3 mm, behaart. Unterschied zu C. ornithopodioides: Behaarung des Schlauchs behaart.",
+    "description_en": "5–15 cm tall. Leaves 2–4 mm wide. Male and female spikes separate, 1 male, 2–3 female spikes. Female spikes few-flowered, lax, sessile or short-stalked. Spike spacing: crowded. 3 stigmas. Utricle 2.5–3 mm, hairy. Differs from C. ornithopodioides: utricle hairiness hairy.",
+    "habitat_de": "Wald. Trocken oder frisch, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Juni.",
+    "habitat_en": "Forest. Dry or fresh, weakly calcicole, partial shade. Altitude: colline to subalpine. Flowering: April to June.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0042",
+    "name": "Carex ornithopodioides",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Alpen-Vogelfuß-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10 cm hoch. Männliche und weibliche Ähren getrennt, 1 männliche. Abstand der Ähren: gedrängt. Spelzen dunkel- bis rotbraun. 3 Narben. Fruchtschlauch kahl. Unterschied zu C. ornithopoda: Behaarung des Schlauchs kahl; Farbe der Spelzen dunkel- bis rotbraun.",
+    "description_en": "10 cm tall. Male and female spikes separate, 1 male. Spike spacing: crowded. Glumes dark to reddish brown. 3 stigmas. Utricle glabrous. Differs from C. ornithopoda: utricle hairiness glabrous; glume colour dark to reddish brown.",
+    "habitat_de": "Alpiner Rasen, Schutt. Frisch, schwach kalkliebend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: April bis Juni.",
+    "habitat_en": "Alpine grassland, scree. Fresh, weakly calcicole, sun. Altitude: subalpine to alpine. Flowering: April to June.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland",
+        "scree"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "fresh"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "dark_brown"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ]
+    }
+  },
+  {
+    "id": "CX0043",
+    "name": "Carex humilis",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Erd-Segge",
+    "family": "Cyperaceae",
+    "description_de": "3–10 cm hoch. Blätter 1–2 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren wenigblütig, locker, sitzend. Abstand der Ähren: alle entfernt. Spelzen spitz. 3 Narben. Fruchtschlauch 3–3,5 mm, behaart, Schnabel kurz.",
+    "description_en": "3–10 cm tall. Leaves 1–2 mm wide. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes few-flowered, lax, sessile. Spike spacing: all distant. Glumes acute. 3 stigmas. Utricle 3–3.5 mm, hairy, beak short.",
+    "habitat_de": "Trockenrasen, Fels. Trocken, kalkliebend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: März bis April.",
+    "habitat_en": "Dry grassland, rock. Dry, calcicole, partial shade. Altitude: colline to subalpine. Flowering: March to April.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland",
+        "lithophytic"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "mar",
+        "apr"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0044",
+    "name": "Carex alba",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Weiße Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Stängel stumpf dreikantig. Blätter 1–1,5 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren wenigblütig, locker, lang gestielt, aufrecht. Spelzen weißlich bis hell. 3 Narben. Fruchtschlauch 3,5–4 mm, kräftig genervt, Schnabel kurz.",
+    "description_en": "10–30 cm tall. Stem bluntly trigonous. Leaves 1–1.5 mm wide. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes few-flowered, lax, long-stalked, erect. Glumes whitish to pale. 3 stigmas. Utricle 3.5–4 mm, prominently veined, beak short.",
+    "habitat_de": "Wald. Trocken oder frisch, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Mai.",
+    "habitat_en": "Forest. Dry or fresh, weakly calcicole, partial shade. Altitude: colline to subalpine. Flowering: April to May.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "long_stalked"
+      ],
+      "glume_color": [
+        "pale"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "pale"
+      ]
+    }
+  },
+  {
+    "id": "CX0045",
+    "name": "Carex montana",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Berg-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Stängel dreikantig. Blätter 1,5–2 mm breit, behaart. Untere Blattscheiden rot bis purpurn, nicht zerfasernd. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren eiförmig, sitzend. Spelzen braun. 3 Narben. Fruchtschlauch 3–4 mm, behaart, Schnabel kurz.",
+    "description_en": "10–30 cm tall. Stem trigonous. Leaves 1.5–2 mm wide, hairy. Basal sheaths red to purplish, not fibrous. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes ovoid, sessile. Glumes brown. 3 stigmas. Utricle 3–4 mm, hairy, beak short.",
+    "habitat_de": "Trockenrasen, Wald. Trocken oder frisch, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Mai.",
+    "habitat_en": "Dry grassland, forest. Dry or fresh, weakly calcicole, partial shade. Altitude: colline to subalpine. Flowering: April to May.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland",
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0046",
+    "name": "Carex pilulifera",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Pillen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–40 cm hoch. Stängel scharf dreikantig, oben rau. Blätter 2 mm breit. Untere Blattscheiden rot bis purpurn, nicht zerfasernd. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren kugelig, sitzend. Unterstes Tragblatt länger als der Blütenstand, ohne Scheide. Spelzen braun. 3 Narben. Fruchtschlauch kugelig, behaart, Schnabel kurz.",
+    "description_en": "10–40 cm tall. Stem sharply trigonous, rough above. Leaves 2 mm wide. Basal sheaths red to purplish, not fibrous. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes globose, sessile. Lowest bract longer than inflorescence, not sheathing. Glumes brown. 3 stigmas. Utricle globose, hairy, beak short.",
+    "habitat_de": "Wald, Waldrand und Gebüsch, Wiese und Weide. Trocken oder frisch, kalkmeidend, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: April bis Mai.",
+    "habitat_en": "Forest, forest edge and scrub, meadow and pasture. Dry or fresh, calcifuge, partial shade. Altitude: colline to montane. Flowering: April to May.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "globose"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "bract_sheath": [
+        "not_sheathing"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "globose"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "forest",
+        "forest_edge",
+        "meadow"
+      ],
+      "carbonate_preference": [
+        "calcifuge"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "bract_sheath": [
+        "not_sheathing"
+      ],
+      "utricle_shape": [
+        "globose"
+      ]
+    }
+  },
+  {
+    "id": "CX0047",
+    "name": "Carex caryophyllea",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Frühlings-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Blätter 3 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 1 männliche, 1 bis viele weibliche Ähren. Weibliche Ähren sitzend oder kurz gestielt. Spelzen braun, stumpf oder begrannt. 3 Narben. Fruchtschlauch 2,5–3 mm, behaart, Schnabel fehlend oder sehr kurz.",
+    "description_en": "10–30 cm tall. Leaves 3 mm wide, glaucous. Male and female spikes separate, 1 male, 1 to many female spikes. Female spikes sessile or short-stalked. Glumes brown, obtuse or awned. 3 stigmas. Utricle 2.5–3 mm, hairy, beak absent or very short.",
+    "habitat_de": "Trockenrasen, Wiese und Weide. Trocken oder frisch, karbonatindifferent, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: März bis April.",
+    "habitat_en": "Dry grassland, meadow and pasture. Dry or fresh, carbonate indifferent, sun. Altitude: colline to subalpine. Flowering: March to April.",
+    "values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "obtuse",
+        "awned"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland",
+        "meadow"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "mar",
+        "apr"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0048",
+    "name": "Carex ericetorum",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Heide-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Blätter 4 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche. Spelzen dunkel- bis rotbraun, stumpf. 3 Narben. Unterschied zu C. caryophyllea: Farbe der Spelzen dunkel- bis rotbraun; Spitze der Spelzen stumpf.",
+    "description_en": "10–30 cm tall. Leaves 4 mm wide. Male and female spikes separate, 1 male. Glumes dark to reddish brown, obtuse. 3 stigmas. Differs from C. caryophyllea: glume colour dark to reddish brown; glume apex obtuse.",
+    "habitat_de": "Trockenrasen, Wald. Trocken, karbonatindifferent, sonnig. Höhenstufe: kollin bis alpin. Blütezeit: März bis Mai.",
+    "habitat_en": "Dry grassland, forest. Dry, carbonate indifferent, sun. Altitude: colline to alpine. Flowering: March to May.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "obtuse"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland",
+        "forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "mar",
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "obtuse"
+      ]
+    }
+  },
+  {
+    "id": "CX0049",
+    "name": "Carex umbrosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schatten-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Dichte Horste, 20–40 cm hoch. Stängel dreikantig. Blätter 1,5–3,5 mm breit, kahl. Untere Blattscheiden braun, in Fasern zerfallend. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren eiförmig, sitzend oder kurz gestielt. Unterstes Tragblatt mit Scheide. Spelzen braun. 3 Narben. Fruchtschlauch 2,5–3 mm, dreikantig, behaart, Schnabel kurz.",
+    "description_en": "Dense tussocks, 20–40 cm tall. Stem trigonous. Leaves 1.5–3.5 mm wide, glabrous. Basal sheaths brown, breaking into fibres. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes ovoid, sessile or short-stalked. Lowest bract sheathing. Glumes brown. 3 stigmas. Utricle 2.5–3 mm, trigonous, hairy, beak short.",
+    "habitat_de": "Wald. Frisch, karbonatindifferent, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: April bis Mai.",
+    "habitat_en": "Forest. Fresh, carbonate indifferent, partial shade. Altitude: colline to montane. Flowering: April to May.",
+    "values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "leaf_hairiness": [
+        "glabrous"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "bract_sheath": [
+        "sheathing"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "trigonous"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0050",
+    "name": "Carex tomentosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Filz-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–40 cm hoch. Stängel dreikantig, oben rau. Blätter 2 mm breit. Untere Blattscheiden dunkel- bis schwarzbraun oder rot bis purpurn, nicht zerfasernd. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren sitzend. Spelzen dunkel- bis rotbraun oder braun, spitz. 3 Narben. Fruchtschlauch 1,5–2 mm, behaart, Schnabel fehlend oder sehr kurz.",
+    "description_en": "20–40 cm tall. Stem trigonous, rough above. Leaves 2 mm wide. Basal sheaths dark to blackish brown or red to purplish, not fibrous. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes sessile. Glumes dark to reddish brown or brown, acute. 3 stigmas. Utricle 1.5–2 mm, hairy, beak absent or very short.",
+    "habitat_de": "Feucht- und Streuwiese. Frisch oder feucht, schwach kalkliebend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: April bis Mai.",
+    "habitat_en": "Wet and litter meadow. Fresh or moist, weakly calcicole, sun. Altitude: colline to montane. Flowering: April to May.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "basal_sheath_color": [
+        "dark_brown",
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "glume_color": [
+        "dark_brown",
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0051",
+    "name": "Carex halleriana",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Grundstiel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–40 cm hoch. Stängel dreikantig, durchgehend rau. Blätter 2 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren sitzend. Spelzen braun. 3 Narben. Fruchtschlauch 4–5 mm, behaart, fein genervt oder kräftig genervt, Schnabel kurz.",
+    "description_en": "20–40 cm tall. Stem trigonous, rough throughout. Leaves 2 mm wide. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes sessile. Glumes brown. 3 stigmas. Utricle 4–5 mm, hairy, faintly veined or prominently veined, beak short.",
+    "habitat_de": "Trockenrasen, Waldrand und Gebüsch. Trocken, kalkliebend, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: April bis Juni.",
+    "habitat_en": "Dry grassland, forest edge and scrub. Dry, calcicole, partial shade. Altitude: colline to montane. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "utricle_veins": [
+        "faint",
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "dry_grassland",
+        "forest_edge"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0052",
+    "name": "Carex pallescens",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Bleiche Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–50 cm hoch. Stängel scharf dreikantig, durchgehend rau. Blätter 2–3 mm breit, gelbgrün, behaart. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren kurz gestielt oder lang gestielt, aufrecht. Unterstes Tragblatt länger als der Blütenstand. Spelzen weißlich bis hell, spitz. 3 Narben. Fruchtschlauch 2,5–3 mm, kahl, Schnabel fehlend oder sehr kurz.",
+    "description_en": "20–50 cm tall. Stem sharply trigonous, rough throughout. Leaves 2–3 mm wide, yellowish green, hairy. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes short-stalked or long-stalked, erect. Lowest bract longer than inflorescence. Glumes whitish to pale, acute. 3 stigmas. Utricle 2.5–3 mm, glabrous, beak absent or very short.",
+    "habitat_de": "Wiese und Weide, Wald. Frisch, schwach kalkmeidend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai.",
+    "habitat_en": "Meadow and pasture, forest. Fresh, weakly calcifuge, partial shade. Altitude: colline to subalpine. Flowering: May.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_stalk": [
+        "short_stalked",
+        "long_stalked"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "pale"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "meadow",
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "utricle_beak": [
+        "absent"
+      ]
+    }
+  },
+  {
+    "id": "CX0053",
+    "name": "Carex flacca",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Blaugrüne Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–80 cm hoch. Stängel stumpf dreikantig, durchgehend rau. Blätter 2–5 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 2 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, lang gestielt, nickend. Spelzen dunkel- bis rotbraun, spitz. 3 Narben. Fruchtschlauch 3–4,5 mm, behaart, Schnabel fehlend oder sehr kurz.",
+    "description_en": "20–80 cm tall. Stem bluntly trigonous, rough throughout. Leaves 2–5 mm wide, glaucous. Male and female spikes separate, 2 or more male, 2 or more female spikes. Female spikes cylindrical, long-stalked, nodding. Glumes dark to reddish brown, acute. 3 stigmas. Utricle 3–4.5 mm, hairy, beak absent or very short.",
+    "habitat_de": "Feucht- und Streuwiese, Wald. Trocken oder frisch, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Juni.",
+    "habitat_en": "Wet and litter meadow, forest. Dry or fresh, weakly calcicole, partial shade. Altitude: colline to subalpine. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "wet_meadow",
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "dry",
+        "fresh"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0054",
+    "name": "Carex panicea",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Hirse-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–40 cm hoch. Stängel stumpf dreikantig. Blätter 2–4 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 1 männliche, 1–3 weibliche Ähren. Weibliche Ähren wenigblütig, locker. Unterstes Tragblatt mit Scheide. Spelzen dunkel- bis rotbraun, spitz. 3 Narben. Fruchtschlauch 3–4 mm, kugelig, papillös, Schnabel kurz.",
+    "description_en": "20–40 cm tall. Stem bluntly trigonous. Leaves 2–4 mm wide, glaucous. Male and female spikes separate, 1 male, 1–3 female spikes. Female spikes few-flowered, lax. Lowest bract sheathing. Glumes dark to reddish brown, acute. 3 stigmas. Utricle 3–4 mm, globose, papillose, beak short.",
+    "habitat_de": "Niedermoor, Moor. Feucht oder nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: April bis Juni.",
+    "habitat_en": "Fen, moor. Moist or wet, weakly calcicole, sun. Altitude: colline to subalpine. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "bract_sheath": [
+        "sheathing"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "globose"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_hairiness": [
+        "papillose"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "moor"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "bract_sheath": [
+        "sheathing"
+      ],
+      "utricle_hairiness": [
+        "papillose"
+      ]
+    }
+  },
+  {
+    "id": "CX0055",
+    "name": "Carex pendula",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Hänge-Segge",
+    "family": "Cyperaceae",
+    "description_de": "50–150 cm hoch. Stängel dreikantig. Blätter 7–20 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, lang gestielt, nickend. Spelzen dunkel- bis rotbraun. 3 Narben. Fruchtschlauch 2,5–4 mm, Schnabel kurz.",
+    "description_en": "50–150 cm tall. Stem trigonous. Leaves 7–20 mm wide. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes cylindrical, long-stalked, nodding. Glumes dark to reddish brown. 3 stigmas. Utricle 2.5–4 mm, beak short.",
+    "habitat_de": "Feuchtwald. Feucht, karbonatindifferent, schattig. Höhenstufe: kollin bis montan. Blütezeit: Juni.",
+    "habitat_en": "Wet forest. Moist, carbonate indifferent, shade. Altitude: colline to montane. Flowering: June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "habitat_main_refined": [
+        "wet_forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "shade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0056",
+    "name": "Carex sylvatica",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Wald-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–70 cm hoch. Stängel dreikantig, glatt. Blätter 3–6 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, lang gestielt, nickend. Spelzen weißlich bis hell oder braun, spitz. 3 Narben. Fruchtschlauch 4,5–6 mm, Schnabel lang (2 mm und mehr). Unterschied zu C. strigosa: Schnabel des Schlauchs lang (2 mm und mehr).",
+    "description_en": "30–70 cm tall. Stem trigonous, smooth. Leaves 3–6 mm wide. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes cylindrical, long-stalked, nodding. Glumes whitish to pale or brown, acute. 3 stigmas. Utricle 4.5–6 mm, beak long (2 mm or more). Differs from C. strigosa: utricle beak long (2 mm or more).",
+    "habitat_de": "Wald. Frisch oder feucht, karbonatindifferent, schattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Forest. Fresh or moist, carbonate indifferent, shade. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "pale",
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "long"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "shade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "utricle_beak": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "CX0057",
+    "name": "Carex strigosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Dünnährige Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–100 cm hoch. Blätter 6–15 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche. Weibliche Ähren walzlich, lang gestielt, aufrecht oder lang gestielt, nickend. Spelzen spitz. 3 Narben. Fruchtschlauch 3–4 mm, kräftig genervt, Schnabel kurz. Unterschied zu C. sylvatica: Schnabel des Schlauchs kurz; Nerven des Schlauchs kräftig genervt.",
+    "description_en": "30–100 cm tall. Leaves 6–15 mm wide. Male and female spikes separate, 1 male. Female spikes cylindrical, long-stalked, erect or long-stalked, nodding. Glumes acute. 3 stigmas. Utricle 3–4 mm, prominently veined, beak short. Differs from C. sylvatica: utricle beak short; utricle veins prominently veined.",
+    "habitat_de": "Feuchtwald. Feucht, karbonatindifferent, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Wet forest. Moist, carbonate indifferent, partial shade. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked",
+        "long_stalked_nodding"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "wet_forest"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "utricle_beak": [
+        "short"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ]
+    }
+  },
+  {
+    "id": "CX0058",
+    "name": "Carex pilosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Wimper-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–50 cm hoch. Stängel stumpf dreikantig. Blätter 4–10 mm breit, behaart. Untere Blattscheiden rot bis purpurn. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren wenigblütig, locker, lang gestielt, aufrecht. Spelzen dunkel- bis rotbraun. 3 Narben. Fruchtschlauch 4–5 mm, kahl, Schnabel deutlich.",
+    "description_en": "30–50 cm tall. Stem bluntly trigonous. Leaves 4–10 mm wide, hairy. Basal sheaths red to purplish. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes few-flowered, lax, long-stalked, erect. Glumes dark to reddish brown. 3 stigmas. Utricle 4–5 mm, glabrous, beak distinct.",
+    "habitat_de": "Wald. Frisch, schwach kalkmeidend, schattig. Höhenstufe: kollin. Blütezeit: April bis Juni.",
+    "habitat_en": "Forest. Fresh, weakly calcifuge, shade. Altitude: colline. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "long_stalked"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "fresh"
+      ],
+      "light": [
+        "shade"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ]
+    }
+  },
+  {
+    "id": "CX0059",
+    "name": "Carex limosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schlamm-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Stängel dreikantig, oben rau. Blätter 1,5–2 mm breit, blaugrün. Untere Blattscheiden rot bis purpurn. Männliche und weibliche Ähren getrennt, 1 männliche, 1 bis viele weibliche Ähren. Weibliche Ähren lang gestielt, nickend. Spelzen braun, spitz. 3 Narben. Fruchtschlauch 3,5–4 mm, kräftig genervt, Schnabel fehlend oder sehr kurz. Unterschied zu C. magellanica: Farbe der unteren Blattscheiden rot bis purpurn; Blattfarbe blaugrün.",
+    "description_en": "10–30 cm tall. Stem trigonous, rough above. Leaves 1.5–2 mm wide, glaucous. Basal sheaths red to purplish. Male and female spikes separate, 1 male, 1 to many female spikes. Female spikes long-stalked, nodding. Glumes brown, acute. 3 stigmas. Utricle 3.5–4 mm, prominently veined, beak absent or very short. Differs from C. magellanica: colour of basal sheaths red to purplish; leaf colour glaucous.",
+    "habitat_de": "Moor. Nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Moor. Wet, weakly calcifuge, sun. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "moor"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0060",
+    "name": "Carex magellanica",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Riesel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–40 cm hoch. Blätter 2–4 mm breit, grün. Untere Blattscheiden braun. Männliche und weibliche Ähren getrennt, 1 männliche. Weibliche Ähren lang gestielt, nickend. Spelzen dunkel- bis rotbraun, spitz. 3 Narben. Fruchtschlauch 2,5–3 mm, fein genervt. Unterschied zu C. limosa: Farbe der unteren Blattscheiden braun; Blattfarbe grün.",
+    "description_en": "10–40 cm tall. Leaves 2–4 mm wide, green. Basal sheaths brown. Male and female spikes separate, 1 male. Female spikes long-stalked, nodding. Glumes dark to reddish brown, acute. 3 stigmas. Utricle 2.5–3 mm, faintly veined. Differs from C. limosa: colour of basal sheaths brown; leaf colour green.",
+    "habitat_de": "Niedermoor. Feucht oder nass, schwach kalkmeidend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juli.",
+    "habitat_en": "Fen. Moist or wet, weakly calcifuge, sun. Altitude: subalpine to alpine. Flowering: July.",
+    "values": {
+      "leaf_color": [
+        "green"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_veins": [
+        "faint"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "green"
+      ],
+      "basal_sheath_color": [
+        "brown"
+      ]
+    }
+  },
+  {
+    "id": "CX0061",
+    "name": "Carex atrata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schwarze Segge",
+    "family": "Cyperaceae",
+    "description_de": "15–40 cm hoch. Stängel glatt. Blätter 3–4 mm breit, blaugrün. Seitliche Ähren weiblich, Endähre gemischt (männliche Blüten unten), 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, kurz gestielt oder lang gestielt, aufrecht. Unterstes Tragblatt länger als der Blütenstand. Spelzen schwarz. 3 Narben. Fruchtschlauch 4 mm, Schnabel fehlend oder sehr kurz.",
+    "description_en": "15–40 cm tall. Stem smooth. Leaves 3–4 mm wide, glaucous. Lateral spikes female, terminal spike mixed (male flowers at base), 2 or more female spikes. Female spikes cylindrical, short-stalked or long-stalked, erect. Lowest bract longer than inflorescence. Glumes blackish. 3 stigmas. Utricle 4 mm, beak absent or very short.",
+    "habitat_de": "Alpiner Rasen. Frisch oder feucht, karbonatindifferent, sonnig. Höhenstufe: subalpin. Blütezeit: Juni bis August.",
+    "habitat_en": "Alpine grassland. Fresh or moist, carbonate indifferent, sun. Altitude: subalpine. Flowering: June to August.",
+    "values": {
+      "stem_roughness": [
+        "smooth"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "short_stalked",
+        "long_stalked"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "blackish"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "male_flower_position": [
+        "bottom"
+      ],
+      "glume_color": [
+        "blackish"
+      ]
+    }
+  },
+  {
+    "id": "CX0062",
+    "name": "Carex parviflora",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Kleinblütige Segge",
+    "family": "Cyperaceae",
+    "description_de": "5–30 cm hoch. Blätter 2–4 mm breit, blaugrün. Seitliche Ähren weiblich, Endähre gemischt (männliche Blüten unten), 2 und mehr weibliche Ähren. Weibliche Ähren eiförmig, sitzend. Abstand der Ähren: gedrängt. Unterstes Tragblatt länger als der Blütenstand. Spelzen schwarz. 3 Narben. Fruchtschlauch 3–3,5 mm, Schnabel fehlend oder sehr kurz.",
+    "description_en": "5–30 cm tall. Leaves 2–4 mm wide, glaucous. Lateral spikes female, terminal spike mixed (male flowers at base), 2 or more female spikes. Female spikes ovoid, sessile. Spike spacing: crowded. Lowest bract longer than inflorescence. Glumes blackish. 3 stigmas. Utricle 3–3.5 mm, beak absent or very short.",
+    "habitat_de": "Alpiner Rasen. Frisch oder feucht, kalkliebend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juni bis August.",
+    "habitat_en": "Alpine grassland. Fresh or moist, calcicole, sun. Altitude: subalpine to alpine. Flowering: June to August.",
+    "values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "bottom",
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "blackish"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "blackish"
+      ]
+    }
+  },
+  {
+    "id": "CX0063",
+    "name": "Carex ferruginea",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Rost-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Lockere Büschel, 30–50 cm hoch. Stängel rundlich. Blätter 1,5–2 mm breit. Untere Blattscheiden rot bis purpurn, nicht zerfasernd. Männliche und weibliche Ähren getrennt, 1 männliche, 1 bis viele weibliche Ähren. Weibliche Ähren lang gestielt, nickend. Spelzen dunkel- bis rotbraun, spitz. 3 Narben. Fruchtschlauch 2,5–4,5 mm, behaart oder kahl, Schnabel deutlich. Unterschied zu C. sempervirens: Farbe der unteren Blattscheiden rot bis purpurn; Untere Scheiden zerfasert nein; Stiel der weiblichen Ähren lang gestielt, nickend.",
+    "description_en": "Loose tufts, 30–50 cm tall. Stem roundish. Leaves 1.5–2 mm wide. Basal sheaths red to purplish, not fibrous. Male and female spikes separate, 1 male, 1 to many female spikes. Female spikes long-stalked, nodding. Glumes dark to reddish brown, acute. 3 stigmas. Utricle 2.5–4.5 mm, hairy or glabrous, beak distinct. Differs from C. sempervirens: colour of basal sheaths red to purplish; basal sheaths fibrous no; stalk of female spikes long-stalked, nodding.",
+    "habitat_de": "Alpiner Rasen. Frisch oder feucht, schwach kalkliebend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juni bis August.",
+    "habitat_en": "Alpine grassland. Fresh or moist, weakly calcicole, sun. Altitude: subalpine to alpine. Flowering: June to August.",
+    "values": {
+      "growth_habit": [
+        "loose_tufts"
+      ],
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "hairy",
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "basal_sheath_fibrous": [
+        "no"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0064",
+    "name": "Carex sempervirens",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Horst-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Blätter 2–3 mm breit. Untere Blattscheiden strohgelb bis hellbraun oder braun, in Fasern zerfallend. Männliche und weibliche Ähren getrennt, 1 und mehr männliche. Weibliche Ähren lang gestielt, aufrecht. 3 Narben. Unterschied zu C. ferruginea: Untere Scheiden zerfasert ja, netzfaserig; Stiel der weiblichen Ähren lang gestielt, aufrecht.",
+    "description_en": "Leaves 2–3 mm wide. Basal sheaths straw to pale brown or brown, breaking into fibres. Male and female spikes separate, 1 or more male. Female spikes long-stalked, erect. 3 stigmas. Differs from C. ferruginea: basal sheaths fibrous yes, net-fibrous; stalk of female spikes long-stalked, erect.",
+    "habitat_de": "Alpiner Rasen. Trocken, karbonatindifferent, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juni bis August.",
+    "habitat_en": "Alpine grassland. Dry, carbonate indifferent, sun. Altitude: subalpine to alpine. Flowering: June to August.",
+    "values": {
+      "basal_sheath_color": [
+        "straw",
+        "brown"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_stalk": [
+        "long_stalked"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "female_spike_stalk": [
+        "long_stalked"
+      ]
+    }
+  },
+  {
+    "id": "CX0065",
+    "name": "Carex brachystachys",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Kurzährige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Lockere Büschel, 10–40 cm hoch. Stängel rundlich. Blätter 1 mm breit. Untere Blattscheiden rot bis purpurn. Männliche und weibliche Ähren getrennt, 1 männliche, 1 bis viele weibliche Ähren. Weibliche Ähren wenigblütig, locker, lang gestielt, aufrecht. Spelzen dunkel- bis rotbraun, spitz. 3 Narben. Fruchtschlauch 3–4 mm, kahl, Schnabel deutlich.",
+    "description_en": "Loose tufts, 10–40 cm tall. Stem roundish. Leaves 1 mm wide. Basal sheaths red to purplish. Male and female spikes separate, 1 male, 1 to many female spikes. Female spikes few-flowered, lax, long-stalked, erect. Glumes dark to reddish brown, acute. 3 stigmas. Utricle 3–4 mm, glabrous, beak distinct.",
+    "habitat_de": "Fels. Feucht, kalkliebend, halbschattig. Höhenstufe: montan bis subalpin. Blütezeit: Juni bis Juli.",
+    "habitat_en": "Rock. Moist, calcicole, partial shade. Altitude: montane to subalpine. Flowering: June to July.",
+    "values": {
+      "growth_habit": [
+        "loose_tufts"
+      ],
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "long_stalked"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "lithophytic"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ]
+    }
+  },
+  {
+    "id": "CX0066",
+    "name": "Carex mucronata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Stachelspitzige Segge",
+    "family": "Cyperaceae",
+    "description_de": "Dichte Horste, 15–35 cm hoch. Stängel glatt. Blätter 0,2–0,5 mm breit. Untere Blattscheiden in Fasern zerfallend. Männliche und weibliche Ähren getrennt, 1 männliche, 2–3 weibliche Ähren. Weibliche Ähren sitzend. Unterstes Tragblatt kürzer als der Blütenstand. Spelzen dunkel- bis rotbraun, spitz. 2 Narben. Fruchtschlauch 4,5–5,5 mm, behaart, Schnabel deutlich.",
+    "description_en": "Dense tussocks, 15–35 cm tall. Stem smooth. Leaves 0.2–0.5 mm wide. Basal sheaths breaking into fibres. Male and female spikes separate, 1 male, 2–3 female spikes. Female spikes sessile. Lowest bract shorter than inflorescence. Glumes dark to reddish brown, acute. 2 stigmas. Utricle 4.5–5.5 mm, hairy, beak distinct.",
+    "habitat_de": "Fels, alpiner Rasen. Trocken, kalkliebend, sonnig. Höhenstufe: montan bis subalpin. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Rock, alpine grassland. Dry, calcicole, sun. Altitude: montane to subalpine. Flowering: May to July.",
+    "values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "bract_length": [
+        "shorter"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "habitat_main_refined": [
+        "lithophytic",
+        "alpine_grassland"
+      ],
+      "carbonate_preference": [
+        "calcicole"
+      ],
+      "moisture_preference": [
+        "dry"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_fibrous": [
+        "yes"
+      ],
+      "stigma_count": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "CX0067",
+    "name": "Carex capillaris",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Haarstiel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "5–20 cm hoch. Stängel rundlich, glatt. Blätter 1,5–2 mm breit. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren wenigblütig, locker, lang gestielt, nickend. Spelzen braun. 3 Narben. Fruchtschlauch 3 mm, Schnabel deutlich.",
+    "description_en": "5–20 cm tall. Stem roundish, smooth. Leaves 1.5–2 mm wide. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes few-flowered, lax, long-stalked, nodding. Glumes brown. 3 stigmas. Utricle 3 mm, beak distinct.",
+    "habitat_de": "Alpiner Rasen, Niedermoor. Frisch oder feucht, schwach kalkliebend, sonnig. Höhenstufe: subalpin bis alpin. Blütezeit: Juli.",
+    "habitat_en": "Alpine grassland, fen. Fresh or moist, weakly calcicole, sun. Altitude: subalpine to alpine. Flowering: July.",
+    "values": {
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "few_flowered_lax"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "alpine_grassland",
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0068",
+    "name": "Carex flava",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Echte Gelb-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Blätter 3–5 mm breit, gelbgrün. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren kugelig oder eiförmig, sitzend. Abstand der Ähren: gedrängt. Unterstes Tragblatt länger als der Blütenstand. 3 Narben. Fruchtschlauch 4–7 mm, Schnabel deutlich, zurückgebogen. Unterschied zu C. lepidocarpa: Abstand der Ähren gedrängt.",
+    "description_en": "20–60 cm tall. Leaves 3–5 mm wide, yellowish green. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes globose or ovoid, sessile. Spike spacing: crowded. Lowest bract longer than inflorescence. 3 stigmas. Utricle 4–7 mm, beak distinct, reflexed. Differs from C. lepidocarpa: spacing of spikes crowded.",
+    "habitat_de": "Niedermoor, Schlammufer. Feucht oder nass, karbonatindifferent, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis August.",
+    "habitat_en": "Fen, shore mud. Moist or wet, carbonate indifferent, partial shade. Altitude: colline to subalpine. Flowering: May to August.",
+    "values": {
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "globose",
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "shore_mud"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ]
+    }
+  },
+  {
+    "id": "CX0069",
+    "name": "Carex lepidocarpa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schuppenfrüchtige Gelb-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Blätter 1,5–3 mm breit, grün. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren kugelig oder eiförmig, sitzend. Abstand der Ähren: nur die unteren entfernt. Unterstes Tragblatt länger als der Blütenstand. 3 Narben. Fruchtschlauch 3–5 mm, Schnabel deutlich, zurückgebogen. Unterschied zu C. flava: Abstand der Ähren nur die unteren entfernt.",
+    "description_en": "20–60 cm tall. Leaves 1.5–3 mm wide, green. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes globose or ovoid, sessile. Spike spacing: lower ones distant. Lowest bract longer than inflorescence. 3 stigmas. Utricle 3–5 mm, beak distinct, reflexed. Differs from C. flava: spacing of spikes lower ones distant.",
+    "habitat_de": "Niedermoor. Feucht oder nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis August.",
+    "habitat_en": "Fen. Moist or wet, weakly calcicole, sun. Altitude: colline to montane. Flowering: May to August.",
+    "values": {
+      "leaf_color": [
+        "green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "globose",
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "lower_distant"
+      ]
+    }
+  },
+  {
+    "id": "CX0070",
+    "name": "Carex demissa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Grünliche Gelb-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–30 cm hoch. Männliche und weibliche Ähren getrennt, 1 männliche. Weibliche Ähren kugelig oder walzlich, sitzend. Abstand der Ähren: nur die unteren entfernt. Unterstes Tragblatt länger als der Blütenstand. 3 Narben. Fruchtschlauch 2–4 mm, Schnabel deutlich. Unterschied zu C. lepidocarpa: Abstand der Ähren nur die unteren entfernt.",
+    "description_en": "10–30 cm tall. Male and female spikes separate, 1 male. Female spikes globose or cylindrical, sessile. Spike spacing: lower ones distant. Lowest bract longer than inflorescence. 3 stigmas. Utricle 2–4 mm, beak distinct. Differs from C. lepidocarpa: spacing of spikes lower ones distant.",
+    "habitat_de": "Niedermoor. Feucht, schwach kalkmeidend, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen. Moist, weakly calcifuge, partial shade. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_shape": [
+        "globose",
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "lower_distant"
+      ]
+    }
+  },
+  {
+    "id": "CX0071",
+    "name": "Carex viridula",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Späte Gelb-Segge",
+    "family": "Cyperaceae",
+    "description_de": "5–20 cm hoch. Blätter 1,5–3 mm breit, gelbgrün. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren eiförmig, sitzend. Abstand der Ähren: gedrängt oder nur die unteren entfernt. Unterstes Tragblatt länger als der Blütenstand. 3 Narben. Fruchtschlauch 2–3 mm, Schnabel kurz. Unterschied zu C. flava: Abstand der Ähren gedrängt; Schnabel des Schlauchs kurz.",
+    "description_en": "5–20 cm tall. Leaves 1.5–3 mm wide, yellowish green. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes ovoid, sessile. Spike spacing: crowded or lower ones distant. Lowest bract longer than inflorescence. 3 stigmas. Utricle 2–3 mm, beak short. Differs from C. flava: spacing of spikes crowded; utricle beak short.",
+    "habitat_de": "Niedermoor, Moor. Feucht oder nass, karbonatindifferent, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis August.",
+    "habitat_en": "Fen, moor. Moist or wet, carbonate indifferent, sun. Altitude: colline to subalpine. Flowering: May to August.",
+    "values": {
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "spikes_spacing": [
+        "crowded",
+        "lower_distant"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "short"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "moor"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul",
+        "aug"
+      ]
+    },
+    "diagnostic_values": {
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "utricle_beak": [
+        "short"
+      ]
+    }
+  },
+  {
+    "id": "CX0072",
+    "name": "Carex hostiana",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Saum-Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Blätter 1,5–3 mm breit, grün. Männliche und weibliche Ähren getrennt, 1 männliche. Spelzen dunkel- bis rotbraun. 3 Narben. Fruchtschlauch 3–3,5 mm, fein genervt, Schnabel deutlich. Unterschied zu C. distans: Blattfarbe grün; Farbe der Spelzen dunkel- bis rotbraun; Nerven des Schlauchs fein genervt.",
+    "description_en": "20–60 cm tall. Leaves 1.5–3 mm wide, green. Male and female spikes separate, 1 male. Glumes dark to reddish brown. 3 stigmas. Utricle 3–3.5 mm, faintly veined, beak distinct. Differs from C. distans: leaf colour green; glume colour dark to reddish brown; utricle veins faintly veined.",
+    "habitat_de": "Niedermoor. Feucht oder nass, schwach kalkliebend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen. Moist or wet, weakly calcicole, sun. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "leaf_color": [
+        "green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_veins": [
+        "faint"
+      ],
+      "habitat_main_refined": [
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "green"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "utricle_veins": [
+        "faint"
+      ]
+    }
+  },
+  {
+    "id": "CX0073",
+    "name": "Carex distans",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Entferntährige Segge",
+    "family": "Cyperaceae",
+    "description_de": "20–60 cm hoch. Stängel stumpf dreikantig, glatt. Blätter 2–6 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 1 männliche, 2 und mehr weibliche Ähren. Weibliche Ähren kurz gestielt oder lang gestielt, aufrecht. Abstand der Ähren: alle entfernt. Spelzen grün oder braun. 3 Narben. Fruchtschlauch 3,5–5 mm, dreikantig, kahl, kräftig genervt, Schnabel deutlich. Unterschied zu C. hostiana: Blattfarbe blaugrün; Nerven des Schlauchs kräftig genervt.",
+    "description_en": "20–60 cm tall. Stem bluntly trigonous, smooth. Leaves 2–6 mm wide, glaucous. Male and female spikes separate, 1 male, 2 or more female spikes. Female spikes short-stalked or long-stalked, erect. Spike spacing: all distant. Glumes green or brown. 3 stigmas. Utricle 3.5–5 mm, trigonous, glabrous, prominently veined, beak distinct. Differs from C. hostiana: leaf colour glaucous; utricle veins prominently veined.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht, schwach kalkliebend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, wet and litter meadow. Moist, weakly calcicole, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "short_stalked",
+        "long_stalked"
+      ],
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "glume_color": [
+        "green",
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "trigonous"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ]
+    }
+  },
+  {
+    "id": "CX0074",
+    "name": "Carex hirta",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Behaarte Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–60 cm hoch. Stängel dreikantig. Blätter 2–4 mm breit, blaugrün, behaart. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren sitzend oder kurz gestielt. Abstand der Ähren: alle entfernt. Spelzen braun. 3 Narben. Fruchtschlauch 6–7 mm, behaart, kräftig genervt, Schnabel deutlich.",
+    "description_en": "10–60 cm tall. Stem trigonous. Leaves 2–4 mm wide, glaucous, hairy. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes sessile or short-stalked. Spike spacing: all distant. Glumes brown. 3 stigmas. Utricle 6–7 mm, hairy, prominently veined, beak distinct.",
+    "habitat_de": "Wegrand und Ruderalstelle. Frisch oder feucht, karbonatindifferent, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: April bis Juni.",
+    "habitat_en": "Wayside and ruderal. Fresh or moist, carbonate indifferent, partial shade. Altitude: colline to montane. Flowering: April to June.",
+    "values": {
+      "stem_cross_section": [
+        "trigonous"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "ruderal"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "fresh",
+        "moist"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_hairiness": [
+        "hairy"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0075",
+    "name": "Carex lasiocarpa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Faden-Segge",
+    "family": "Cyperaceae",
+    "description_de": "40–100 cm hoch. Stängel rundlich, oben rau. Blätter 1–1,5 mm breit. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 1–3 weibliche Ähren. Weibliche Ähren sitzend oder kurz gestielt. Abstand der Ähren: alle entfernt. Spelzen braun, spitz. 3 Narben. Fruchtschlauch 4–6 mm, behaart, nervenlos.",
+    "description_en": "40–100 cm tall. Stem roundish, rough above. Leaves 1–1.5 mm wide. Male and female spikes separate, 1 or more male, 1–3 female spikes. Female spikes sessile or short-stalked. Spike spacing: all distant. Glumes brown, acute. 3 stigmas. Utricle 4–6 mm, hairy, veinless.",
+    "habitat_de": "Moor, Niedermoor. Feucht oder nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Moor, fen. Moist or wet, weakly calcifuge, sun. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "spikes_spacing": [
+        "all_distant"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "acute"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ],
+      "utricle_veins": [
+        "veinless"
+      ],
+      "habitat_main_refined": [
+        "moor",
+        "fen"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_cross_section": [
+        "roundish"
+      ],
+      "utricle_hairiness": [
+        "hairy"
+      ]
+    }
+  },
+  {
+    "id": "CX0076",
+    "name": "Carex acuta",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schlank-Segge",
+    "family": "Cyperaceae",
+    "description_de": "50–150 cm hoch. Stängel scharf dreikantig, oben rau. Blätter 4–8 mm breit. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, sitzend oder kurz gestielt. Unterstes Tragblatt länger als der Blütenstand. Spelzen dunkel- bis rotbraun oder schwarz. 2 Narben. Fruchtschlauch 2,5–3 mm, fein genervt oder kräftig genervt, Schnabel fehlend oder sehr kurz.",
+    "description_en": "50–150 cm tall. Stem sharply trigonous, rough above. Leaves 4–8 mm wide. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes cylindrical, sessile or short-stalked. Lowest bract longer than inflorescence. Glumes dark to reddish brown or blackish. 2 stigmas. Utricle 2.5–3 mm, faintly veined or prominently veined, beak absent or very short.",
+    "habitat_de": "Niedermoor, Sumpf und Röhricht. Feucht oder nass, karbonatindifferent, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, marsh and reed bed. Moist or wet, carbonate indifferent, partial shade. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "dark_brown",
+        "blackish"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_veins": [
+        "faint",
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_roughness": [
+        "rough_above"
+      ],
+      "stigma_count": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "CX0077",
+    "name": "Carex nigra",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Braun-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Mit Ausläufern, rasig oder lockere Büschel, 10–50 cm hoch. Stängel scharf dreikantig. Blätter 1,5–5 mm breit, blaugrün. Untere Blattscheiden dunkel- bis schwarzbraun. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren sitzend oder kurz gestielt. Unterstes Tragblatt kürzer als der Blütenstand. Spelzen schwarz oder dunkel- bis rotbraun. 2 Narben. Fruchtschlauch 2–3 mm, kräftig genervt, Schnabel fehlend oder sehr kurz.",
+    "description_en": "Creeping rhizome, sward-forming or loose tufts, 10–50 cm tall. Stem sharply trigonous. Leaves 1.5–5 mm wide, glaucous. Basal sheaths dark to blackish brown. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes sessile or short-stalked. Lowest bract shorter than inflorescence. Glumes blackish or dark to reddish brown. 2 stigmas. Utricle 2–3 mm, prominently veined, beak absent or very short.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht oder nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis alpin. Blütezeit: Mai bis Juli.",
+    "habitat_en": "Fen, wet and litter meadow. Moist or wet, weakly calcifuge, sun. Altitude: colline to alpine. Flowering: May to July.",
+    "values": {
+      "growth_habit": [
+        "creeping_rhizome",
+        "loose_tufts"
+      ],
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "basal_sheath_color": [
+        "dark_brown"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "bract_length": [
+        "shorter"
+      ],
+      "glume_color": [
+        "blackish",
+        "dark_brown"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine",
+        "alpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun",
+        "jul"
+      ]
+    },
+    "diagnostic_values": {
+      "glume_color": [
+        "blackish"
+      ],
+      "stigma_count": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "CX0078",
+    "name": "Carex elata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Steif-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Dichte Horste, 30–100 cm hoch. Blätter 3–5 mm breit, blaugrün. Untere Blattscheiden strohgelb bis hellbraun oder braun. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren sitzend oder kurz gestielt. Unterstes Tragblatt kürzer als der Blütenstand. Spelzen schwarz, stumpf. 2 Narben. Fruchtschlauch 3–4 mm, kräftig genervt. Unterschied zu C. cespitosa: Farbe der unteren Blattscheiden strohgelb bis hellbraun; Nerven des Schlauchs kräftig genervt.",
+    "description_en": "Dense tussocks, 30–100 cm tall. Leaves 3–5 mm wide, glaucous. Basal sheaths straw to pale brown or brown. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes sessile or short-stalked. Lowest bract shorter than inflorescence. Glumes blackish, obtuse. 2 stigmas. Utricle 3–4 mm, prominently veined. Differs from C. cespitosa: colour of basal sheaths straw to pale brown; utricle veins prominently veined.",
+    "habitat_de": "Sumpf und Röhricht, Niedermoor. Nass, karbonatindifferent, sonnig. Höhenstufe: kollin bis montan. Blütezeit: April bis Mai.",
+    "habitat_en": "Marsh and reed bed, fen. Wet, carbonate indifferent, sun. Altitude: colline to montane. Flowering: April to May.",
+    "values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "basal_sheath_color": [
+        "straw",
+        "brown"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "bract_length": [
+        "shorter"
+      ],
+      "glume_color": [
+        "blackish"
+      ],
+      "glume_apex": [
+        "obtuse"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "marsh",
+        "fen"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "basal_sheath_color": [
+        "straw"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ]
+    }
+  },
+  {
+    "id": "CX0079",
+    "name": "Carex cespitosa",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Rasen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "Dichte Horste, 15–50 cm hoch. Blätter 1–4 mm breit, grün. Untere Blattscheiden rot bis purpurn. Männliche und weibliche Ähren getrennt, 1 männliche. Unterstes Tragblatt kürzer als der Blütenstand. Spelzen schwarz, stumpf. 2 Narben. Fruchtschlauch 2–2,5 mm, nervenlos, Schnabel fehlend oder sehr kurz. Unterschied zu C. elata: Farbe der unteren Blattscheiden rot bis purpurn; Nerven des Schlauchs nervenlos.",
+    "description_en": "Dense tussocks, 15–50 cm tall. Leaves 1–4 mm wide, green. Basal sheaths red to purplish. Male and female spikes separate, 1 male. Lowest bract shorter than inflorescence. Glumes blackish, obtuse. 2 stigmas. Utricle 2–2.5 mm, veinless, beak absent or very short. Differs from C. elata: colour of basal sheaths red to purplish; utricle veins veinless.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Nass, karbonatindifferent, halbschattig. Höhenstufe: montan. Blütezeit: April bis Mai.",
+    "habitat_en": "Fen, wet and litter meadow. Wet, carbonate indifferent, partial shade. Altitude: montane. Flowering: April to May.",
+    "values": {
+      "growth_habit": [
+        "tussock"
+      ],
+      "leaf_color": [
+        "green"
+      ],
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one"
+      ],
+      "bract_length": [
+        "shorter"
+      ],
+      "glume_color": [
+        "blackish"
+      ],
+      "glume_apex": [
+        "obtuse"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_veins": [
+        "veinless"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "montane"
+      ],
+      "flowering_months": [
+        "apr",
+        "may"
+      ]
+    },
+    "diagnostic_values": {
+      "basal_sheath_color": [
+        "purplish_red"
+      ],
+      "utricle_veins": [
+        "veinless"
+      ]
+    }
+  },
+  {
+    "id": "CX0080",
+    "name": "Carex buxbaumii",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Buxbaums Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–70 cm hoch. Stängel scharf dreikantig, glatt. Blätter 2–3 mm breit, blaugrün. Seitliche Ähren weiblich, Endähre gemischt (männliche Blüten unten), 2–3 weibliche Ähren. Weibliche Ähren eiförmig. Unterstes Tragblatt länger als der Blütenstand. Spelzen braun, begrannt. 3 Narben. Fruchtschlauch 3–4,5 mm. Unterschied zu C. hartmanii: Blattfarbe blaugrün; Form der weiblichen Ähren eiförmig.",
+    "description_en": "30–70 cm tall. Stem sharply trigonous, smooth. Leaves 2–3 mm wide, glaucous. Lateral spikes female, terminal spike mixed (male flowers at base), 2–3 female spikes. Female spikes ovoid. Lowest bract longer than inflorescence. Glumes brown, awned. 3 stigmas. Utricle 3–4.5 mm. Differs from C. hartmanii: leaf colour glaucous; shape of female spikes ovoid.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht oder nass, karbonatindifferent, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, wet and litter meadow. Moist or wet, carbonate indifferent, sun. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "two_to_three"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "glume_apex": [
+        "awned"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "glaucous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "female_spike_shape": [
+        "ovoid"
+      ]
+    }
+  },
+  {
+    "id": "CX0081",
+    "name": "Carex hartmanii",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Hartmans Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–70 cm hoch. Blätter grün. Seitliche Ähren weiblich, Endähre gemischt (männliche Blüten unten). Weibliche Ähren walzlich. Abstand der Ähren: nur die unteren entfernt. 3 Narben. Fruchtschlauch 2–3 mm. Unterschied zu C. buxbaumii: Blattfarbe grün; Form der weiblichen Ähren walzlich.",
+    "description_en": "30–70 cm tall. Leaves green. Lateral spikes female, terminal spike mixed (male flowers at base). Female spikes cylindrical. Spike spacing: lower ones distant. 3 stigmas. Utricle 2–3 mm. Differs from C. buxbaumii: leaf colour green; shape of female spikes cylindrical.",
+    "habitat_de": "Niedermoor, Feucht- und Streuwiese. Feucht, schwach kalkmeidend, sonnig. Höhenstufe: kollin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Fen, wet and litter meadow. Moist, weakly calcifuge, sun. Altitude: colline. Flowering: May to June.",
+    "values": {
+      "leaf_color": [
+        "green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "bottom"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "spikes_spacing": [
+        "lower_distant"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "habitat_main_refined": [
+        "fen",
+        "wet_meadow"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "moist"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "leaf_color": [
+        "green"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ]
+    }
+  },
+  {
+    "id": "CX0082",
+    "name": "Carex acutiformis",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Sumpf-Segge",
+    "family": "Cyperaceae",
+    "description_de": "50–120 cm hoch. Stängel scharf dreikantig, durchgehend rau. Blätter 5–10 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 2 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, sitzend oder kurz gestielt. Unterstes Tragblatt länger als der Blütenstand. Spelzen dunkel- bis rotbraun, begrannt. 3 Narben. Fruchtschlauch 3,5–4 mm, kräftig genervt, Schnabel fehlend oder sehr kurz.",
+    "description_en": "50–120 cm tall. Stem sharply trigonous, rough throughout. Leaves 5–10 mm wide, glaucous. Male and female spikes separate, 2 or more male, 2 or more female spikes. Female spikes cylindrical, sessile or short-stalked. Lowest bract longer than inflorescence. Glumes dark to reddish brown, awned. 3 stigmas. Utricle 3.5–4 mm, prominently veined, beak absent or very short.",
+    "habitat_de": "Sumpf und Röhricht, Feuchtwald. Feucht oder nass, schwach kalkliebend, halbschattig. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed, wet forest. Moist or wet, weakly calcicole, partial shade. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "sessile",
+        "short_stalked"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "dark_brown"
+      ],
+      "glume_apex": [
+        "awned"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "absent"
+      ],
+      "utricle_veins": [
+        "prominent"
+      ],
+      "habitat_main_refined": [
+        "marsh",
+        "wet_forest"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "glume_apex": [
+        "awned"
+      ]
+    }
+  },
+  {
+    "id": "CX0083",
+    "name": "Carex riparia",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Ufer-Segge",
+    "family": "Cyperaceae",
+    "description_de": "50–150 cm hoch. Blätter 15 mm breit. Männliche und weibliche Ähren getrennt, 2 und mehr männliche. Weibliche Ähren walzlich, lang gestielt, nickend. 3 Narben. Fruchtschlauch 5,5–7 mm. Unterschied zu C. acutiformis: Stiel der weiblichen Ähren lang gestielt, nickend.",
+    "description_en": "50–150 cm tall. Leaves 15 mm wide. Male and female spikes separate, 2 or more male. Female spikes cylindrical, long-stalked, nodding. 3 stigmas. Utricle 5.5–7 mm. Differs from C. acutiformis: stalk of female spikes long-stalked, nodding.",
+    "habitat_de": "Sumpf und Röhricht. Nass, schwach kalkliebend, sonnig. Höhenstufe: kollin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed. Wet, weakly calcicole, sun. Altitude: colline. Flowering: May to June.",
+    "values": {
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "weakly_calcicole"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ]
+    }
+  },
+  {
+    "id": "CX0084",
+    "name": "Carex rostrata",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Schnabel-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–80 cm hoch. Stängel stumpf dreikantig, glatt. Blätter 3–8 mm breit, blaugrün. Männliche und weibliche Ähren getrennt, 2 und mehr männliche, 1 bis viele weibliche Ähren. Weibliche Ähren walzlich, sitzend. Unterstes Tragblatt länger als der Blütenstand. Spelzen braun. 3 Narben. Fruchtschlauch aufgeblasen, kahl, Schnabel deutlich. Unterschied zu C. vesicaria: Stängelquerschnitt stumpf dreikantig; Blattfarbe blaugrün.",
+    "description_en": "30–80 cm tall. Stem bluntly trigonous, smooth. Leaves 3–8 mm wide, glaucous. Male and female spikes separate, 2 or more male, 1 to many female spikes. Female spikes cylindrical, sessile. Lowest bract longer than inflorescence. Glumes brown. 3 stigmas. Utricle inflated, glabrous, beak distinct. Differs from C. vesicaria: stem cross-section bluntly trigonous; leaf colour glaucous.",
+    "habitat_de": "Sumpf und Röhricht, Moor. Nass, schwach kalkmeidend, sonnig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed, moor. Wet, weakly calcifuge, sun. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "stem_roughness": [
+        "smooth"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "one",
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "sessile"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "brown"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_shape": [
+        "inflated"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "habitat_main_refined": [
+        "marsh",
+        "moor"
+      ],
+      "carbonate_preference": [
+        "weakly_calcifuge"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_cross_section": [
+        "bluntly_trigonous"
+      ],
+      "leaf_color": [
+        "glaucous"
+      ],
+      "utricle_shape": [
+        "inflated"
+      ]
+    }
+  },
+  {
+    "id": "CX0085",
+    "name": "Carex vesicaria",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Blasen-Segge",
+    "family": "Cyperaceae",
+    "description_de": "30–120 cm hoch. Stängel scharf dreikantig. Blätter grün. Männliche und weibliche Ähren getrennt, 2 und mehr männliche. 3 Narben. Fruchtschlauch 6,5–8 mm, Schnabel deutlich. Unterschied zu C. rostrata: Stängelquerschnitt scharf dreikantig; Blattfarbe grün.",
+    "description_en": "30–120 cm tall. Stem sharply trigonous. Leaves green. Male and female spikes separate, 2 or more male. 3 stigmas. Utricle 6.5–8 mm, beak distinct. Differs from C. rostrata: stem cross-section sharply trigonous; leaf colour green.",
+    "habitat_de": "Sumpf und Röhricht. Nass, karbonatindifferent, halbschattig. Höhenstufe: kollin bis subalpin. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed. Wet, carbonate indifferent, partial shade. Altitude: colline to subalpine. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "leaf_color": [
+        "green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "halfshade"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane",
+        "subalpine"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "leaf_color": [
+        "green"
+      ]
+    }
+  },
+  {
+    "id": "CX0086",
+    "name": "Carex pseudocyperus",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Scheinzypergras-Segge",
+    "family": "Cyperaceae",
+    "description_de": "50–100 cm hoch. Stängel scharf dreikantig. Blätter 6–12 mm breit, gelbgrün. Männliche und weibliche Ähren getrennt, 1 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, lang gestielt, nickend. Abstand der Ähren: gedrängt. Spelzen weißlich bis hell, begrannt. 3 Narben. Fruchtschlauch 5–6 mm, kahl, Schnabel deutlich, zurückgebogen.",
+    "description_en": "50–100 cm tall. Stem sharply trigonous. Leaves 6–12 mm wide, yellowish green. Male and female spikes separate, 1 or more male, 2 or more female spikes. Female spikes cylindrical, long-stalked, nodding. Spike spacing: crowded. Glumes whitish to pale, awned. 3 stigmas. Utricle 5–6 mm, glabrous, beak distinct, reflexed.",
+    "habitat_de": "Sumpf und Röhricht. Nass, karbonatindifferent, sonnig. Höhenstufe: kollin. Blütezeit: Juni.",
+    "habitat_en": "Marsh and reed bed. Wet, carbonate indifferent, sun. Altitude: colline. Flowering: June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "leaf_color": [
+        "yellowish_green"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "one",
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "glume_color": [
+        "pale"
+      ],
+      "glume_apex": [
+        "awned"
+      ],
+      "stigma_count": [
+        "3"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "utricle_hairiness": [
+        "glabrous"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "jun"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "utricle_orientation": [
+        "reflexed"
+      ]
+    }
+  },
+  {
+    "id": "CX0087",
+    "name": "Carex bohemica",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Zypergras-Segge",
+    "family": "Cyperaceae",
+    "description_de": "10–50 cm hoch. Stängel glatt. Blätter 1–2 mm breit, grün. Mehrere gleich gebaute Ährchen mit männlichen und weiblichen Blüten, männliche Blüten jeweils oben. Weibliche Ähren kugelig. Abstand der Ähren: gedrängt. Unterstes Tragblatt länger als der Blütenstand. Spelzen begrannt. 2 Narben. Fruchtschlauch 8–10 mm, Schnabel deutlich.",
+    "description_en": "10–50 cm tall. Stem smooth. Leaves 1–2 mm wide, green. Several similar spikelets with male and female flowers, male flowers at the top. Female spikes globose. Spike spacing: crowded. Lowest bract longer than inflorescence. Glumes awned. 2 stigmas. Utricle 8–10 mm, beak distinct.",
+    "habitat_de": "Schlammufer. Feucht oder nass, karbonatindifferent, sonnig. Höhenstufe: kollin. Blütezeit: August bis September.",
+    "habitat_en": "Shore mud. Moist or wet, carbonate indifferent, sun. Altitude: colline. Flowering: August to September.",
+    "values": {
+      "stem_roughness": [
+        "smooth"
+      ],
+      "leaf_color": [
+        "green"
+      ],
+      "spike_type": [
+        "homostachyous"
+      ],
+      "male_flower_position": [
+        "top"
+      ],
+      "male_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_count": [
+        "not_applicable"
+      ],
+      "female_spike_shape": [
+        "globose"
+      ],
+      "spikes_spacing": [
+        "crowded"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_apex": [
+        "awned"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "utricle_beak": [
+        "distinct"
+      ],
+      "habitat_main_refined": [
+        "shore_mud"
+      ],
+      "carbonate_preference": [
+        "carbonate_indifferent"
+      ],
+      "moisture_preference": [
+        "moist",
+        "wet"
+      ],
+      "light": [
+        "sun"
+      ],
+      "altitudinal_belt": [
+        "colline"
+      ],
+      "flowering_months": [
+        "aug",
+        "sep"
+      ]
+    },
+    "diagnostic_values": {
+      "female_spike_shape": [
+        "globose"
+      ],
+      "bract_length": [
+        "longer"
+      ]
+    }
+  },
+  {
+    "id": "CX0088",
+    "name": "Carex randalpina",
+    "rank": "species",
+    "status": "draft",
+    "german_name": "Inn-Segge",
+    "family": "Cyperaceae",
+    "description_de": "60–100 cm hoch. Stängel scharf dreikantig, durchgehend rau. Blätter 12–17 mm breit. Männliche und weibliche Ähren getrennt, 2 und mehr männliche, 2 und mehr weibliche Ähren. Weibliche Ähren walzlich, lang gestielt, nickend. Unterstes Tragblatt länger als der Blütenstand. Spelzen schwarz. 2 Narben. Fruchtschlauch 2–3 mm.",
+    "description_en": "60–100 cm tall. Stem sharply trigonous, rough throughout. Leaves 12–17 mm wide. Male and female spikes separate, 2 or more male, 2 or more female spikes. Female spikes cylindrical, long-stalked, nodding. Lowest bract longer than inflorescence. Glumes blackish. 2 stigmas. Utricle 2–3 mm.",
+    "habitat_de": "Sumpf und Röhricht. Höhenstufe: kollin bis montan. Blütezeit: Mai bis Juni.",
+    "habitat_en": "Marsh and reed bed. Altitude: colline to montane. Flowering: May to June.",
+    "values": {
+      "stem_cross_section": [
+        "sharply_trigonous"
+      ],
+      "stem_roughness": [
+        "rough_throughout"
+      ],
+      "spike_type": [
+        "heterostachyous"
+      ],
+      "male_flower_position": [
+        "separate_spikes"
+      ],
+      "male_spike_count": [
+        "two_or_more"
+      ],
+      "female_spike_count": [
+        "two_to_three",
+        "four_or_more"
+      ],
+      "female_spike_shape": [
+        "cylindrical"
+      ],
+      "female_spike_stalk": [
+        "long_stalked_nodding"
+      ],
+      "bract_length": [
+        "longer"
+      ],
+      "glume_color": [
+        "blackish"
+      ],
+      "stigma_count": [
+        "2"
+      ],
+      "habitat_main_refined": [
+        "marsh"
+      ],
+      "altitudinal_belt": [
+        "colline",
+        "submontane",
+        "montane"
+      ],
+      "flowering_months": [
+        "may",
+        "jun"
+      ]
+    },
+    "diagnostic_values": {}
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "review_status": "draft",
+  "ooe_presence_unverified_count": 73,
+  "source_file": "carex_schluessel_v0.7.xlsx",
+  "base_excel_version": "V0.7",
+  "editorial_revision": "V0.7",
+  "taxa_count": 73,
+  "matrix_taxa_count": 73,
+  "hidden_taxa_count": 0,
+  "trait_count": 32,
+  "primary_count": 9,
+  "issues_count": 0,
+  "described_taxa_count": 73,
+  "diagnostic_taxa_count": 72,
+  "diagnostic_state_count": 137,
+  "not_applicable_state_count": 52,
+  "not_applicable_trait_count": 2,
+  "genus_description_count": 1
+}

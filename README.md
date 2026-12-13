@@ -11,6 +11,7 @@ Unter `/farne/` beginnt die Bestimmung mit der Auswahl einer Pflanzengruppe. Der
 - Taxondetails mit Beschreibung, Standort, diagnostischen Merkmalen und vorhandenen Gattungstexten.
 - Graue Taxonkarten kennzeichnen mögliche Treffer, bei denen zu mindestens einem ausgewählten Merkmal eine Angabe fehlt.
 - Unter `/viola/` ist der separate interaktive Veilchenschlüssel erreichbar.
+- Unter `/carex/` ist der Seggenschlüssel als Testversion erreichbar. Die Bestimmung kann mit Ährentyp, Narbenzahl und Lage der männlichen Blüten beginnen.
 
 ## Lokal testen und Daten exportieren
 
@@ -29,6 +30,12 @@ python tools/export_excel_v20.py /Pfad/zur/farn_schluessel_v20.xlsx
 ```
 
 Das Skript prüft die Taxon-IDs und Merkmalswerte und schreibt `data/taxa.json`, `data/traits.json`, `data/genera.json` und `data/metadata.json`. Es übernimmt nur Taxa mit `visible = ja`. Die Gruppenzuordnung kommt aus `plant_architecture`. Die angebotenen Merkmale und ihre gruppenspezifischen Texte stehen in `config/farne.json`.
+
+Für den [lokalen Seggenschlüssel](http://127.0.0.1:8765/carex/) schreibt derselbe Exporter die vier JSON-Dateien nach `data/carex/`. Die Konfiguration steht in `config/carex.json`. Die Testversion filtert nach diskreten Merkmalen. Messbereiche bleiben in der Excel-Datenbasis.
+
+```text
+python tools/export_excel_v20.py /Pfad/zur/carex_schluessel_v0.7.xlsx --key carex
+```
 
 ## Datenhaltung
 

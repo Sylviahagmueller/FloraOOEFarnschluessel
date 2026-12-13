@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the V20 fern workbook to the website's JSON files."""
+"""Export the Excel workbook for the fern or Carex key to website JSON."""
 
 import argparse
 import json
@@ -67,7 +67,7 @@ def state_values(raw, allowed, multiple, context):
     return values, diagnostic
 
 
-def export(source, config):
+def export(source, config, key="farne"):
     book = load_workbook(source, read_only=True, data_only=True)
     try:
         taxa = indexed(records(book["1_taxa"], 2, "taxon_id", (
@@ -119,19 +119,27 @@ def export(source, config):
         traits.sort(key=lambda item: (
             item["order"] is None, item["order"] or 0, item["code"],
         ))
+        group_trait = "plant_architecture" if key == "farne" else None
         groups = config.get("identification_groups")
-        group_values = set(groups or options["plant_architecture"])
+        group_values = set(groups or options[group_trait]) if group_trait else set()
+        exported_codes = {trait["code"] for trait in traits}
+        configured_codes = set().union(*(config.get(field, ()) for field in (
+            "default_traits", "default_open_traits", "simple_traits", "extended_traits",
+        )))
+        if missing := configured_codes - exported_codes:
+            raise ValueError(f"{key}: unknown configured traits {sorted(missing)}")
         if groups:
-            exported_codes = {trait["code"] for trait in traits}
-            if group_values != set(options["plant_architecture"]):
+            if group_values != set(options[group_trait]):
                 raise ValueError("The configured plant groups do not match plant_architecture states")
             for group, configuration in groups.items():
                 configured_codes = set().union(*(configuration[level] for level in ("simple", "extended", "expert")))
                 if missing := configured_codes - exported_codes:
                     raise ValueError(f"{group}: unknown configured traits {sorted(missing)}")
-        matrix = indexed(records(book["2_traits_matrix"], 2, "taxon_id", (
-            "scientific_name", "record_status", "plant_architecture",
-        ), data_row=4), "taxon_id", "2_traits_matrix")
+        required = ("scientific_name", "record_status")
+        if group_trait:
+            required += (group_trait,)
+        matrix = indexed(records(book["2_traits_matrix"], 2, "taxon_id", required, data_row=4),
+                         "taxon_id", "2_traits_matrix")
         if not matrix:
             raise ValueError("2_traits_matrix: missing taxon records")
         if missing := set(definitions) - matrix[next(iter(matrix))].keys():
@@ -156,9 +164,10 @@ def export(source, config):
                 )
                 if diagnostic:
                     diagnostic_values[code] = diagnostic
-            group = values.get("plant_architecture", [])
-            if len(group) != 1 or group[0] not in group_values:
-                raise ValueError(f"{taxon_id}: expected one configured plant_architecture state")
+            if group_trait:
+                group = values.get(group_trait, [])
+                if len(group) != 1 or group[0] not in group_values:
+                    raise ValueError(f"{taxon_id}: expected one configured {group_trait} state")
             if visibility == "ja":
                 entries.append({
                     "id": taxon_id,
@@ -176,10 +185,24 @@ def export(source, config):
             {key: value or "" for key, value in row.items()}
             for row in indexed(records(book["5_genera"], 1, "genus_name"), "genus_name", "5_genera").values()
         ]
-        counts = Counter(row["values"]["plant_architecture"][0] for row in entries)
-        old_metadata = json.loads((ROOT / "data" / "metadata.json").read_text(encoding="utf-8"))
+        if key == "carex":
+            # The Carex workbook lists subgenera in 5_genera and the genus itself in 1_taxa.
+            genera.extend({
+                "genus_id": taxon_id,
+                "genus_name": taxon["scientific_name"],
+                "description_de": taxon["description_de"] or "",
+                "description_en": taxon["description_en"] or "",
+            } for taxon_id, taxon in taxa.items() if taxon["rank"] == "genus")
+            old_metadata = {
+                "review_status": "draft",
+                "ooe_presence_unverified_count": sum(
+                    taxa[row["id"]].get("ooe_presence_status") == "to_verify" for row in entries
+                ),
+            }
+        else:
+            old_metadata = json.loads((ROOT / "data" / "metadata.json").read_text(encoding="utf-8"))
         version_match = re.search(r"(?:^|[_-])v(\d+(?:\.\d+)?)(?=[_.-]|$)", source.name, re.IGNORECASE)
-        data_version = f"V{version_match[1]}" if version_match else "V20"
+        data_version = f"V{version_match[1]}" if version_match else ("V20" if key == "farne" else source.stem)
         metadata = {
             **old_metadata,
             "source_file": source.name,
@@ -188,7 +211,8 @@ def export(source, config):
             "taxa_count": len(entries),
             "matrix_taxa_count": len(matrix),
             "hidden_taxa_count": len(matrix) - len(entries),
-            "group_counts": dict(counts),
+            **({"group_counts": dict(Counter(row["values"][group_trait][0] for row in entries))}
+               if group_trait else {}),
             "trait_count": len(traits),
             "primary_count": sum(trait["role"] == "primary" for trait in traits),
             "issues_count": 0,
@@ -201,7 +225,9 @@ def export(source, config):
                 "not_applicable" in codes for row in entries for codes in row["values"].values()
             ),
             "not_applicable_trait_count": sum("not_applicable" in options[t["code"]] for t in traits),
-            "genus_description_count": len(genera),
+            "genus_description_count": len(genera) if key == "farne" else sum(
+                taxon["rank"] == "genus" for taxon in taxa.values()
+            ),
         }
         return dict(zip(OUTPUT_FILES, (traits, entries, genera, metadata)))
     finally:
@@ -225,11 +251,12 @@ def write_json(output_dir, documents):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("workbook", type=Path)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "data")
+    parser.add_argument("--key", choices=("farne", "carex"), default="farne")
+    parser.add_argument("--output-dir", type=Path)
     args = parser.parse_args()
-    config = json.loads((ROOT / "config" / "farne.json").read_text(encoding="utf-8"))
-    documents = export(args.workbook, config)
-    write_json(args.output_dir, documents)
+    config = json.loads((ROOT / "config" / f"{args.key}.json").read_text(encoding="utf-8"))
+    documents = export(args.workbook, config, args.key)
+    write_json(args.output_dir or ROOT / config.get("data_directory", "data"), documents)
     print(f"Exported {len(documents['taxa.json'])} visible taxa from {args.workbook.name}.")
 
 
