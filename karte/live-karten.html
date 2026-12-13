@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FloraOOE · GBIF-Live-Karte</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      color: #23332a;
+      background: #f3f5ef;
+      --accent: #286044;
+      --line: #cbd6cc;
+      --panel: #fff;
+      --muted: #465a4d;
+      --map-background: #e8eee1;
+      --status: #5a4433;
+      --region-stroke: #263d36;
+      --region-halo: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color: #e8f0e9;
+        background: #171d19;
+        --line: #425348;
+        --panel: #242d27;
+        --muted: #b7c8bb;
+        --map-background: #252b2a;
+        --status: #f0cbb0;
+        --region-stroke: #f5faf7;
+        --region-halo: #17241f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1060px; margin: auto; padding: 1rem clamp(1rem, 3.5vw, 2.5rem); }
+    button { font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line);
+      border-radius: .45rem; padding: .5rem .85rem; cursor: pointer; }
+    button[aria-pressed="true"] { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+    button:disabled { cursor: default; opacity: .6; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    :focus-visible { outline: 3px solid #9a6018; outline-offset: 3px; }
+    section { border: 1px solid var(--line); background: var(--panel); border-radius: .85rem; overflow: hidden; }
+    .map-heading, .map-footer { padding: .85rem 1rem; }
+    .map-heading { display: flex; justify-content: space-between; align-items: center; gap: .65rem;
+      flex-wrap: wrap; }
+    .map-heading p { margin: .2rem 0 0; color: var(--muted); }
+    #map { width: 100%; height: clamp(255px, 52vw, 490px); background: var(--map-background);
+      border-block: 1px solid var(--line); }
+    .historic { --marker-fill: #797e84; --low: #b7babf; --high: #393e44; }
+    .middle { --marker-fill: #224cd8; --low: #76aaf5; --high: #101e80; }
+    .recent { --marker-fill: #07933f; --low: #71d991; --high: #004520; }
+    .map-options, .periods { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
+    .map-options { justify-content: space-between; padding: 0 1rem .7rem; }
+    .map-options label { display: flex; align-items: center; gap: .5rem; cursor: pointer; font-size: .92rem; }
+    #intensity { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--accent); }
+    #count-key { margin: 0; padding: 0 1rem .8rem; }
+    .count-mode [data-intensity="low"] { fill: var(--low); }
+    .count-mode [data-intensity="high"] { fill: var(--high); }
+    .periods button { display: flex; align-items: center; gap: .5rem; font-size: .9rem; }
+    .periods button[aria-pressed] { background: var(--panel); color: var(--muted); border-color: var(--line); }
+    .periods button::before { content: ""; width: .9rem; height: .9rem; border-radius: 50%;
+      background: var(--marker-fill); border: 2px solid white; box-shadow: 0 0 0 1px var(--line); }
+    .count-mode .periods button[aria-pressed="true"]::before {
+      background: linear-gradient(90deg, var(--low) 33%, var(--marker-fill) 33% 67%, var(--high) 67%);
+    }
+    .periods button[aria-pressed="false"] { text-decoration: line-through; opacity: .65; }
+    .periods button[aria-pressed="false"]::before { background: transparent; }
+    .gbif-basemap { filter: saturate(.38) brightness(1.09); }
+    .relief { mix-blend-mode: multiply; pointer-events: none; }
+    #map { --marker-edge: #fff; }
+    .gbif-cell {
+      fill: var(--marker-fill);
+      fill-opacity: 1;
+      stroke: var(--marker-edge);
+      stroke-width: 2;
+      vector-effect: non-scaling-stroke;
+      pointer-events: visiblePainted;
+      cursor: pointer;
+    }
+    .gbif-cell-link:hover .gbif-cell, .gbif-cell-link.selected .gbif-cell {
+      stroke: #ffad30;
+      stroke-width: 3;
+    }
+    .region-outline { stroke: var(--region-stroke); }
+    .region-halo { stroke: var(--region-halo); }
+    .field-tip.leaflet-tooltip {
+      padding: .5rem .75rem;
+      font: 600 14px system-ui, sans-serif;
+      color: #fff;
+      background: #222b27;
+      border: none;
+      border-radius: .45rem;
+    }
+    .field-tip.leaflet-tooltip::before { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .historic { --marker-fill: #bdc0c5; --low: #878b92; --high: #fff; }
+      .middle { --marker-fill: #7dacf9; --low: #4278ed; --high: #badbff; }
+      .recent { --marker-fill: #4df68e; --low: #17ab57; --high: #bcffcd; }
+      #map { --marker-edge: #10251c; }
+      .gbif-basemap { filter: invert(1) hue-rotate(180deg) brightness(1.3) saturate(.45); }
+      .relief { mix-blend-mode: screen; filter: invert(1); }
+      #map .leaflet-bar a, #map .leaflet-control-attribution {
+        color: #e8f0e9;
+        background: #242d27;
+      }
+      #map .leaflet-control-attribution a { color: #c2ded0; }
+    }
+    #reset { white-space: nowrap; }
+    .map-footer { display: grid; gap: .45rem; }
+    .map-footer p { margin: 0; }
+    .map-footer a { justify-self: start; font-weight: 650; }
+    .legend { color: var(--muted); font-size: .88rem; }
+    #status:not(:empty) { font-size: .88rem; color: var(--status); }
+    main { padding: 0; font-size: 14px; }
+    section { border-radius: 6px; }
+    .map-heading, .map-footer { padding: .65rem; }
+    .map-options { padding: 0 .65rem .6rem; }
+    #count-key { padding: 0 .65rem .6rem; }
+    .map-heading div { display:flex; flex-wrap:wrap; gap:.3rem; }
+    .map-heading button, .periods button { padding: .42rem .5rem; font-size: .85rem; }
+    .map-options label { font-size: .85rem; }
+    .legend { font-size: .8rem; }
+    #map { height: clamp(265px, 55vw, 405px); }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <div class="map-heading">
+        <div role="group" aria-label="Kartengebiet">
+          <button type="button" data-area="at" aria-pressed="true">Österreich</button>
+          <button type="button" data-area="ooe" aria-pressed="false">Oberösterreich</button>
+        </div>
+        <button id="reset" type="button" disabled>Gesamtansicht</button>
+      </div>
+      <div class="map-options">
+        <div class="periods" role="group" aria-label="Zeiträume ein- und ausblenden"></div>
+        <label><input id="intensity" type="checkbox" checked aria-controls="map count-key">Fundanzahl darstellen</label>
+      </div>
+      <p class="legend" id="count-key"></p>
+      <div id="map" role="region" aria-label="Interaktive Fundkarte für Österreich"></div>
+      <div class="map-footer">
+        <a id="records"></a>
+        <p class="legend" id="hint"></p>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="live-grenzen.js"></script>
+  <script src="live-felder.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const group = params.get("group");
+    const taxonKey = params.get("taxonKey");
+    const english = params.get("lang") === "en";
+    const text = (de, en) => english ? en : de;
+    document.documentElement.lang = english ? "en" : "de";
+    document.title = params.get("name");
+    const violet = group === "viola";
+    const species = {
+      taxonKey,
+      accent: violet ? "#674786" : "#286044",
+      darkAccent: violet ? "#dcc0f7" : "#a6dcb9"
+    };
+    document.querySelector(".periods").setAttribute("aria-label", text("Zeiträume", "Periods"));
+    document.querySelector(".map-heading [role=group]").setAttribute("aria-label", text("Gebiet", "Region"));
+    document.querySelector(".map-options label").lastChild.textContent = text("Fundanzahl darstellen", "Show record counts");
+    document.getElementById("hint").textContent = text(
+      "Punkt anklicken für die Funde im Kartenfeld. Neuere Zeiträume ausblenden, um ältere Funde zu sehen.",
+      "Click a dot for records in that cell. Hide recent periods to see older records."
+    );
+    const areas = {
+      at: {
+        region: text("Österreich", "Austria"),
+        boundary: "farne",
+        bounds: [[46.36, 9.53], [49.03, 17.17]],
+
+      },
+      ooe: {
+        region: text("Oberösterreich", "Upper Austria"),
+        boundary: "viola",
+
+        gadmGid: "AUT.4_1",
+        bounds: [[47.46, 12.74], [48.78, 15.00]]
+      }
+    };
+    const checklistKey = "7ddf754f-d193-4cc9-b351-99906754a03b";
+    const areaButtons = [...document.querySelectorAll("button[data-area]")];
+    const container = document.getElementById("map");
+    const reset = document.getElementById("reset");
+    const status = document.getElementById("status");
+    const darkMode = window.matchMedia("(prefers-color-scheme: dark)");
+    const intensity = document.getElementById("intensity");
+    const countKey = document.getElementById("count-key");
+    function updateIntensity() {
+      document.documentElement.classList.toggle("count-mode", intensity.checked);
+      countKey.hidden = !intensity.checked;
+      countKey.textContent = text(
+        (darkMode.matches ? "Dunkel bis hell" : "Hell bis dunkel") + " · 1–2, 3–10 oder über 10 Meldungen je Feld und Zeitraum.",
+        (darkMode.matches ? "Dark to light" : "Light to dark") + " · 1–2, 3–10 or over 10 records per cell and period."
+      );
+    }
+    intensity.addEventListener("change", updateIntensity);
+    darkMode.addEventListener("change", updateIntensity);
+    updateIntensity();
+    let active;
+    const periods = [
+      { id: "historic", label: text("vor 1950", "before 1950"), year: "*,1949" },
+      { id: "middle", label: "1950–2000", year: "1950,2000" },
+      { id: "recent", label: text("nach 2000", "after 2000"), year: "2001,*" }
+    ];
+    let occurrences = [];
+    let baseFailed = false;
+    let dataFailed = false;
+
+    const map = window.L && L.map(container, {
+      scrollWheelZoom: false,
+      attributionControl: true,
+      zoomSnap: 0.25,
+      maxZoom: 15
+    });
+    const regionBoundaries = map && L.layerGroup().addTo(map);
+    let selectedField;
+    let hoveredField;
+
+    if (map) {
+      const tip = L.tooltip({ className: "field-tip", opacity: 1, direction: "top", offset: [0, -9] });
+      function hideTip() {
+        tip.remove();
+        hoveredField = null;
+      }
+      container.addEventListener("pointermove", event => {
+        if (event.pointerType === "touch" || event.buttons) return;
+        const field = event.target.closest(".gbif-cell-link");
+        if (field === hoveredField) return;
+        hideTip();
+        if (!field) return;
+        hoveredField = field;
+        const point = map.mouseEventToContainerPoint(event);
+        point.x = Math.min(map.getSize().x - 145, Math.max(145, point.x));
+        tip.options.direction = point.y < 55 ? "bottom" : "top";
+        tip.options.offset = L.point(0, point.y < 55 ? 9 : -9);
+        tip.setContent(field.dataset.description + text(" auf GBIF ↗", " on GBIF ↗"))
+          .setLatLng(map.containerPointToLatLng(point)).addTo(map);
+      });
+      container.addEventListener("pointerleave", hideTip);
+      map.on("movestart", hideTip);
+      container.addEventListener("click", event => {
+        const field = event.target.closest(".gbif-cell-link");
+        selectedField?.classList.remove("selected");
+        selectedField = field;
+        field?.classList.add("selected");
+      });
+      const pane = map.createPane("regionBoundary");
+      pane.style.zIndex = "450";
+      pane.style.pointerEvents = "none";
+      if (window.floraGrenzen) {
+        map.attributionControl.addAttribution(
+          'Grenzen: <a href="https://www.geoboundaries.org/">geoBoundaries / BEV</a> ' +
+          '(<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>)'
+        );
+      }
+    }
+
+    let emptyRegion = false;
+    let regionRequest;
+    function showStatus() {
+      if (baseFailed || dataFailed) {
+        status.textContent = text("Einige Kartenkacheln konnten nicht geladen werden. Die GBIF-Suche ist oben verlinkt.", "Map loading failed. Use the GBIF link above.");
+      } else {
+        status.textContent = emptyRegion ? text("Für dieses Gebiet liefert GBIF derzeit keine Nachweise mit geeigneten Koordinaten.", "GBIF currently has no records with suitable coordinates for this region.") : "";
+      }
+    }
+
+    function focusRegion() {
+      map.fitBounds(active.bounds, { padding: [14, 14], animate: false });
+    }
+
+    function updateAccent() {
+      document.documentElement.style.setProperty("--accent", darkMode.matches ? active.darkAccent : active.accent);
+    }
+
+    function showBoundary(boundary) {
+      regionBoundaries.clearLayers();
+      const geometry = window.floraGrenzen?.[boundary];
+      if (!geometry) return;
+
+      const options = { pane: "regionBoundary", interactive: false };
+      const stroke = { fill: false, opacity: 1, lineCap: "round", lineJoin: "round" };
+      for (const [className, weight] of [["region-halo", 5], ["region-outline", 2.5]]) {
+        L.geoJSON(geometry, { ...options, style: { ...stroke, className, weight } })
+          .addTo(regionBoundaries);
+      }
+    }
+
+    function selectArea(area) {
+      active = { ...species, ...areas[area] };
+      const { taxonKey, gadmGid, bounds } = active;
+      const filters = {
+        taxonKey,
+        country: "AT",
+        occurrenceStatus: "DETECTED",
+        hasCoordinate: "true",
+        hasGeospatialIssue: "false"
+      };
+      if (gadmGid) filters.gadmGid = gadmGid;
+
+      areaButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.area === area)));
+      reset.textContent = text("Gesamtansicht", "Reset view");
+      container.setAttribute("aria-label", text("Interaktive Fundkarte für ", "Record map for ") + active.region);
+      updateAccent();
+      const records = document.getElementById("records");
+      records.textContent = text("Alle Nachweise für ", "All records for ") + active.region + text(" auf GBIF ↗", " on GBIF ↗");
+      records.target = "_blank";
+      records.rel = "noopener";
+      records.href = "https://www.gbif.org/occurrence/search?" + new URLSearchParams({ view: "table", ...filters });
+      if (!map) {
+        status.textContent = text("Die Kartenbibliothek konnte nicht geladen werden. Die GBIF-Suche ist oben verlinkt.", "Map loading failed. Use the GBIF link above.");
+        return;
+      }
+
+      regionRequest?.abort();
+      regionRequest = new AbortController();
+      emptyRegion = false;
+      const { signal } = regionRequest;
+      const query = new URLSearchParams({ ...filters, checklistKey, limit: "0" });
+      fetch("https://api.gbif.org/v1/occurrence/search?" + query, { signal })
+        .then(response => response.ok ? response.json() : null)
+        .then(result => {
+          if (!signal.aborted && result?.count === 0) {
+            emptyRegion = true;
+            showStatus();
+          }
+        }).catch(() => {}); // The optional count must not block map tiles.
+      occurrences.forEach(layer => layer.remove());
+      dataFailed = false;
+      focusRegion();
+      showBoundary(active.boundary);
+      occurrences = periods.map((period, index) => {
+        const layer = createGbifCellLayer(filters, checklistKey, bounds, period, index);
+        layer.on("tileerror", () => { dataFailed = true; showStatus(); });
+        if (period.button.getAttribute("aria-pressed") === "true") layer.addTo(map);
+        return layer;
+      });
+      showStatus();
+    }
+
+    if (map) {
+      const basemap = L.tileLayer("https://tile.gbif.org/3857/omt/{z}/{x}/{y}@1x.png?style=gbif-natural-de", {
+          noWrap: true,
+          maxNativeZoom: 14,
+          attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>',
+          className: "gbif-basemap"
+        });
+      basemap.on("tileerror", () => { baseFailed = true; showStatus(); });
+      basemap.addTo(map);
+      const relief = L.tileLayer("https://maps.wien.gv.at/basemap/bmapgelaende/grau/google3857/{z}/{y}/{x}.jpeg", {
+        bounds: areas.at.bounds, minNativeZoom: 7, noWrap: true,
+        className: "relief", opacity: .48, zIndex: 200,
+        attribution: 'Relief © <a href="https://basemap.at/">basemap.at</a>'
+      }).addTo(map);
+      relief.on("tileerror", () => { baseFailed = true; showStatus(); });
+      periods.forEach((period, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = period.label;
+        button.className = period.id;
+        button.setAttribute("aria-pressed", "true");
+        button.addEventListener("click", () => {
+          const visible = map.hasLayer(occurrences[index]);
+          if (visible) occurrences[index].remove();
+          else occurrences[index].addTo(map);
+          button.setAttribute("aria-pressed", String(!visible));
+        });
+        period.button = button;
+        document.querySelector(".periods").append(button);
+      });
+      reset.disabled = false;
+      reset.addEventListener("click", focusRegion);
+    }
+    darkMode.addEventListener("change", updateAccent);
+    areaButtons.forEach(button => button.addEventListener("click", () => {
+      selectArea(button.dataset.area);
+    }));
+    areaButtons.forEach(button => button.textContent = areas[button.dataset.area].region);
+    selectArea(violet ? "ooe" : "at");
+    new ResizeObserver(() => {
+      if (!document.body.clientWidth) return;
+      if (window.frameElement) window.frameElement.style.height = document.querySelector("main").offsetHeight + "px";
+      map?.invalidateSize({ pan: false });
+    }).observe(document.querySelector("main"));
+  </script>
+</body>
+</html>

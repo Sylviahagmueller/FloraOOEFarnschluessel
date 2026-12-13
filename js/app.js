@@ -12,9 +12,13 @@ function loadData(file) {
  url.search=configUrl.search;
  return fetch(url).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}: ${url}`);return r.json()});
 }
-const [sourceTraits,sourceTaxa,metadata,genera,extraFilters]=await Promise.all([
+const [sourceTraits,sourceTaxa,metadata,genera,extraFilters,gbifIds]=await Promise.all([
  ...['traits.json','taxa.json','metadata.json','genera.json'].map(loadData),
  keyConfig.filter_data ? loadData(keyConfig.filter_data) : null,
+ ['farne','viola'].includes(keyId) ? loadData('gbif-ids.json').catch(error => {
+   console.error('GBIF', error);
+   return {};
+ }) : {},
 ]);
 const taxa=extraFilters ? sourceTaxa.map(taxon=>({
  ...taxon,
@@ -266,6 +270,25 @@ function photoHtml(name){const p=PHOTO_TEST[name];if(!p)return '';
  return `<figure class="photo-example"><img loading="lazy" src="${escape(src)}" alt="${escape(name)}"><figcaption><strong>${escape(t('photoExample'))}</strong> · <i>${escape(name)}</i><br>${escape(p.credit)} · <a href="${escape(target)}" target="_blank" rel="noopener noreferrer">${escape(original)}</a> · <a href="${license}" target="_blank" rel="noopener noreferrer">${escape(p.license)}</a><br><span class="muted">${escape(changed)}</span></figcaption></figure>`;
 }
 function photoThumbHtml(name){const p=PHOTO_TEST[name];if(!p)return ''; const src='assets/photos/'+encodeURIComponent(p.file); return `<img class="taxon-thumb" loading="lazy" src="${escape(src)}" alt="${escape(name)}">`; }
+function attachOccurrenceMap(taxon) {
+ const section = $('occurrence-map');
+ if (!section) return;
+ const dialog = $('details');
+ const frame = document.createElement('iframe');
+ frame.title = section.querySelector('summary').textContent + ' · ' + taxon.name;
+ frame.referrerPolicy = 'no-referrer';
+ const url = new URL('karte/live-karten.html', appBase);
+ url.search = new URLSearchParams({
+   group: keyId, taxonKey: gbifIds[taxon.id], name: taxon.name, lang: state.lang
+ });
+ section.ontoggle = () => {
+   if (!section.open || !section.isConnected || !dialog.open || frame.isConnected) return;
+   frame.src = url.href;
+   section.append(frame);
+ };
+ dialog.addEventListener('close', () => frame.remove(), { once: true });
+}
+
 function detail(taxon){
  $('detail-name').textContent=taxon.name;
  const detailOverride=keyConfig.taxon_detail_overrides?.find(entry=>entry.taxon_ids.includes(taxon.id));
@@ -313,8 +336,11 @@ function detail(taxon){
  $('detail-body').innerHTML=`${photoHtml(taxon.name)}${common}<p>${escape(t('family'))}: ${escape(taxon.family||'–')}</p>`+
  section(state.lang==='en'?'Description':'Beschreibung',description)+
  section(state.lang==='en'?'Habitat':'Standort',habitat)+
+ (gbifIds[taxon.id] ? `<details id="occurrence-map" class="genus-detail"><summary>${state.lang==='en'?'Distribution and records':'Verbreitung und Fundnachweise'}</summary></details>` : '')+
  genusHtml+diagnosticHtml+comparisonHtml+`<p class="muted">${escape(t('notReviewed'))}</p><div class="detail-grid">${detailValues||escape(t('notAvailable'))}</div>`;
+ attachOccurrenceMap(taxon);
  $('details').showModal();
+ $('details').scrollTop = 0;
 }
 function render(){localizeStatic();if(!renderGroupPicker())return;const items=candidates();renderCatalog(items);const filtered=items.filter(x=>(x.taxon.name+' '+(x.taxon.german_name||'')).toLocaleLowerCase().includes(state.query.toLocaleLowerCase()));$('count').textContent=items.length;$('summary').textContent='';const suggestion=recommendation(items);$('suggestion').innerHTML=suggestion?`<div class="suggestion-label">${escape(t('suggest'))}</div><div class="suggestion-main"><strong>${escape(txt(suggestion,'label'))}</strong><button id="suggest-button">${escape(t('add'))}</button></div>`:'';$('suggestion').hidden=!suggestion;if(suggestion)$('suggest-button').onclick=()=>add(suggestion.code);$('list').replaceChildren();for(const x of filtered){const taxon=x.taxon,btn=document.createElement('button');btn.className='taxon'+(selected().length&&x.match.unknown>0?' taxon-uncertain':'');if(selected().length&&x.match.unknown>0)btn.title=state.lang==='de'?'Möglicher Treffer: für einige ausgewählte Merkmale liegen noch keine Angaben vor.':'Possible match: some selected characters have no recorded values.';const sub=state.lang==='de'?(taxon.german_name||taxon.family):(taxon.family||'');btn.innerHTML=`${PHOTO_TEST[taxon.name]?`<div class="taxon-image-wrap">${photoThumbHtml(taxon.name)}</div>`:''}<div class="taxon-heading"><strong>${escape(taxon.name)}</strong>${PHOTO_TEST[taxon.name]?`<span class="photo-hint" title="${escape(t('photoExample'))}" aria-label="${escape(t('photoExample'))}">&#128247;</span>`:''}</div><small>${escape(sub)}</small><div class="tags"><span class="tag">${escape(taxon.family)}</span></div>`;btn.onclick=()=>detail(taxon);$('list').append(btn);}if(!filtered.length)$('list').innerHTML=`<p class="muted">${escape(t('none'))}</p>`;}
 $('language').onchange=e=>{state.lang=e.target.value==='en'?'en':'de';try{localStorage.setItem('floraooe-language',state.lang)}catch{}render();};
