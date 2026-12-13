@@ -1,12 +1,12 @@
 {
-  "source_file": "FloraOOE_Viola_V4_20261212_01.xlsx",
+  "source_file": "FloraOOE_Viola_V4_20261213_02.xlsx",
   "base_excel_version": "V4",
-  "editorial_revision": "Literaturabgleich 12.12.2026 (Entwurf)",
+  "editorial_revision": "Literaturabgleich 13.12.2026 (Entwurf)",
   "taxon_count": 44,
-  "trait_count": 35,
-  "filled_trait_cells": 841,
+  "trait_count": 38,
+  "filled_trait_cells": 969,
   "review_status": "draft",
-  "unknown_trait_cells": 672,
+  "unknown_trait_cells": 676,
   "not_applicable_trait_cells": 27,
-  "unresolved_conflict_cells": 10
+  "unresolved_conflict_cells": 1
 }

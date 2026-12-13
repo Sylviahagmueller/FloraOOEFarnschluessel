@@ -274,17 +274,25 @@ function detail(taxon){
  const habitat=txt(taxon,'habitat');
  const genusName=taxon.name.split(' ')[0];
  const genus=generaByName[genusName];
- const genusNotes=txt(genus,'diagnostic_notes');
+ const genusDescription=txt(genus,'description').trim();
+ const genusNotes=txt(genus,'diagnostic_notes').trim();
+ const genusDescriptionHtml=genusDescription?`<p>${escape(genusDescription)}</p>`:'';
  const genusNotesHtml=genusNotes?`<p><strong>${state.lang==='en'?'Distinguishing features':'Unterscheidungsmerkmale'}:</strong> ${escape(genusNotes)}</p>`:'';
- const genusHtml=genus?`<details class="genus-detail"><summary>${state.lang==='en'?'About the genus':'Über die Gattung'} <i>${escape(genusName)}</i></summary><div><p>${escape(txt(genus,'description'))}</p>${genusNotesHtml}</div></details>`:'';
- const section=(title,body)=>body?`<section class="taxon-detail-section"><h3>${escape(title)}</h3><p>${escape(body)}</p></section>`:'';
+ const genusHtml=genusDescription||genusNotes?`<details class="genus-detail"><summary>${state.lang==='en'?'About the genus':'Über die Gattung'} <i>${escape(genusName)}</i></summary><div>${genusDescriptionHtml}${genusNotesHtml}</div></details>`:'';
+ const section=(title,body,lang='')=>body?`<section class="taxon-detail-section"><h3>${escape(title)}</h3><p${lang}>${escape(body)}</p></section>`:'';
  const diagnostic=taxon.diagnostic_values||{};
  const diagnosticItems=Object.entries(diagnostic).flatMap(([code,vals])=>{
   const tr=byCode[code];if(!tr||!traitInGroup(tr))return [];
   const overrideLabel=taxon.values[code]?.length===1?txt(detailOverride?.trait_text?.[code],'label'):'';
   return vals.map(v=>`<li><span>${escape(txt(tr,'label'))}:</span> <strong>${escape(overrideLabel||txt(tr.states.find(s=>s.code===v)||{label_de:v,label_en:v},'label'))}</strong></li>`);
  }).join('');
- const diagnosticHtml=diagnosticItems?`<section class="taxon-detail-section taxon-diagnostic"><h3>${state.lang==='en'?'Distinctive characters':'Besonders wichtige Merkmale'}</h3><ul>${diagnosticItems}</ul></section>`:'';
+ const diagnosticNote=txt(taxon,'diagnostic_note')||txt(detailOverride,'diagnostic_note');
+ const noteLang=state.lang==='en'&&taxon.diagnostic_note_de&&!taxon.diagnostic_note_en?' lang="de"':'';
+ const diagnosticNoteHtml=diagnosticNote?`<p${noteLang}>${escape(diagnosticNote)}</p>`:'';
+ const diagnosticList=diagnosticItems?`<ul>${diagnosticItems}</ul>`:'';
+ const diagnosticHtml=diagnosticNote||diagnosticItems?`<section class="taxon-detail-section taxon-diagnostic"><h3>${state.lang==='en'?'Distinctive characters':'Besonders wichtige Merkmale'}</h3>${diagnosticNoteHtml}${diagnosticList}</section>`:'';
+ const comparisonHtml=section(state.lang==='en'?'Compare with':'Vgl. mit',txt(taxon,'comparison')||txt(detailOverride,'comparison'),
+  state.lang==='en'&&taxon.comparison_de&&!taxon.comparison_en?' lang="de"':'');
  const formatValues=new Intl.ListFormat(state.lang,{type:'disjunction'});
  const detailValues=Object.entries(taxon.values).map(([code,vals])=>{
   // Hide unknown and inapplicable states in details without changing filter data.
@@ -305,7 +313,7 @@ function detail(taxon){
  $('detail-body').innerHTML=`${photoHtml(taxon.name)}${common}<p>${escape(t('family'))}: ${escape(taxon.family||'–')}</p>`+
  section(state.lang==='en'?'Description':'Beschreibung',description)+
  section(state.lang==='en'?'Habitat':'Standort',habitat)+
- genusHtml+diagnosticHtml+`<p class="muted">${escape(t('notReviewed'))}</p><div class="detail-grid">${detailValues||escape(t('notAvailable'))}</div>`;
+ genusHtml+diagnosticHtml+comparisonHtml+`<p class="muted">${escape(t('notReviewed'))}</p><div class="detail-grid">${detailValues||escape(t('notAvailable'))}</div>`;
  $('details').showModal();
 }
 function render(){localizeStatic();if(!renderGroupPicker())return;const items=candidates();renderCatalog(items);const filtered=items.filter(x=>(x.taxon.name+' '+(x.taxon.german_name||'')).toLocaleLowerCase().includes(state.query.toLocaleLowerCase()));$('count').textContent=items.length;$('summary').textContent='';const suggestion=recommendation(items);$('suggestion').innerHTML=suggestion?`<div class="suggestion-label">${escape(t('suggest'))}</div><div class="suggestion-main"><strong>${escape(txt(suggestion,'label'))}</strong><button id="suggest-button">${escape(t('add'))}</button></div>`:'';$('suggestion').hidden=!suggestion;if(suggestion)$('suggest-button').onclick=()=>add(suggestion.code);$('list').replaceChildren();for(const x of filtered){const taxon=x.taxon,btn=document.createElement('button');btn.className='taxon'+(selected().length&&x.match.unknown>0?' taxon-uncertain':'');if(selected().length&&x.match.unknown>0)btn.title=state.lang==='de'?'Möglicher Treffer: für einige ausgewählte Merkmale liegen noch keine Angaben vor.':'Possible match: some selected characters have no recorded values.';const sub=state.lang==='de'?(taxon.german_name||taxon.family):(taxon.family||'');btn.innerHTML=`${PHOTO_TEST[taxon.name]?`<div class="taxon-image-wrap">${photoThumbHtml(taxon.name)}</div>`:''}<div class="taxon-heading"><strong>${escape(taxon.name)}</strong>${PHOTO_TEST[taxon.name]?`<span class="photo-hint" title="${escape(t('photoExample'))}" aria-label="${escape(t('photoExample'))}">&#128247;</span>`:''}</div><small>${escape(sub)}</small><div class="tags"><span class="tag">${escape(taxon.family)}</span></div>`;btn.onclick=()=>detail(taxon);$('list').append(btn);}if(!filtered.length)$('list').innerHTML=`<p class="muted">${escape(t('none'))}</p>`;}

@@ -47,8 +47,8 @@
       "code": "habitat_type",
       "label_de": "Standort",
       "label_en": "Habitat",
-      "description_de": "Wähle passende Lebensräume. Ein Fund im Gebirge kann zugleich auf einer Wiese, im Wald oder auf Fels liegen.",
-      "description_en": "Select suitable habitats. A mountain site can also be grassland, woodland or rock.",
+      "description_de": "Verwende den Standort zur Einordnung. Bei einem ungewöhnlichen oder unklaren Fundort lass den Filter frei. Ein Fund im Gebirge kann zugleich auf einer Wiese, im Wald oder auf Fels liegen.",
+      "description_en": "Use habitat as a guide. Leave this filter unset for atypical or uncertain sites. A mountain site can also be grassland, woodland or rocky ground.",
       "role": "ecology",
       "states": [
         { "code": "mountain", "label_de": "Gebirge", "label_en": "Mountains" },

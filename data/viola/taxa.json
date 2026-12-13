@@ -137,7 +137,9 @@
         "weakly_curved"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Meist weiße Blüten, stumpfe Kelchblätter, schmale lang gefranste Nebenblätter und lange oberirdische Ausläufer. Die Blattstielhaare stehen ab.",
+    "comparison_de": "V. odorata hat breitere Nebenblätter mit kürzeren Fransen und rückwärts anliegende Haare. V. suavis hat meist kurze unterirdische Ausläufer. V. collina bildet keine Ausläufer."
   },
   {
     "id": "VI0002",
@@ -269,7 +271,9 @@
         "greenish"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Für den Artvergleich sind schmale lang gefranste Nebenblätter und lange oberirdische Ausläufer hilfreich.",
+    "comparison_de": "V. odorata hat breitere kurz gefranste Nebenblätter. Innerhalb von V. alba die Abgrenzung nach der verwendeten Flora beachten."
   },
   {
     "id": "VI0003",
@@ -345,7 +349,9 @@
         "unknown"
       ],
       "spur_color": [
-        "unknown"
+        "whitish",
+        "yellowish",
+        "greenish"
       ],
       "spur_length_class": [
         "unknown"
@@ -397,7 +403,9 @@
         "white"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Weiß blühender Eintrag. Der Sporn reicht von weißlich bis gelblich oder grünlich, je nach Quelle und Taxonumfang.",
+    "comparison_de": "Bei den anderen V.-alba-Einträgen Blüten-, Sporn- und Laubfarbe gemeinsam im regionalen Schlüssel prüfen."
   },
   {
     "id": "VI0004",
@@ -529,7 +537,9 @@
         "violet"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Der Name steht je nach Flora auf unterschiedlichem Rang. Blüten- und Spornfarbe gemeinsam prüfen.",
+    "comparison_de": "Mit den übrigen V.-alba-Einträgen nach demselben Taxonkonzept vergleichen."
   },
   {
     "id": "VI0005",
@@ -657,7 +667,9 @@
         "violet"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Violett blühender Eintrag innerhalb des V.-alba-Komplexes.",
+    "comparison_de": "Auch V. odorata kann violett blühen. Form und Fransung der Nebenblätter zur Artbestimmung heranziehen."
   },
   {
     "id": "VI0006",
@@ -784,7 +796,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Alpines Stiefmütterchen. Zur Bestimmung die Spornlänge an einer vollständig entfalteten Blüte prüfen.",
+    "comparison_de": "V. calcarata hat nach Flora Helvetica einen Sporn von 8–15 mm. Mit dem regionalen Schlüssel abgleichen."
   },
   {
     "id": "VI0007",
@@ -826,6 +840,7 @@
         "unknown"
       ],
       "leaf_base": [
+        "cordate",
         "truncate",
         "cuneate"
       ],
@@ -914,7 +929,9 @@
         "lower"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kräftig purpurne duftende Blüten. Sommerblätter am Grund gestutzt bis kurz keilförmig. Blattstiele oben geflügelt.",
+    "comparison_de": "V. hirta duftet gewöhnlich nicht und hat einen herzförmigen Blattgrund."
   },
   {
     "id": "VI0008",
@@ -975,6 +992,7 @@
         "not_applicable"
       ],
       "leaf_hairiness": [
+        "glabrous",
         "sparse"
       ],
       "upper_leaf_hair_position": [
@@ -1043,7 +1061,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Unterstes Kronblatt einschließlich Sporn etwa so lang wie der Kelch. Mittlere Stängelblätter meist über 1 cm und kaum behaart.",
+    "comparison_de": "Bei V. tricolor ragt die Krone deutlicher über den Kelch hinaus. V. kitaibeliana ist meist kleiner und dichter behaart."
   },
   {
     "id": "VI0009",
@@ -1175,7 +1195,9 @@
         "upper"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Bei der Nominat-Unterart Größenverhältnis von Krone und Kelch zusammen mit dem Blütenduft beurteilen.",
+    "comparison_de": "V. arvensis subsp. megalantha hat größere, duftende Blüten. Bei Übergängen auf Artrang bleiben."
   },
   {
     "id": "VI0010",
@@ -1310,7 +1332,9 @@
         "strong"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Größere, duftende Blüten innerhalb des Acker-Stiefmütterchens. Übergänge kommen vor.",
+    "comparison_de": "Mit der Nominat-Unterart anhand von Krone, Kelch und Duft vergleichen. Zur Abgrenzung von V. tricolor weitere Merkmale einbeziehen."
   },
   {
     "id": "VI0011",
@@ -1437,7 +1461,9 @@
         "bilobed"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Gelbe Blüte mit dunklen Adern, nierenförmige Blätter und beblätterter Stängel. Die beiden seitlichen Kronblätter weisen schräg aufwärts.",
+    "comparison_de": "V. palustris hat ebenfalls nierenförmige Blätter, jedoch keinen beblätterten Stängel und eine lilafarbene Krone."
   },
   {
     "id": "VI0012",
@@ -1566,7 +1592,9 @@
         "long"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Sehr kurzer Stängel, der die Blätter bodennah hält. Sporn 8–15 mm, ungefähr so lang wie die Kronblätter.",
+    "comparison_de": "Die Arten der V. tricolor-Gruppe haben im Schlüssel meist einen kürzeren Sporn von 1–6 mm."
   },
   {
     "id": "VI0013",
@@ -1695,7 +1723,9 @@
         "long"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Für die Artbestimmung ist der lange Sporn bei kurzem Stängel hilfreich.",
+    "comparison_de": "Bei gelben Blüten V. calcarata subsp. zoysii im regionalen Schlüssel prüfen. Farbe allein reicht für die Unterart nicht aus."
   },
   {
     "id": "VI0014",
@@ -1826,7 +1856,9 @@
         "long"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Gelb blühender Eintrag im V.-calcarata-Komplex. Spornlänge und Wuchs prüfen.",
+    "comparison_de": "V. lutea subsp. sudetica hat dünne unterirdische Ausläufer und schmale ganzrandige Nebenblatt-Endabschnitte."
   },
   {
     "id": "VI0015",
@@ -1857,7 +1889,9 @@
         "absent"
       ],
       "flower_color": [
-        "blue"
+        "blue",
+        "violet",
+        "white"
       ],
       "flower_type": [
         "violet_type"
@@ -1866,7 +1900,8 @@
         "unknown"
       ],
       "leaf_shape": [
-        "unknown"
+        "ovate",
+        "lanceolate"
       ],
       "leaf_base": [
         "cordate",
@@ -1960,7 +1995,9 @@
         "broad"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "An der Grundachse fehlen meist deutliche Rosettenblätter. Die oberen Stängelblätter sind höchstens etwa doppelt so lang wie breit.",
+    "comparison_de": "V. reichenbachiana und V. riviniana haben Grundblätter und fadenförmige Nebenblattfransen. Beim Hunds-Veilchen sind die Fransen breiter."
   },
   {
     "id": "VI0016",
@@ -2083,7 +2120,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Sporn und Kelchanhängsel an mehreren voll entwickelten Blüten vergleichen. Blattform als Ergänzung verwenden.",
+    "comparison_de": "Bei V. canina subsp. ruppii den Sporn und die Blätter im selben regionalen Schlüssel beurteilen."
   },
   {
     "id": "VI0017",
@@ -2212,7 +2251,9 @@
         "straight"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Das Taxonkonzept von subsp. ruppii im regionalen Schlüssel prüfen. Ältere montana-Angaben können anders abgegrenzt sein.",
+    "comparison_de": "Gegenüber der Nominat-Unterart mehrere Merkmale gemeinsam beurteilen."
   },
   {
     "id": "VI0018",
@@ -2261,7 +2302,8 @@
         "undivided"
       ],
       "flower_scent": [
-        "unknown"
+        "weak",
+        "strong"
       ],
       "stolon_type": [
         "not_applicable"
@@ -2295,7 +2337,8 @@
         "medium"
       ],
       "spur_shape": [
-        "unknown"
+        "slightly_curved",
+        "strongly_curved"
       ],
       "sepal_apex": [
         "obtuse"
@@ -2341,7 +2384,9 @@
         "upper"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Keine Ausläufer. Blattunterseite dicht behaart. Weißlicher, aufwärts gebogener Sporn und bewimperte Nebenblattfransen.",
+    "comparison_de": "V. hirta hat kürzere, meist kahle Fransen. Bei V. thomasiana entspricht die Spornfarbe eher der Krone."
   },
   {
     "id": "VI0019",
@@ -2464,7 +2509,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Hoher Stängel, ungeflügelte Blattstiele und kurz behaarte Blätter. Auch Kelch und Krone sind behaart.",
+    "comparison_de": "V. pumila und V. stagnina haben im Schlüssel schmal geflügelte, kahle Blattstiele sowie kahle Kelch- und Kronblätter."
   },
   {
     "id": "VI0020",
@@ -2595,7 +2642,9 @@
         "lower"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Keine Ausläufer. Blüten geruchlos, Nebenblätter mit wenigen kurzen Fransen oder ganzrandig.",
+    "comparison_de": "V. collina duftet und hat längere bewimperte Fransen."
   },
   {
     "id": "VI0021",
@@ -2623,7 +2672,7 @@
         "unknown"
       ],
       "stolons": [
-        "unknown"
+        "absent"
       ],
       "flower_color": [
         "yellow",
@@ -2729,7 +2778,9 @@
         "upper"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kleine, dicht kurzhaarige Pflanze. Mittlere Stängelblätter meist unter 1 cm, mit wenigen Kerben am Rand.",
+    "comparison_de": "V. arvensis hat meist längere, schwächer behaarte Blätter. Bei V. tricolor ragt die Krone stärker über den Kelch hinaus."
   },
   {
     "id": "VI0022",
@@ -2856,12 +2907,11 @@
     "diagnostic_values": {
       "stolons": [
         "present"
-      ],
-      "stolon_type": [
-        "underground"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Gelbe Blüten. Dünne unterirdische Ausläufer. Endabschnitt der Nebenblätter schmal und ganzrandig.",
+    "comparison_de": "V. tricolor hat im Schlüssel einen breiteren, oft gekerbten Nebenblatt-Endabschnitt."
   },
   {
     "id": "VI0023",
@@ -2882,6 +2932,7 @@
         "unknown"
       ],
       "leafy_stem": [
+        "absent",
         "present"
       ],
       "basal_leaves": [
@@ -2986,7 +3037,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Frühe Blüten entspringen der Grundrosette. Der beblätterte Stängel entwickelt sich später und trägt oft geschlossene Blüten. Blattstiele meist einzeilig behaart.",
+    "comparison_de": "V. reichenbachiana und V. riviniana im Blattstadium anhand der gefransten Nebenblätter vergleichen. V. mirabilis hat ganzrandige Nebenblätter, junge Ränder können bewimpert sein."
   },
   {
     "id": "VI0024",
@@ -3124,7 +3177,9 @@
         "strongly_curved"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Breite, kurz gefranste Nebenblätter und lange oberirdische Ausläufer, die meist nicht blühen. Blattstielhaare liegen rückwärts an.",
+    "comparison_de": "V. alba hat schmalere Nebenblätter, längere Fransen und abstehende Blattstielhaare. V. suavis hat kürzere Ausläufer."
   },
   {
     "id": "VI0025",
@@ -3253,7 +3308,9 @@
         "oblique_disc"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kahle, nierenförmige Grundblätter. Lilafarbene Blüten, stumpfe Kelchblätter und aufrechte reife Kapsel.",
+    "comparison_de": "V. biflora hat gelbe Blüten, spitze Kelchblätter und einen beblätterten Stängel."
   },
   {
     "id": "VI0026",
@@ -3299,10 +3356,11 @@
         "unknown"
       ],
       "leaf_division": [
-        "unknown"
+        "deeply_divided"
       ],
       "flower_scent": [
-        "unknown"
+        "weak",
+        "strong"
       ],
       "stolon_type": [
         "unknown"
@@ -3376,7 +3434,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Grundblätter tief geteilt, die größeren Abschnitte nochmals in schmale Zipfel geteilt.",
+    "comparison_de": "Beim Stiefmütterchen-Typ kann das Nebenblatt stark geteilt sein. Für den Vergleich die eigentliche Blattspreite ansehen."
   },
   {
     "id": "VI0027",
@@ -3418,8 +3478,7 @@
         "lanceolate"
       ],
       "leaf_base": [
-        "cuneate",
-        "truncate"
+        "cuneate"
       ],
       "leaf_division": [
         "undivided"
@@ -3504,7 +3563,9 @@
         "glabrous"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Niedrige Pflanze mit keilförmigem Blattgrund. Die mittleren Nebenblätter erreichen etwa die Länge des Blattstiels.",
+    "comparison_de": "Bei V. stagnina sind die mittleren Nebenblätter höchstens halb so lang wie der Blattstiel. V. elatior ist höher und hat behaarte Blütenteile."
   },
   {
     "id": "VI0028",
@@ -3544,7 +3605,8 @@
         "unknown"
       ],
       "leaf_shape": [
-        "unknown"
+        "ovate",
+        "orbicular"
       ],
       "leaf_base": [
         "cordate"
@@ -3631,7 +3693,9 @@
         "glabrous"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Breite grundständige Blätter mit offener Stielbucht. Keine Ausläufer. Reife Kapsel kahl.",
+    "comparison_de": "V. collina hat eine behaarte Kapsel und eine tiefere, engere Blattbucht."
   },
   {
     "id": "VI0029",
@@ -3751,7 +3815,8 @@
         "erect"
       ],
       "seed_characteristics": [
-        "unknown"
+        "ochre",
+        "brown"
       ]
     },
     "diagnostic_values": {
@@ -3771,7 +3836,9 @@
         "entire"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Sporn meist in der Farbe der Krone. Kelchanhängsel etwa ein Achtel der Kelchblattlänge. Haare auf der Blattfläche zwischen den Adern.",
+    "comparison_de": "Bei V. riviniana verlängern sich die Anhängsel während der Fruchtbildung und der Sporn ist oft heller als die Krone."
   },
   {
     "id": "VI0030",
@@ -3871,6 +3938,7 @@
         "long"
       ],
       "sepal_appendage_tip": [
+        "entire",
         "notched"
       ],
       "pedicel_bracteoles_position": [
@@ -3909,7 +3977,9 @@
         "whitish"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Sporn oft heller als die Krone und an der Spitze häufig ausgerandet. Relativ lange Kelchanhängsel wachsen bis zur Fruchtreife weiter.",
+    "comparison_de": "V. reichenbachiana hat kürzere Anhängsel, einen meist gleichfarbigen Sporn und eine zwischen den Adern behaarte Blattoberseite."
   },
   {
     "id": "VI0031",
@@ -4027,8 +4097,7 @@
         "hooked"
       ],
       "capsule_hairiness": [
-        "hairy",
-        "glabrous"
+        "hairy"
       ],
       "capsule_position": [
         "erect"
@@ -4038,7 +4107,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kleine Pflanze mit kurzen, meist behaarten Blättern. Fruchtknoten und Kapsel häufig kurz behaart.",
+    "comparison_de": "V. reichenbachiana und V. riviniana haben kahle Fruchtknoten und Kapseln und meist größere Blätter."
   },
   {
     "id": "VI0032",
@@ -4118,7 +4189,11 @@
         "unknown"
       ],
       "spur_color": [
-        "unknown"
+        "blue",
+        "violet",
+        "whitish",
+        "greenish",
+        "yellowish"
       ],
       "spur_length_class": [
         "short"
@@ -4166,7 +4241,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Dicke fleischige Grundachse ohne Ausläufer. Kurzer Sporn von etwa 2–3 mm nach Flora of North America. Seitliche Kronblätter mit Haarbüscheln.",
+    "comparison_de": "V. odorata bildet lange oberirdische Ausläufer. Bei Gartenformen die Blütenfarbe nur ergänzend verwenden."
   },
   {
     "id": "VI0033",
@@ -4295,7 +4372,9 @@
         "hairy"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Schmale Nebenblätter. Die mittleren Nebenblätter sind höchstens halb so lang wie der Blattstiel.",
+    "comparison_de": "Bei V. pumila reichen sie etwa bis zur Länge des Blattstiels. V. elatior hat behaarte Kelch- und Kronblätter."
   },
   {
     "id": "VI0034",
@@ -4350,6 +4429,7 @@
         "weak"
       ],
       "stolon_type": [
+        "aboveground",
         "underground"
       ],
       "leaf_hairiness": [
@@ -4429,7 +4509,9 @@
         "lower"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kurze, oft unterirdische Ausläufer. Schmale, gefranste Nebenblätter. Sporn kurz und dick.",
+    "comparison_de": "V. odorata und V. alba bilden meist lange oberirdische Ausläufer. Auch bei weiß blühenden Pflanzen Ausläufer und Nebenblätter prüfen."
   },
   {
     "id": "VI0035",
@@ -4557,7 +4639,9 @@
         "white"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Weiß blühende Formen sind für V. suavis belegt. Für die Artzuordnung kurze, oft unterirdische Ausläufer suchen.",
+    "comparison_de": "V. alba bildet meist lange oberirdische Ausläufer. Die Namensanwendung für die Varietät regional abgleichen."
   },
   {
     "id": "VI0036",
@@ -4682,7 +4766,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Für die Artzuordnung kurze Ausläufer und schmale gefranste Nebenblätter prüfen. Die Farbe ist ergänzend.",
+    "comparison_de": "V. odorata hat meist lange oberirdische Ausläufer und breitere Nebenblätter."
   },
   {
     "id": "VI0037",
@@ -4810,7 +4896,9 @@
         "lower"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Keine Ausläufer. Ältere Blätter mit breiter Stielbucht. Sporn etwa gleichfarbig wie die Krone.",
+    "comparison_de": "V. collina hat eine tiefere Blattbucht und einen weißlichen Sporn."
   },
   {
     "id": "VI0038",
@@ -4844,6 +4932,7 @@
       ],
       "flower_color": [
         "violet",
+        "blue",
         "yellow",
         "multicolored",
         "white"
@@ -4942,7 +5031,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Kronblätter deutlich länger als die Kelchblätter. Blütenfarbe variabel.",
+    "comparison_de": "Bei V. arvensis und V. kitaibeliana sind Krone und Kelch annähernd gleich lang. Bei Grenzfällen zusätzlich Blattgröße und Behaarung prüfen."
   },
   {
     "id": "VI0039",
@@ -5066,7 +5157,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Bei Anwendung des Namens prüfen, ob der Beleg zum Küsten-Taxon oder zu einem abweichenden Binnenland-Konzept gehört.",
+    "comparison_de": "Ähnliche österreichische March-Pflanzen werden in der österreichischen Exkursionsflora der Nominat-Unterart zugeordnet."
   },
   {
     "id": "VI0040",
@@ -5194,7 +5287,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Oberösterreichische Angaben zu polychroma im Zusammenhang mit der Nominat-Unterart prüfen.",
+    "comparison_de": "V. tricolor subsp. tricolor schließt in der österreichischen Exkursionsflora dieses Konzept ein."
   },
   {
     "id": "VI0041",
@@ -5319,7 +5414,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Bei alpinen Pflanzen Lebensdauer und Verteilung der Kronblattfarben gemeinsam prüfen. Die Floren können Unterarten verschieden abgrenzen.",
+    "comparison_de": "Mit V. tricolor subsp. tricolor vergleichen. Übergangsformen im regionalen Schlüssel prüfen."
   },
   {
     "id": "VI0042",
@@ -5448,7 +5545,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Meist ein- bis zweijährig und mit deutlich über den Kelch hinausragender Krone. Die Kronblattfarbe kann variieren.",
+    "comparison_de": "Bei großblütigem V. arvensis die Kelchlänge und weitere Merkmale der Stiefmütterchengruppe prüfen."
   },
   {
     "id": "VI0043",
@@ -5572,7 +5671,9 @@
       ]
     },
     "diagnostic_values": {},
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Hybride aus V. reichenbachiana und V. riviniana. Kombinationen der Elternmerkmale und Rückkreuzungen erschweren die Zuordnung.",
+    "comparison_de": "Beide Eltern vergleichen. Sporn, Blattoberseite und Kelchanhängsel gemeinsam beurteilen."
   },
   {
     "id": "VI0044",
@@ -5701,6 +5802,8 @@
         "large"
       ]
     },
-    "review_status": "draft"
+    "review_status": "draft",
+    "diagnostic_note_de": "Garten-Stiefmütterchen mit variablen Sorten. Gartenherkunft oder Verwilderung als Hinweis berücksichtigen.",
+    "comparison_de": "V. tricolor anhand des Verhältnisses von Krone zu Kelch und der übrigen Merkmale der Stiefmütterchengruppe prüfen."
   }
 ]

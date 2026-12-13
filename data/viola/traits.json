@@ -366,6 +366,13 @@
         "label_en": "palmatisect",
         "explanation_de": "Spreite vom Grund aus handförmig bis nahe zum Ansatz geteilt.",
         "explanation_en": ""
+      },
+      {
+        "code": "deeply_divided",
+        "label_de": "tief geteilt",
+        "label_en": "deeply divided",
+        "explanation_de": "Spreite bis nahe an den Grund zerteilt. Teilungsmuster im Taxontext erläutert.",
+        "explanation_en": "Blade divided nearly to the base."
       }
     ]
   },
