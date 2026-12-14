@@ -15,7 +15,7 @@ function loadData(file) {
 const [sourceTraits,sourceTaxa,metadata,genera,extraFilters,gbifIds]=await Promise.all([
  ...['traits.json','taxa.json','metadata.json','genera.json'].map(loadData),
  keyConfig.filter_data ? loadData(keyConfig.filter_data) : null,
- ['farne','viola'].includes(keyId) ? loadData('gbif-ids.json').catch(error => {
+ ['farne','viola','carex'].includes(keyId) ? loadData('gbif-ids.json').catch(error => {
    console.error('GBIF', error);
    return {};
  }) : {},

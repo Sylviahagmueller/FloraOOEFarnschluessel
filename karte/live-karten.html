@@ -389,7 +389,7 @@
       selectArea(button.dataset.area);
     }));
     areaButtons.forEach(button => button.textContent = areas[button.dataset.area].region);
-    selectArea(violet ? "ooe" : "at");
+    selectArea(violet || group === "carex" ? "ooe" : "at");
     new ResizeObserver(() => {
       if (!document.body.clientWidth) return;
       if (window.frameElement) window.frameElement.style.height = document.querySelector("main").offsetHeight + "px";
